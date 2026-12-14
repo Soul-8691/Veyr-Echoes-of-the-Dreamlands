@@ -1,0 +1,2501 @@
+{
+  "schema_version": 1,
+  "project": "Veyr: Echoes of the Dreamlands",
+  "ideas": [
+    {
+      "id": 1,
+      "title": "Science, biology, religion and magic are intertwined",
+      "description": "Don't make it a medieval fantasy game with sci-fi weapons bolted on. Build a world where science, biology, religion and magic are so intertwined that the inhabitants don't distinguish between them; locals have their own explanations for things that are really scientific, extradimensional or biological.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (intro)",
+      "tags": [
+        "tone",
+        "worldbuilding"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:15:48-05:00",
+      "decided_at": "2026-12-01T23:15:48-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:15:48-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Direction A: dark science-fantasy",
+      "description": "Emphasis on the Concord, scientific investigation, biological technology and the mystery of Veyr. The protagonist is very much an outsider exploring an unfamiliar civilization.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§14)",
+      "tags": [
+        "tone"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:15:55-05:00",
+      "decided_at": "2026-12-01T23:15:55-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:15:55-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Direction B: dark fairy-tale",
+      "description": "Emphasis on kingdoms, ancient curses, strange creatures, folklore, and the contrast between beautiful and frightening environments (Twilight Princess feel).",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§14)",
+      "tags": [
+        "tone"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:16:06-05:00",
+      "decided_at": "2026-12-01T23:16:06-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:16:06-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Direction C: cosmic Dreamlands",
+      "description": "Emphasis on Lovecraftian mythology, dream logic, impossible environments, strange entities and the gradual breakdown of reality.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§14)",
+      "tags": [
+        "tone"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:16:10-05:00",
+      "decided_at": "2026-12-01T23:16:10-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:16:10-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Blend A+B in the physical world, C in the Dreamlands",
+      "description": "ChatGPT's recommendation: combine science-fantasy and dark fairy-tale for the physical world, then let cosmic Lovecraftian weirdness dominate the Dreamlands, giving the game a recognizable contrast.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§14)",
+      "tags": [
+        "tone",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:16:14-05:00",
+      "decided_at": "2026-12-01T23:16:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:16:14-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Hunter who becomes emotionally invested",
+      "description": "Character concept: the protagonist begins as a detached, scientifically motivated professional and gradually becomes invested in the civilizations and creatures they're meant to investigate or eliminate. Theme: the line between monster, civilization and ecosystem is not as clear as the Concord believes.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§14)",
+      "tags": [
+        "protagonist",
+        "theme"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:16:28-05:00",
+      "decided_at": "2026-12-01T23:16:28-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:16:28-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Pillar 1: Interconnected exploration",
+      "description": "Interconnected regions, hidden passages, ability-gated areas and environmental storytelling, with Metroid Prime as the primary inspiration.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§12)",
+      "tags": [
+        "pillar"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:16:51-05:00",
+      "decided_at": "2026-12-01T23:16:51-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:16:51-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Pillar 2: Two interconnected realities",
+      "description": "The physical world and Dreamlands have different geography, inhabitants and mechanics but directly influence one another (Echoes / Twilight Princess).",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§12)",
+      "tags": [
+        "pillar",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:17-05:00",
+      "decided_at": "2026-12-01T23:17:17-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:17-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Pillar 3: Biomechanical combat",
+      "description": "A unique sword with energy configurations, environmental interactions and upgrades that affect both combat and exploration.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§12)",
+      "tags": [
+        "pillar",
+        "weapon"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:23-05:00",
+      "decided_at": "2026-12-01T23:17:23-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:23-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Pillar 4: Scientific investigation in a fantasy world",
+      "description": "Bounty hunting, biological scanning, alien civilizations and ancient technology form the game's distinctive identity.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§12)",
+      "tags": [
+        "pillar"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:29-05:00",
+      "decided_at": "2026-12-01T23:17:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:29-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Pillar 5: Cosmic mystery and atmosphere",
+      "description": "The Dreamlands, strange organisms, ancient civilizations and the Sleeper create a sense that the universe is far stranger than the protagonist first understands.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§12)",
+      "tags": [
+        "pillar"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:34-05:00",
+      "decided_at": "2026-12-01T23:17:34-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:34-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "The planet Veyr",
+      "description": "An ancient planet far from human civilization, medieval in technology and culture but fundamentally alien in natural history. Inhabitants live in kingdoms, city-states, monasteries, tribal territories and nomadic settlements, using swords, bows, siege engines and primitive machinery.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "world"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:41-05:00",
+      "decided_at": "2026-12-01T23:17:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Phenomena the locals don't understand",
+      "description": "Structures that seem grown rather than built; mountains that periodically change position; forests of organisms that communicate through light; dead civilizations whose machinery still works; creatures existing in both the physical world and dreams; moons that influence living things; zones where physics becomes inconsistent.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "world",
+        "mystery"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:17:52-05:00",
+      "decided_at": "2026-12-01T23:17:52-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:17:52-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Cycles of rise and fall; tech worshipped or feared",
+      "description": "Veyr has a long history of civilizations rising and vanishing. Some cultures worship the remnants of ancient technology as gods; others consider it cursed or demonic.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "world",
+        "religion"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:02-05:00",
+      "decided_at": "2026-12-01T23:18:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Central mystery: Veyr is more than a planet",
+      "description": "Veyr may be the physical manifestation of something much larger, tied to a vast ecosystem of consciousness, memory and dreams. Leaves room for both conventional fantasy and increasingly bizarre Lovecraftian environments.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "mystery",
+        "story"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:08-05:00",
+      "decided_at": "2026-12-01T23:18:08-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:08-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "The Asterion Concord",
+      "description": "The protagonist's employer: an interstellar scientific organization investigating unusual planets, biological anomalies, ancient civilizations and reality-threatening phenomena. Largely rational aims: study life, contain dangerous organisms, investigate dimensional disturbances, recover lost knowledge, prevent spread of threats.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "faction",
+        "concord"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:20-05:00",
+      "decided_at": "2026-12-01T23:18:20-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:20-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Concord moral tension",
+      "description": "The Concord's objectivity creates moral complications: an organism it labels dangerous may be sacred to a native civilization; an 'anomalous infection' may be essential to the ecosystem. Core question: is the protagonist protecting the universe, or enforcing the interests of an organization that doesn't understand it?",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§1)",
+      "tags": [
+        "faction",
+        "concord",
+        "theme"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:29-05:00",
+      "decided_at": "2026-12-01T23:18:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:29-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Licensed Concord hunter (multi-role)",
+      "description": "A licensed hunter sent to investigate and eliminate, capture or contain dangerous beings in remote regions, ruins and places researchers can't safely enter. Part bounty hunter, xenobiologist, relic investigator, monster hunter and field operative, which naturally motivates exploring and confronting major creatures.",
+      "category": "Protagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "protagonist"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:41-05:00",
+      "decided_at": "2026-12-01T23:18:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Gear = exoskeleton + living organism + ancient weapon",
+      "description": "Avoid a conventional armored knight with a futuristic gun. Equipment should feel like a mix of exoskeleton, living organism and ancient weapon; tech that looks almost organic.",
+      "category": "Protagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "protagonist",
+        "art"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:49-05:00",
+      "decided_at": "2026-12-01T23:18:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Sword is alive, reconfigurable and upgradeable",
+      "description": "The arm-attached sword (extending from the forearm or a biological mechanism in the armor) has three defining traits: it is at least partly biological, it can change its energy configuration, and it gains capabilities through exploration and acquired biological/technological components.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "weapon"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:18:57-05:00",
+      "decided_at": "2026-12-01T23:18:57-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:18:57-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Five energy configurations",
+      "description": "Solar (gold): high damage, burns organic material. Lunar (pale blue): freezes enemies, activates dormant mechanisms. Umbral (violet): damages dream entities, reveals hidden structures. Verdant (green): interacts with organisms, regenerates structures. Astral (white): disrupts dimensional barriers and incorporeal enemies.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "weapon",
+        "beams"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Configurations act as environmental puzzle keys",
+      "description": "Each configuration affects the world differently for Prime-style gating: Solar melts wax-like organic barriers, Lunar crystallizes liquids, Umbral reveals invisible paths, Verdant activates dormant plant-like machinery, Astral interacts with objects between dimensions.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "weapon",
+        "puzzles",
+        "progression"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Crescent beam ranged attack",
+      "description": "Swinging the sword releases a crescent-shaped beam of light, keeping the sword fantasy while enabling ranged combat.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "weapon",
+        "combat",
+        "beams"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:19:21-05:00",
+      "decided_at": "2026-12-01T23:19:21-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:19:21-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "The weapon's biological cost",
+      "description": "The sword isn't fully under the protagonist's control: it feeds on energy (creatures' biological essence it kills, or surrounding dimensional energy) and develops new traits over time. Raises the question of whether it's equipment or becoming something more.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§2)",
+      "tags": [
+        "weapon",
+        "story"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:34:22-05:00",
+      "decided_at": "2026-12-03T13:34:22-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:34:22-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Dreamlands as a real place, not a dream sequence",
+      "description": "A parallel reality beneath/behind/within the physical world with its own geography, ecosystems, inhabitants, history and physical rules. Connected to the physical world but not a 1:1 geographic mirror.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:19:33-05:00",
+      "decided_at": "2026-12-01T23:19:33-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:19:33-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Physical / Dreamlands counterpart pairs",
+      "description": "Ancient forests → forests that grow upside down; ruined castles → impossible palaces of dream entities; caverns → vast oceans of darkness; mountains → floating mountains and inverted valleys; abandoned villages → villages inhabited by memories; temples → structures that change depending on who observes them.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:19:38-05:00",
+      "decided_at": "2026-12-01T23:19:38-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:19:38-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Fixed transition points between worlds",
+      "description": "Enter the Dreamlands only at specific places: ancient mirrors, pools of black water, sleeping chambers in temples, giant organisms that induce shared dreams, or areas where the boundary has deteriorated.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "traversal"
+      ],
+      "status": "approved",
+      "notes": "Mirrors and organisms",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:21:45-05:00",
+      "decided_at": "2026-12-01T23:21:45-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:21:45-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Cross-world alternate routes",
+      "description": "A physical-world location may be inaccessible until its Dreamlands counterpart reveals an alternate route there (Metroidvania-style progression).",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "progression"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:21:49-05:00",
+      "decided_at": "2026-12-01T23:21:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:21:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Memory architecture",
+      "description": "Dreamlands buildings and paths are formed from ancient civilizations' memories; activating certain objects reshapes the architecture and opens new routes.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "puzzles"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:21:53-05:00",
+      "decided_at": "2026-12-01T23:21:53-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:21:53-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "World-exclusive dream creatures",
+      "description": "Some enemies can't be harmed in the physical world, others exist only physically; the player must understand which reality they're in.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "enemies"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:21:59-05:00",
+      "decided_at": "2026-12-01T23:21:59-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:21:59-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Spatial inconsistency",
+      "description": "A door may lead somewhere different depending on the direction you approach it from.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:02-05:00",
+      "decided_at": "2026-12-01T23:22:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Dream corruption",
+      "description": "The longer you stay in certain regions, the more the environment distorts, affecting navigation, enemies and hazards.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "mechanic"
+      ],
+      "status": "denied",
+      "notes": "The regions should distort based on plot progress, not simply time spent",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:35:14-05:00",
+      "decided_at": "2026-12-03T13:35:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:35:14-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Shared-geography landmarks",
+      "description": "Some physical landmarks have Dreamlands versions whose appearance and function can be dramatically different.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:11-05:00",
+      "decided_at": "2026-12-01T23:22:11-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:11-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Dreamlands bleeding into reality",
+      "description": "The Dreamlands slowly bleed into the physical world; the player first treats them as separate but discovers the physical world may depend on the Dreamlands.",
+      "category": "Dreamlands",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§3)",
+      "tags": [
+        "dreamlands",
+        "story"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:14-05:00",
+      "decided_at": "2026-12-01T23:22:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:14-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "Truly alien races with mixed stances",
+      "description": "Make Veyr's inhabitants genuinely alien, not humans with different skin or fantasy races with sci-fi names. Not every species is hostile: some allied, some indifferent, some actively opposed to the Concord.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:23-05:00",
+      "decided_at": "2026-12-01T23:22:23-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:23-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "The Vaelith: ancient scholars",
+      "description": "Tall, slender, elongated skulls, translucent skin. Monasteries and astronomical observatories; deep Dreamlands knowledge; believe dreams are the foundation of physical existence; distrust the Concord's study of the Dreamlands. Role: potential allies offering lore on ruins and dimensional phenomena; some see the protagonist as an invader.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races",
+        "ally"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:34-05:00",
+      "decided_at": "2026-12-01T23:22:34-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:34-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "The Kharuun: reptilian warrior clans",
+      "description": "Powerful reptilian species with feudal clans built on hunting, combat and ancestry. See dangerous creatures as natural and the Concord's capture/extermination as an affront. Role: both enemy and ally, e.g. sent to kill a Kharuun warlord who turns out to be protecting his people from a greater threat.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races",
+        "ally",
+        "enemy"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:35-05:00",
+      "decided_at": "2026-12-01T23:22:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "The Mycori: fungal collective",
+      "description": "Semi-independent fungal individuals sharing memories through a vast underground network; settlements are giant fungal forests; communicate by chemicals, vibration and bioluminescence; little sense of individuality; collective memory spans millennia. Neutral faction to negotiate with, learn from, or purge infected parts of. Dreamlands may hold a distorted collective containing the memories of the dead.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races",
+        "neutral"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:36-05:00",
+      "decided_at": "2026-12-01T23:22:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "The Nhal: inhabitants of the deep",
+      "description": "Aquatic species of Veyr's vast subterranean oceans, adapted to pressure and darkness, with senses that perceive dimensional disturbances; huge underwater architecture; worship or commune with entities in the deepest Dreamlands. Mysterious, potentially hostile; tied to a major underwater region and storyline.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races",
+        "enemy"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:37-05:00",
+      "decided_at": "2026-12-01T23:22:37-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:37-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "The Somnari: the dream-born",
+      "description": "Natives of the Dreamlands with unstable bodies that change with surroundings; some humanoid, some abstract limbs/eyes/light. Manipulate memories and perceptions, don't grasp the living/dead distinction; some can talk to the protagonist. Key to understanding the Dreamlands: allies, hostiles or incomprehensible.",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§4)",
+      "tags": [
+        "races",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:22:42-05:00",
+      "decided_at": "2026-12-01T23:22:42-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:22:42-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "Interconnected world that unfolds (not open world)",
+      "description": "Structure like Prime 1/2: a large interconnected world divided into regions that gradually unfold through exploration rather than a conventional open world.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "Yes, and doors with gated locks requiring keys lead from one room to another",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:35:45-05:00",
+      "decided_at": "2026-12-03T13:35:45-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:35:45-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Region template",
+      "description": "Every region gets: its own visual identity, unique ecosystem, an associated civilization/history, a central environmental mystery, several interconnected areas, a major creature/boss, and a Dreamlands version.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:06-05:00",
+      "decided_at": "2026-12-01T23:23:06-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:06-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Region I: The Ashen Marches / Kingdom of Yesterday",
+      "description": "A ruined kingdom of castles, villages, graveyards and fortifications that collapsed centuries ago after strange organisms emerged from underground. Enemies: undead knights, mutated wildlife, corrupted soldiers, parasites. Dream counterpart: the Kingdom of Yesterday, where the kingdom still lives and its people go about their days unaware they died; talk to memories to learn what happened. Boss: the Hollow King, a monarch fused with a huge parasitic organism.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "Region II: The Verdant Sepulcher / Forest of Sleeping Gods",
+      "description": "An ancient living forest of huge trees, fungal networks, insects and biological structures, partly home to the Mycori; the Concord detected an odd biological signal deep inside. Enemies: parasitic insects, carnivorous plants, fungal beasts, infected Mycori. Dream counterpart: the Forest of Sleeping Gods, with trees growing through the sky, upward rivers, and giant sleeping organisms; creatures are the forest's own dreams. Boss: the Mother of Roots, a region-spanning interconnected organism.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "Region III: The Drowned Basilica / Sunken City of Zha",
+      "description": "A flooded Nhal-associated city of half-submerged temples, caverns and ancient machinery; good place to introduce movement abilities, hazards and underwater combat. Enemies: aquatic predators, armored crustaceans, deep-sea parasites, Nhal guardians. Dream counterpart: the Sunken City of Zha, floating upside-down in an endless black ocean under a huge artificial moon. Boss: the Choir Below, which speaks with the voices of countless dead Nhal.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "region",
+        "boss",
+        "underwater"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Region IV: The Astral Monastery / Celestial Archive",
+      "description": "Vaelith mountains of monasteries, observatories, huge bridges and temples built around ancient machinery; the Vaelith are trying to keep something out of the physical world. Enemies: hostile Vaelith, autonomous guardians, celestial organisms. Dream counterpart: the Celestial Archive, a self-rearranging archive of countless civilizations' memories outside normal space. Boss: the Blind Astronomer, a Vaelith who linked his mind to an entity beyond the Dreamlands.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Region V: The Blackened Expanse / The Outer Reaches",
+      "description": "A near-lifeless waste of black sand, huge stone formations, abandoned research stations and geometric structures; the Concord thinks something beneath causes Veyr's disturbances. Dream counterpart: the Outer Reaches, where gravity, distance and time are unreliable and entities are manifestations of concepts and memories. Boss: the Unremembered, which looks different depending on the protagonist's memories.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§5)",
+      "tags": [
+        "region",
+        "boss",
+        "endgame"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Start limited, grow through tech and biology",
+      "description": "The protagonist starts with few abilities and gains more by recovering lost technology and acquiring biological adaptations.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "progression"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:24-05:00",
+      "decided_at": "2026-12-01T23:23:24-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:24-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "Spectral Sight",
+      "description": "Reveals hidden entities and structures.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:26-05:00",
+      "decided_at": "2026-12-01T23:23:26-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:26-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "Kinetic Dash",
+      "description": "Crosses large gaps and evades attacks.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade",
+        "movement"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:28-05:00",
+      "decided_at": "2026-12-01T23:23:28-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:28-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "Phase Step",
+      "description": "Temporarily pass through certain barriers.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade",
+        "movement"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:31-05:00",
+      "decided_at": "2026-12-01T23:23:31-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:31-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Gravity Anchor",
+      "description": "Traverse along unusual surfaces.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade",
+        "movement"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:35-05:00",
+      "decided_at": "2026-12-01T23:23:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "Biological Resonance",
+      "description": "Communicate with or activate certain organisms.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:38-05:00",
+      "decided_at": "2026-12-01T23:23:38-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:38-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "Astral Projection",
+      "description": "Leave the physical body in one place and explore a limited Dreamlands area as consciousness, enabling puzzles where manipulating one world changes the other. ChatGPT's favorite upgrade.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6A)",
+      "tags": [
+        "upgrade",
+        "dreamlands",
+        "puzzles"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:44-05:00",
+      "decided_at": "2026-12-01T23:23:44-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:44-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "Biological sensory organ (Scan Visor equivalent)",
+      "description": "Keep a Metroid Prime-style scanner, but as a biological sensory organ built into the armor. Analyzes anatomy, weaknesses, inscriptions, architecture, hazards, dimensional anomalies, history, and civilizations' customs.",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6B)",
+      "tags": [
+        "scanning"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:23:57-05:00",
+      "decided_at": "2026-12-01T23:23:57-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:23:57-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "Scans that reveal more over time",
+      "description": "Scanning as a narrative tool: a creature first logged as an aggressive predator is later revealed (after learning its reproduction) to attack only because its nesting grounds were disturbed, informing player decisions.",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6B)",
+      "tags": [
+        "scanning",
+        "story"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:36:07-05:00",
+      "decided_at": "2026-12-03T13:36:07-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:36:07-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "Deliberate, weighty combat",
+      "description": "Favor weighty, deliberate combat over fast acrobatics; the sword feels powerful, but enemies are dangerous enough that positioning and observation matter.",
+      "category": "Combat",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6C)",
+      "tags": [
+        "combat"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T23:24:09-05:00",
+      "decided_at": "2026-12-01T23:24:09-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-01T23:24:09-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "Core moveset",
+      "description": "Light attack (quick strikes), heavy attack (energy-infused), charged attack (ranged crescent), configuration switch, parry, dodge, and finisher (execute weakened enemies or harvest biological energy).",
+      "category": "Combat",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6C)",
+      "tags": [
+        "combat"
+      ],
+      "status": "approved",
+      "notes": "Biological energy should be spouted upon enemy death as health/ammo pickups like in Metroid Prime; and no finisher",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:27:42-05:00",
+      "decided_at": "2026-12-03T13:27:42-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:27:42-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "Layered enemy defenses",
+      "description": "Enemies with multiple defense layers, e.g. freeze an armored shell with Lunar, then strike the exposed body with Solar. Encourages experimenting instead of always using the highest-damage mode.",
+      "category": "Combat",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6C)",
+      "tags": [
+        "combat",
+        "weapon"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:27:50-05:00",
+      "decided_at": "2026-12-03T13:27:50-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:27:50-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "Concord contract system as a core mechanic",
+      "description": "Contracts for specific organisms and individuals, central to the game rather than just a story excuse. Each lists: target ID, last known location, threat class, known biology, research objectives, and payment/reward. Some simple, some needing deep investigation.",
+      "category": "Bounty System",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6D)",
+      "tags": [
+        "bounty",
+        "progression"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:27:58-05:00",
+      "decided_at": "2026-12-03T13:27:58-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:27:58-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Contract 017: The Warden of the Marches",
+      "description": "Example contract: a creature in the Ashen Marches is flagged as a dangerous anomaly; investigation shows it guards a dormant organism within its ecosystem. Player can kill it, capture it, or find a non-lethal way to neutralize the threat.",
+      "category": "Bounty System",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6D)",
+      "tags": [
+        "bounty",
+        "choice"
+      ],
+      "status": "approved",
+      "notes": "All contracts should be scan and kill contracts to simplify the game process",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:35-05:00",
+      "decided_at": "2026-12-03T13:28:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "The Sleeper",
+      "description": "Main antagonist isn't a demon or evil god but something beyond good and evil: an enormous entity beyond the Dreamlands, not conventionally alive, whose dreams shape physical reality. The Vaelith think it created Veyr; the Concord thinks it's an extradimensional organism that can destabilize planets.",
+      "category": "Antagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§7)",
+      "tags": [
+        "antagonist",
+        "story"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:39-05:00",
+      "decided_at": "2026-12-03T13:28:39-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:39-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Twist: the Sleeper is waking, and Veyr may be its dream",
+      "description": "Consequences: if it wakes Veyr may cease to exist; if it dies the Dreamlands may collapse; if it keeps dreaming the world grows unstable; some civilizations depend on it; the Concord may want to capture/study it rather than destroy it.",
+      "category": "Antagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§7)",
+      "tags": [
+        "antagonist",
+        "story",
+        "twist"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:41-05:00",
+      "decided_at": "2026-12-03T13:28:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "Escalating Sleeper influence; regions change on revisit",
+      "description": "Early signs are strange dreams, celestial phenomena and mutations; later whole regions change, so revisited locations have altered geography, inhabitants and conditions.",
+      "category": "Antagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§7)",
+      "tags": [
+        "antagonist",
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:43-05:00",
+      "decided_at": "2026-12-03T13:28:43-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:43-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Five-act structure",
+      "description": "I. The Assignment (arrive to investigate biological anomalies). II. The Hunt (explore, eliminate organisms, meet civilizations). III. The Other Side (discover the Dreamlands; disturbances span both). IV. The Revelation (Concord's intentions questionable; nature of the Sleeper). V. The Awakening (decide the fate of Veyr and its relationship with the Dreamlands).",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§8)",
+      "tags": [
+        "story",
+        "structure"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "Lost hunters twist",
+      "description": "The Concord has sent hunters to Veyr for decades and none returned. They weren't necessarily killed: some are trapped in the Dreamlands, others absorbed into the planet's biological systems. Gives the protagonist a personal reason to question the Concord.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§8)",
+      "tags": [
+        "story",
+        "twist",
+        "concord"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:54-05:00",
+      "decided_at": "2026-12-03T13:28:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:54-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "The sword is made from an earlier hunter",
+      "description": "The biomechanical sword may be built from the remains of a previous hunter, explaining why it can interact with both realities.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§8)",
+      "tags": [
+        "story",
+        "weapon",
+        "twist"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:28:59-05:00",
+      "decided_at": "2026-12-03T13:28:59-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:28:59-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "Three endings: Preservation, Awakening, Severance",
+      "description": "Preservation: stop the Sleeper waking; physical world saved, Dreamlands stagnate. Awakening: let it wake, transforming Veyr. Severance: separate the worlds, saving both but fundamentally changing their inhabitants.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§8)",
+      "tags": [
+        "story",
+        "endings"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:29:18-05:00",
+      "decided_at": "2026-12-03T13:29:18-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:29:18-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Endings driven by play, not a final dialogue choice",
+      "description": "Which ending you get depends on discoveries, faction relationships and decisions made throughout the game.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§8)",
+      "tags": [
+        "story",
+        "endings",
+        "choice"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:29:26-05:00",
+      "decided_at": "2026-12-03T13:29:26-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:29:26-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "Low-poly + atmospheric lighting",
+      "description": "Somewhere between early-2000s 3D adventure games, modern low-poly environment art and stylized dark fantasy. Not ultra-simplistic: low-poly geometry with atmospheric lighting, strong silhouettes and carefully chosen textures.",
+      "category": "Visual Style",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§9)",
+      "tags": [
+        "art"
+      ],
+      "status": "approved",
+      "notes": "Models should be similar to TES3: Morrowind models",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:30:05-05:00",
+      "decided_at": "2026-12-03T13:30:05-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:30:05-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Physical-world palette and look",
+      "description": "Muted greens, browns, grays and blues; heavy fog and atmospheric perspective; strong directional light; angular rocks; stylized vegetation; large architectural silhouettes; limited, deliberate glowing materials. Should feel ancient and tangible.",
+      "category": "Visual Style",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§9)",
+      "tags": [
+        "art",
+        "palette"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:30:10-05:00",
+      "decided_at": "2026-12-03T13:30:10-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:30:10-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Dreamlands palette and exaggerated geometry",
+      "description": "Deep purples, pale blues, desaturated pinks, bright whites, unnatural greens, near-black spaces with isolated lights. Exaggerated geometry: impossibly angular mountains, castles stretching into the sky, oceans suspended overhead. Ancient but fundamentally unnatural.",
+      "category": "Visual Style",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§9)",
+      "tags": [
+        "art",
+        "palette",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "Only the Dreamlands should have impossible geometry as a reference to Lovecraft",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:30:36-05:00",
+      "decided_at": "2026-12-03T13:30:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:30:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Shared geometry trick across worlds",
+      "description": "Use similar geometry in both worlds with altered appearance (a ruined tower becomes a gigantic living structure). Reinforces the link between realities and lets you reuse environment assets.",
+      "category": "Visual Style",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§9)",
+      "tags": [
+        "art",
+        "tech",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "Yes, like in Metroid Prime 2: Echoes, the world should have the same \"room spaces\", albeit with different objects and environments",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:28-05:00",
+      "decided_at": "2026-12-03T13:31:28-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:28-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "Physical-world soundscape",
+      "description": "Low orchestral drones, medieval-inspired instrumentation, wind/wildlife ambience, metallic and biomechanical sounds, sparse melodies.",
+      "category": "Audio",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§10)",
+      "tags": [
+        "audio"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:33-05:00",
+      "decided_at": "2026-12-03T13:31:33-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:33-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Dreamlands soundscape",
+      "description": "Reversed musical textures, distant choral voices, unusual percussion, unnatural ambience, and melodies that subtly change when you revisit locations.",
+      "category": "Audio",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§10)",
+      "tags": [
+        "audio",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:36-05:00",
+      "decided_at": "2026-12-03T13:31:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "Music isn't always playing",
+      "description": "Often the best soundscape is just wind, distant creatures and the protagonist's equipment.",
+      "category": "Audio",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§10)",
+      "tags": [
+        "audio"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:44-05:00",
+      "decided_at": "2026-12-03T13:31:44-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:44-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Physical-world sounds heard in the Dreamlands",
+      "description": "The Dreamlands occasionally carry sounds that seem to come from the physical world, even far from their source.",
+      "category": "Audio",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§10)",
+      "tags": [
+        "audio",
+        "dreamlands"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:54-05:00",
+      "decided_at": "2026-12-03T13:31:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:54-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "The Hunter's Journal",
+      "description": "Instead of plain database entries, a field journal with sketches, biological observations, maps and personal notes that changes as the protagonist learns more.",
+      "category": "Additional Features",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§11)",
+      "tags": [
+        "ui",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:31:59-05:00",
+      "decided_at": "2026-12-03T13:31:59-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:31:59-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "The Dreaming Statues",
+      "description": "Enormous statues across Veyr: ordinary monuments in the physical world, but in the Dreamlands they move, communicate and sometimes attack.",
+      "category": "Additional Features",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§11)",
+      "tags": [
+        "dreamlands",
+        "landmark"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:06-05:00",
+      "decided_at": "2026-12-03T13:32:06-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:06-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "Living Technology",
+      "description": "The ancient civilization built technology from living organisms: doors, elevators, weapons, even whole buildings may be biological entities.",
+      "category": "Additional Features",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§11)",
+      "tags": [
+        "world",
+        "tech"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:22-05:00",
+      "decided_at": "2026-12-03T13:32:22-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:22-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "The Three Moons of Veyr",
+      "description": "Three moons, each tied to a different phenomenon; their positions influence certain creatures, environmental conditions and Dreamlands stability.",
+      "category": "Additional Features",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§11)",
+      "tags": [
+        "world",
+        "mechanic"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:27-05:00",
+      "decided_at": "2026-12-03T13:32:27-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:27-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "Dream Echoes",
+      "description": "Encounters with people, creatures or events that are memories rather than real beings: some harmless, some give clues, some are imitations meant to deceive.",
+      "category": "Additional Features",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§11)",
+      "tags": [
+        "dreamlands",
+        "npc"
+      ],
+      "status": "approved",
+      "notes": "Clues only",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:44-05:00",
+      "decided_at": "2026-12-03T13:32:44-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:44-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Study: Dark Souls II",
+      "description": "For interconnected world design, unusual kingdoms, environmental storytelling and exploring remnants of ancient civilizations.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:54-05:00",
+      "decided_at": "2026-12-03T13:32:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:54-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "Study: Eternal Darkness: Sanity's Requiem",
+      "description": "For psychological horror, alternate realities, ancient entities and perception vs. reality.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:32:58-05:00",
+      "decided_at": "2026-12-03T13:32:58-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:32:58-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Study: Hyper Light Drifter",
+      "description": "For mysterious worldbuilding, ancient technology, stylized environments and storytelling through exploration.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:36:33-05:00",
+      "decided_at": "2026-12-03T13:36:33-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:36:33-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "Study: Shadow of the Colossus",
+      "description": "For isolation, monumental architecture, mysterious creatures and the hunter/hunted relationship.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference"
+      ],
+      "status": "approved",
+      "notes": "I like the element of betrayal of the natural order SotC parallels with this story",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:33:35-05:00",
+      "decided_at": "2026-12-03T13:33:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:33:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Study: The Elder Scrolls III: Morrowind",
+      "description": "For genuinely alien fantasy cultures, unusual ecology, strange architecture and distinctive religions.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:33:39-05:00",
+      "decided_at": "2026-12-03T13:33:39-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:33:39-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "Read: The Dream-Quest of Unknown Kadath",
+      "description": "Lovecraft's novella; probably the most important literary reference for the Dreamlands: strange cities, dream geography, alien inhabitants, increasingly bizarre journey.",
+      "category": "References",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§13)",
+      "tags": [
+        "reference",
+        "lovecraft"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:33:44-05:00",
+      "decided_at": "2026-12-03T13:33:44-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:33:44-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "Expand the protagonist's backstory",
+      "description": "Follow-up ChatGPT offered: a detailed backstory integrating motivations, personal conflicts and relationship with the Concord.",
+      "category": "Follow-up Topics",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (end)",
+      "tags": [
+        "next-step"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:33:54-05:00",
+      "decided_at": "2026-12-03T13:33:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:33:54-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "Outline early-game missions",
+      "description": "Follow-up ChatGPT offered: early contracts/missions that introduce key mechanics and factions, starting with the Hunter's first contract.",
+      "category": "Follow-up Topics",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (end)",
+      "tags": [
+        "next-step"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-01T21:30:04-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Design the weapon upgrade system",
+      "description": "Follow-up ChatGPT offered: a progressive upgrade system for the sword, covering how energy configurations are acquired and how upgrades open new areas.",
+      "category": "Follow-up Topics",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (end)",
+      "tags": [
+        "next-step"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-01T21:30:04-05:00",
+      "updated_at": "2026-12-03T13:34:05-05:00",
+      "decided_at": "2026-12-03T13:34:05-05:00",
+      "history": [
+        {
+          "at": "2026-12-01T21:30:04-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-03T13:34:05-05:00",
+          "status": "approved"
+        }
+      ]
+    }
+  ]
+}

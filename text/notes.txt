@@ -1,0 +1,13 @@
+Claude? Ofc
+Tripo3D? Ofc
+Meshy? Ofc
+PixelLab? Ofc
+ElevenLabs? Ofc
+3D or 2D? 3D
+Which game(s) should it mirror? The Legend of Zelda: Twilight Princess, Dark Souls I (predominantly)
+Other inspirations? The Lord of the Rings, The Hobbit (predominantly)
+pygame-ce, Godot, Phaser, or raylib? pygame-ce/moderngl (OpenGL 4.3)/numpy
+Udemy courses
+YouTube tutorials
+Other devs? Avir?
+Reddit? Not yet
