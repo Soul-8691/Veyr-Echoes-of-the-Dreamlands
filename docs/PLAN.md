@@ -1,10 +1,8 @@
 # Veyr: the current plan
 
-A summary of where the design stands on 14 December 2026. It's built from the **131 approved ideas** in [design/ideas.json](../design/ideas.json) and the **19 open conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs and (C5) are conflict IDs, so every statement can be traced back to the tracker.
+A summary of where the design stands on 14 December 2026. It's built from the **approved ideas** in [design/ideas.json](../design/ideas.json) and the **resolved conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs, and (C5) marks the conflict whose resolution settled a point, so every statement can be traced back to the trackers. The trackers are the source of truth; [DREAMLANDS.md](DREAMLANDS.md) is out of date.
 
-Where the approved ideas disagree, the plan doesn't pick a side. It shows a **Decision needed** block that lists the possibilities. When you settle a conflict in the Conflict Resolver, update the matching block here.
-
-> **How to read this:** plain text is settled. **Decision needed** blocks are open forks. *Undecided* items are ideas still pending in the tracker. Ruled-out ideas are listed at the end so they don't creep back in.
+All 18 conflicts between approved ideas have been resolved, and a fresh scan finds no new ones. The forks that remain are ideas still **pending** in the tracker, and a few loose ends the resolutions left behind. They're marked **Still open** below and collected in [§15](#15-still-open).
 
 ## Contents
 
@@ -13,7 +11,7 @@ Where the approved ideas disagree, the plan doesn't pick a side. It shows a **De
 3. [Setting](#3-setting)
 4. [The protagonist](#4-the-protagonist)
 5. [The Echoblade](#5-the-echoblade)
-6. [The two worlds](#6-the-two-worlds)
+6. [The Light World and the Shadow World](#6-the-light-world-and-the-shadow-world)
 7. [World structure and exploration](#7-world-structure-and-exploration)
 8. [Combat, enemies and bosses](#8-combat-enemies-and-bosses)
 9. [Contracts, scanning and mercy](#9-contracts-scanning-and-mercy)
@@ -22,7 +20,7 @@ Where the approved ideas disagree, the plan doesn't pick a side. It shows a **De
 12. [Faith and theme](#12-faith-and-theme)
 13. [Art and audio](#13-art-and-audio)
 14. [Technology](#14-technology)
-15. [Still undecided](#15-still-undecided)
+15. [Still open](#15-still-open)
 16. [Ruled out](#16-ruled-out)
 17. [Next steps](#17-next-steps)
 
@@ -30,24 +28,24 @@ Where the approved ideas disagree, the plan doesn't pick a side. It shows a **De
 
 ## 1. The game in one paragraph
 
-A low-poly 3D action-adventure Metroidvania. A licensed hunter for the Asterion Concord arrives on the ancient, alien, medieval planet Veyr, armed with the **Echoblade**, a living sword bonded to their arm whose energy beams fight enemies, open color-coded doors and solve puzzles. Veyr exists in two overlapping realities, and the hunter must cross between them to progress. Along the way they scan creatures, take on contracts, and slowly realize that neither the world nor the organization that sent them is what it seemed. Underneath sits a Christian structure (grace, laying down power, a "good catastrophe" ending) told Tolkien's way: through the world and the mechanics, never preached. The main inspirations are Metroid Prime 1/2, Zelda: Twilight Princess, Dark Souls, Lovecraft's Dreamlands, Morrowind and Tolkien.
+A low-poly 3D action-adventure Metroidvania. **Veyr-07**, a numbered hunter for the Asterion Concord, arrives on the ancient, alien, medieval planet Veyr. They're armed with the **Echoblade**, a living sword bonded to their arm whose energy beams fight enemies, open color-coded doors and solve puzzles. Veyr exists as a **Light World** and a **Shadow World**: the Shadow World is Veyr where the Dreamlands, the dream of a vast being called the Sleeper, have taken over. The hunter crosses between the two at mirrors and dream-inducing organisms, scans creatures and works through kill contracts. Slowly they discover that the Concord has a hidden agenda and that the Echoblade's ancient core is a temptation. The true ending asks them to lay that power down. Beneath it all sits a Christian structure told Tolkien's way, through the world and the mechanics, never preached. The main inspirations are Metroid Prime 1/2, Zelda: Twilight Princess, Dark Souls, Lovecraft's Dreamlands, Morrowind and Tolkien.
 
-> **Decision needed: the title.** The idea queue is named *Veyr: Echoes of the Dreamlands*, while the repository and the second ChatGPT session use *Veyr: Shadow Echoes*. The choice follows from C1: Dreamlands-led or Shadow-World-led.
+> **Still open: the title.** C1 made "Light World" and "Shadow World" the names the player sees, which fits *Veyr: Shadow Echoes*, the repository's name. The idea queue is still titled *Veyr: Echoes of the Dreamlands*. Pick one and rename the other.
 
 ## 2. Guiding principles
 
-- **Keep it simple.** Your review consistently cut complexity: no skill trees (#132), no species research sets (#128), no reality-bending artifacts (#134), no investigate-before-kill loop (#151), and all contracts are scan-and-kill (#61). Use this as a test for new ideas.
-- **Science, biology, religion and magic are intertwined.** Veyr's inhabitants don't distinguish between them, and the locals have their own explanations for things that are really scientific, biological or extradimensional (#1).
-- **Tone:** dark science-fantasy plus dark fairy-tale in the ordinary world, with cosmic Lovecraftian weirdness reserved for the other world (#2–#5).
+- **Keep it simple.** Your review consistently cut complexity: no skill trees (#132), no species research sets (#128), no reality-bending artifacts (#134), no investigate-before-kill loop (#151), no online co-op (C18), and kill contracts before the climax (#61, C8). Use this as a test for new ideas.
+- **Science, biology, religion and magic are intertwined.** Veyr's inhabitants don't distinguish between them (#1).
+- **Tone:** dark science-fantasy plus dark fairy-tale in the Light World; cosmic Lovecraftian weirdness in the Shadow World (#2–#5, C1).
 - **Five pillars** (#7–#11):
   1. Interconnected exploration.
   2. Two interconnected realities.
   3. Biomechanical combat.
   4. Scientific investigation in a fantasy world.
   5. Cosmic mystery and atmosphere.
-- **The Echoblade is the centerpiece of every system:** weapon, key, scanner and research tool (#97).
+- **The Echoblade is the centerpiece of every system:** weapon, key, scanner and research tool (#97, C16).
 - **Faith lives in the mechanics, not the set dressing** (#165, #166). See [§12](#12-faith-and-theme).
-- **Inner consistency:** keep rules, languages, history and physics consistent. No modern slang, no lore that contradicts itself (#171).
+- **Inner consistency:** keep rules, languages, history and physics consistent (#171).
 
 ## 3. Setting
 
@@ -57,9 +55,24 @@ A low-poly 3D action-adventure Metroidvania. A licensed hunter for the Asterion 
 - forests that talk in light
 - dead civilizations whose machines still run
 
-Civilizations have risen and fallen many times. Some worship leftover technology as gods; others fear it as cursed (#14). Veyr may be the physical form of something far larger (#15). Each region has its own explanation of the great catastrophe, and the factions disagree about what should happen to the two worlds (#150).
+Civilizations have risen and fallen many times. Some worship leftover technology as gods; others fear it as cursed (#14). Each region has its own explanation of the Shadowing, and the factions disagree about what should happen to the two worlds (#150).
 
-The world is **fallen but still good**: corruption is a sickness on a world meant to be bright, and monsters are twisted creatures, not stand-ins for real-world peoples (#168).
+The world is **fallen but still good**. Corruption is a sickness on a world meant to be bright, and monsters are twisted creatures, not stand-ins for real-world peoples (#168).
+
+### Cosmology (C6)
+
+**The Sleeper is created, not the Creator** (#199). It is an immense created being, or a fallen power, whose dreams warp Veyr.
+- Many cultures mistake it for a god, and the Vaelith wrongly believe it made Veyr.
+- The world's true **Source** is good and mostly unseen. It acts through grace, providence and the final eucatastrophe.
+- The Lovecraftian horror of the Dreamlands is what reality looks like when it is cut off from that Source.
+- References to "the gods" (as in your #180 note) are the people's mistaken worship, or are replaced with the single unnamed Source.
+
+### Religion (C7)
+
+**Two layers** (#200):
+- **The surface:** Veyr's cultures have visible, constructed religions in the Zelda style, with temples, priests and rites. Some worship ancient technology or the Sleeper. None of them preaches to the player.
+- **The structure:** the Christian meaning, through a Protestant (Baptist) lens (#190), lives in the mechanics, symbols and ending (Tolkien's way, #166). The lamp shrines are the one quiet, simple exception.
+- **Sacred acts are always optional** (#176).
 
 ### Peoples (#35–#40)
 
@@ -67,54 +80,51 @@ Every species is genuinely alien. Each one may be an ally, indifferent, or oppos
 
 | People | Summary | Role |
 |---|---|---|
-| **Vaelith** | Tall, translucent-skinned scholars of monasteries and observatories; believe dreams underlie physical existence | Allies and sources of lore; some see you as an invader |
-| **Kharuun** | Reptilian warrior clans built on hunting and ancestry | Both enemy and ally |
+| **Vaelith** | Tall, translucent-skinned scholars of monasteries and observatories; believe dreams underlie physical existence, and name the Shadow's source "the Dreamlands" | Allies and sources of lore; some see you as an invader |
+| **Kharuun** | Reptilian warrior clans built on hunting and ancestry | Both enemy and ally; fights against them end in defeat, not death (C8) |
 | **Mycori** | Fungal collective sharing millennia of memory through an underground network | Neutral |
 | **Nhal** | Aquatic people of the subterranean oceans who sense dimensional disturbances | Mysterious, possibly hostile |
-| **Somnari** | Dream-born natives with unstable bodies who manipulate memory and perception | Ally, hostile or incomprehensible |
+| **Somnari** | Dream-born natives of the Shadow World with unstable bodies who manipulate memory and perception | Ally, hostile or incomprehensible |
 
-*Undecided:* a second set of factions from the Shadow Echoes session: the Remnants, the Veiled, the Ascendants, the Wardens and the Unbound (#137).
+*Still open:* a second set of factions from the Shadow Echoes session: the Remnants, the Veiled, the Ascendants, the Wardens and the Unbound (#137).
 
-### The Asterion Concord
+### The Asterion Concord (C4)
 
-The interstellar scientific organization that employs the hunter (#16). It studies unusual planets, contains dangerous organisms and recovers lost knowledge. Its objectivity creates moral tension: a "dangerous" organism may be sacred to a native culture, and an "infection" may be essential to an ecosystem (#17). It sends orders through the Echoblade instead of a radio. Later, the hunter receives messages the Concord denies sending, and discovers it has been using the sword to collect data on them (#155).
+The interstellar scientific organization that employs the hunter (#16). Its objectivity creates moral tension: a "dangerous" organism may be sacred to a native culture (#17).
 
-> **Decision needed: what the Concord really is (C4).**
-> - **Rational front, hidden agenda:** most staff believe in its stated mission, but its leadership has a goal that the climax reveals, after which the player can resist it. This matches your notes on #186 and #191.
-> - **Well-meaning but blind:** there is no secret villainy. The Concord is sincerely wrong, and the climax reveals the damage its objectivity causes.
->
-> **Housekeeping (C19):** you chose the name "Asterion Concord" over "Mnemonic Authority" (#94), but #155 still says Mnemonic Authority. Update its text.
+- **Rational front, hidden agenda** (#197). Publicly, and to most of its own staff, the Concord is a rational scientific body. Its leadership has a hidden purpose for Veyr, revealed at the climax. From then on the player can resist it, and mercy becomes possible.
+- **It talks through the sword.** The Concord sends orders through the Echoblade's interface. Later come messages it denies sending, and the discovery that it has been using the sword to collect data on the hunter (#155).
 
-### Cosmology and religion
-
-> **Decision needed: what sits at the top of the cosmos (C6).**
-> The Lovecraftian ideas make the Sleeper "beyond good and evil", possibly Veyr's creator or its dreamer (#15, #62, #63). The faith ideas want a good Source, a world that has turned from it (#168), and final victory belonging to God (#175). Your chosen tradition is Protestant (Baptist) (#190). Your note on #180 also mentions "the gods".
-> - **The Sleeper is created, not the Creator:** cultures and the Vaelith mistake it for a god. The true Source is mostly unseen and acts through grace and the ending. The Dreamlands' horror is what reality looks like when cut off from that Source.
-> - **Keep the cosmos ambiguous:** the Christian layer is something players can apply for themselves, with no in-world Creator figure.
-
-> **Decision needed: how visible religion is (C7).**
-> #166 says no sermons and no institutional church. Your note on #190 says "both Tolkien's and Zelda's way".
-> - **Two layers:** Veyr's cultures have visible, constructed religions (temples, priests, rites, some worshipping technology or the Sleeper), while the Christian meaning stays in the structure, mechanics and ending.
-> - **Tolkien's way only:** minimal visible religion and no priesthoods.
+> **Still open:** what the hidden agenda actually is. #197 suggests capturing the Sleeper, or harvesting the Echoblade's data on the hunter.
 
 ## 4. The protagonist
 
-A licensed Concord hunter: part bounty hunter, part xenobiologist, part relic investigator, part monster hunter (#18). They're known by the designation **Veyr-07** (#93). They begin as a detached professional and gradually become invested in the people and creatures they were sent to study or eliminate (#6). Their gear is part exoskeleton, part living organism and part ancient weapon (#19). They start with few abilities and grow through recovered technology and biological adaptation (#48).
+**Veyr-07: a replaceable asset, not a chosen one** (#202, C9). The protagonist is a skilled, licensed Concord hunter: part bounty hunter, xenobiologist, relic investigator and monster hunter (#18, #93). But they are only one of many numbered operatives, with no prophecy or special bloodline.
 
-> **Decision needed: small pilgrim or elite hunter? (C9)**
-> #170 wants a humble, unchosen hero who is never a Christ figure, while #18 describes an elite operative. Your note on #170 says the game should branch on player choices.
-> - **Elite to the Concord, small in the world:** Veyr-07 is a skilled but replaceable numbered asset, with no destiny, and out of their depth on Veyr.
-> - **Drop the "small hero" principle:** keep #18 as written.
+On Veyr they are an outsider out of their depth. Their arc moves from detached professional (#6) to someone humbled and changed, and the player's choices decide how far that change goes. This fits the faith principle of a small hero who is never the Christ figure (#170).
 
-*Undecided:* expand the protagonist's backstory (#89, approved as a follow-up task).
+Their gear is part exoskeleton, part living organism, part ancient weapon (#19). They start with few abilities and grow through recovered technology and biological adaptation (#48).
+
+*Still open:* expanding the backstory (#89, an approved follow-up task).
 
 ## 5. The Echoblade
 
-A living sword surgically bonded to the arm (#96). It is at least partly biological, it switches between energy configurations, and it gains abilities from components found while exploring (#20). It visibly evolves as it's upgraded: tendrils spread up the arm, energy channels and new blade shapes appear (#135).
+A living sword surgically bonded to the arm (#96). It switches between energy configurations, gains abilities from components found while exploring (#20), and visibly evolves as it's upgraded (#135). **The Echoblade does the scanning** (C16): the scanner's sensory organ (#55) is part of the blade, not the armor.
 
-### Energy types
+### Two parts: the blade and the burden (C12)
 
-Each type works as a weapon *and* as an exploration tool, and opens a matching color-coded door seal (#98, #115). Your note on #98 adds Frost.
+**The Echoblade's ancient core is the burden** (#205). The Echoblade is two things:
+- **The living blade**, bonded to the hunter.
+- **An ancient technological core**, grafted in by the Concord. The core:
+  - grants the most powerful abilities
+  - "suggests" itself at weak moments (#186)
+  - reports on the hunter to the Concord (#155)
+
+In the final act the player may purge the core. That is the path to the true ending, and it leaves them a humbler living blade. The blade itself never feeds on kills (#24 stays denied).
+
+### Seven energy types (C14)
+
+The decision in C14 was to use these names everywhere (#206). Each type opens a matching color-coded door seal, and each has both a combat use and an exploration use (#98, #115).
 
 | Type | Color | Uses |
 |---|---|---|
@@ -123,84 +133,82 @@ Each type works as a weapon *and* as an exploration tool, and opens a matching c
 | **Verdance** | Green | Interacts with organisms; wakes biological machinery |
 | **Volt** | Yellow/purple | Powers generators; stuns machines; disables shields |
 | **Solace** | White/gold | Reveals hidden architecture; temporary bridges; weakens shadow enemies |
-| **Umbral** | Black | Manipulates other-world structures; passes dimensional barriers |
-| **Frost** | White | Freezes objects |
+| **Umbral** | Black | Manipulates Shadow World structures; passes dimensional barriers |
+| **Frost** | White | Freezes objects and liquids |
 
-In the late game, **combination locks** need two energies in sequence (#115). Enemies have **layered defenses** that need more than one type (#59).
+- **Combination locks:** late-game doors need two energies in sequence (#115).
+- **Layered defenses:** enemies that need more than one energy, e.g. freeze an armored shell with Frost, then strike with Pyre (#59, #206).
 
-> **Decision needed: energy names (C14).** #59's example still uses Lunar and Solar from the older five-configuration set (#21, pending), and the door-seal list (#115) leaves out Frost. The suggested fix is to use the seven names above everywhere and deny #21.
+### Ranged attack (C13)
 
-> **Decision needed: how the ranged attack works (C13).**
-> - **Crescent swing only:** swinging releases a crescent of light (#23, #58), and there's no transforming mode.
-> - **Transforming ranged form:** the blade shifts into a ranged configuration for beams (#126), and the crescent becomes the charged melee swing.
+**Crescent swing only.** Swinging the blade releases a crescent of light (#23), and the charged attack is a ranged crescent (#58). The blade doesn't transform into a separate ranged form.
 
-> **Decision needed: tool or temptation? (C12)**
-> Your note on #186 makes the Echoblade the tempting object with a will, which you can strip of its ancient technology in the final act. You previously denied a sword that feeds on kills and isn't fully under your control (#24).
-> - **The core is the burden, the blade remains:** the Concord-grafted ancient core grants the strongest powers, tempts you and reports on you. The true ending purges the core and leaves a humbler living blade.
-> - **A separate burden object:** the Echoblade stays a trusted tool.
+*Still open:* the upgrade list (#99), Biological Assimilation (#133), and designing the upgrade system itself (#91, an approved follow-up task).
 
-> **Decision needed: where scanning lives (C16).**
-> - **In the Echoblade:** this fits #96 and #97, and #55's sensory organ becomes part of the blade.
-> - **In the armor:** this is #55 as written.
+## 6. The Light World and the Shadow World
 
-*Undecided:* the upgrade list (#99), Biological Assimilation (#133), and designing the upgrade system itself (#91, an approved follow-up task).
+### What the Shadow World is (C1)
 
-## 6. The two worlds
+**The Shadow World is the Dreamlands overtaking Veyr** (#195).
+- **The Light World** is Veyr as it was.
+- **The Shadow World** is Veyr after **the Shadowing** (#95), the Dreamlands (the Sleeper's dream) bleeding into reality (#34).
+- The Shadow World takes everything that was planned for the Dreamlands: palette, impossible geometry, soundscape, dream-born inhabitants, and the influence of *The Dream-Quest of Unknown Kadath* (#25, #72, #75, #88).
+- "Dreamlands" survives as the in-world name scholars such as the Vaelith use for the source of the Shadow.
+- Neither world is safe.
 
-This is the largest unresolved area. Approved ideas describe **two different second worlds**.
+### Room layout (C2)
 
-- **The Dreamlands model** (#8, #25–#34): a real parallel reality behind the physical world with its own geography, ecosystems, inhabitants and history. It isn't a dream sequence. Ideas in this model:
-  - counterpart pairs: upside-down forests, impossible palaces, oceans of darkness (#26)
-  - memory architecture that reshapes to open routes (#29)
-  - doors that lead elsewhere depending on approach (#31)
-  - creatures that exist in only one world (#30)
-  - the Dreamlands slowly bleeding into reality (#34)
-- **The Light/Shadow model** (#95, #101, #161, #162): the **Shadowing** created an overlapping reality. The Light World is the world before it, ruined but recognizable. The Shadow World is the same land distorted by hostile organisms and impossible phenomena. Neither world is safe.
+**Rooms share a footprint across the worlds** (#196). Every room exists in both worlds with the same footprint and door positions, as in Metroid Prime 2: Echoes (#73).
 
-Both models agree on these points:
-- The worlds influence each other: a place blocked in one world can open through the other (#28).
+Everything inside the room differs: objects, platforms, hazards, enemies, water levels, lighting and materials (#101). Counterpart pairs, such as upside-down forests and impossible palaces (#26), and shared landmarks (#33) come from those differences, not from different geography.
+
+### Switching worlds (C3)
+
+**Only at fixed portals:** mirrors, and dream-inducing organisms placed in rooms (#27). There is no switch-anywhere upgrade. **Astral Projection** (#54) is a limited exception for specific puzzles: your body stays behind while your mind crosses over.
+
+### How the worlds interact
+
+- A place blocked in one world can open up through the other (#28).
 - Actions in one world can affect the other, used sparingly and with a lore reason (#105).
-- Shared landmarks change appearance and function between worlds (#33).
-- Each world is only accessible from within itself, so there are no shots through the boundary (your note on #100).
-
-> **Decision needed: what the second world is (C1).**
-> - **The Shadow World is the Dreamlands overtaking Veyr:** "Light World" and "Shadow World" are the names the player sees. The Shadowing is the Sleeper's dream spilling into reality, so all the Dreamlands art, audio and creatures apply to the Shadow World. Scholars still call its source "the Dreamlands".
-> - **Dreamlands only:** drop the Light/Shadow framing.
-> - **Light/Shadow only:** the Shadow World has no dream origin.
-> - **Three layers:** Light, then Shadow, then a deep late-game Dreamlands. This roughly triples the art workload for those rooms.
-
-> **Decision needed: shared room layouts (C2).**
-> #25 says the worlds aren't a 1:1 mirror, but your note on #73 says they should share the same "room spaces", like Metroid Prime 2: Echoes.
-> - **Same footprint, different contents:** every room exists in both worlds with the same footprint and doors; everything inside differs.
-> - **Mostly shared:** a few special rooms diverge.
-> - **Independent maps** linked only at transition points.
-
-> **Decision needed: when you can switch (C3).**
-> #27 allows switching only at mirrors and dream-inducing organisms (your note). #102 adds switch-anywhere later, but you're unsure about the Phase Anchor. Astral Projection (#54) sends only your mind across.
-> - **Fixed portals only:** mirrors and organisms, with Astral Projection as a limited puzzle exception.
-> - **Fixed portals early, switch anywhere late.**
-> - **Checkpoints double as switch points**, with mirrors and organisms in between.
+- Each world is reachable only from within itself, so nothing is shot through the boundary (your note on #100).
+- Some enemies exist or can be harmed in only one world (#30).
+- Memory architecture reshapes to open new routes (#29).
+- A door may lead somewhere different depending on which way you approach it (#31).
 
 ## 7. World structure and exploration
 
 - **Interconnected, not open world:** a large world that unfolds region by region, like Metroid Prime 1/2. Rooms connect through doors with gated locks (#41).
-- **Region template:** every region has its own look, ecosystem, civilization and history, a central mystery, several interconnected areas, a major creature or boss, and an other-world version (#42).
+- **Region template:** every region has (#42):
+  - its own look and ecosystem
+  - a civilization and history
+  - a central mystery
+  - several interconnected areas
+  - a major creature or boss
+  - a Shadow World version
 - **Room types:** combat, puzzle, exploration, boss, safe, traversal, archive, transition, and hunting rooms (#114).
 - **Shortcuts** loop back to region entrances, in the style of Souls and Prime (#116).
-- **Regions change on revisits** as the story escalates. The change is driven by plot progress, not by time spent there (#64, and your note on denied #32).
-- **The map** shows rooms and connections with colored door icons, separate Light and Shadow layers plus a combined view, and custom markers. There's no "Echo Map" (#117).
-- **Traversal abilities** (#49–#54): Spectral Sight, Kinetic Dash, Phase Step, Gravity Anchor, Biological Resonance and Astral Projection.
+- **Regions change on revisits** as the Sleeper's influence escalates. The change is driven by plot progress, not time spent (#64, and your note on denied #32).
+- **The map** shows rooms and connections, with colored door icons, separate Light and Shadow layers plus a combined view, and custom markers. There's no "Echo Map" (#117).
 - **Artifact tiers** (#131):
   - Major artifacts unlock energy types and abilities.
-  - Minor artifacts give permanent stat boosts.
+  - Minor artifacts are the main source of permanent stat boosts, including max health (C8).
   - Rare relics carry lore.
 - **Scan-only secrets:** some things are only found by scanning (#130).
 
-> **Decision needed: abilities that copy energy types (C15).** Spectral Sight overlaps with Solace, Phase Step with Umbral, and Biological Resonance with Verdance.
-> - **The beams do it:** drop the duplicate abilities.
-> - **Split by job:** abilities move you (dodge, visor mode, scan effect), and beams open the world.
+### Abilities: abilities move you, beams open the world (C15)
 
-*Undecided:* the region list. There are two competing sets:
+| Ability | Role |
+|---|---|
+| **Spectral Sight** | A visor mode for scanning hidden things (#49) |
+| **Kinetic Dash** | Crosses gaps and evades attacks (#50) |
+| **Phase Step** | A dodge through enemies or thin barriers (#51) |
+| **Gravity Anchor** | Traverses unusual surfaces (#52) |
+| **Biological Resonance** | A scan effect on organisms (#53) |
+| **Astral Projection** | Limited, puzzle-specific crossing into the Shadow World (#54) |
+
+The energy beams handle doors and puzzle objects.
+
+*Still open:* the region list. There are two competing sets:
 - **First ChatGPT session (#43–#47):**
   - Ashen Marches / Kingdom of Yesterday
   - Verdant Sepulcher
@@ -216,12 +224,12 @@ Both models agree on these points:
   - Umbral Cathedral
   - The Origin
 
-Also undecided are the overworld chain linking regions (#113) and the cathedral bell puzzle (#103).
+Also open are the overworld chain linking regions (#113) and the cathedral bell puzzle (#103).
 
 ## 8. Combat, enemies and bosses
 
 - **Deliberate and weighty:** positioning and observation matter more than acrobatics (#57).
-- **Moveset:** light attack, energy-infused heavy attack, charged attack, configuration switch, parry and dodge. There's **no finisher**, and defeated enemies burst into health and ammo pickups, as in Metroid Prime (#58 and your note).
+- **Moveset:** light attack, energy-infused heavy attack, charged crescent, configuration switch, parry and dodge. There's **no finisher**, and defeated enemies burst into health and ammo pickups, as in Metroid Prime (#58 and your note).
 - **Enemy families:** Shadowborn, Organics, Sentinels, Echoforms, Apex Predators and Collectors, "plus more" (#119).
 - **Behaviors:**
   - stalking from a distance and playing dead
@@ -233,51 +241,51 @@ Also undecided are the overworld chain linking regions (#113) and the cathedral 
   These come from #120. There's also a simple ecosystem: creatures hunt each other, compete for territory and return to nests (#156).
 - **Encounters:** some creatures are met long before you can beat them (#124). Some cosmic entities aren't hostile (#125). Some enemies and bosses take on new forms (#123).
 - **Bosses as discoveries:** colossal beasts, ancient guardians, organisms with organs to destroy, dimensional entities exposed by switching worlds, rival hunters, and machine intelligences (#121).
-- **Echo Doppelgangers** are the secondary antagonist, like Dark Samus. Echoes of the hunter first appear as glimpses, then as rivals with their own upgrades (#153 and your note).
+- **Echo Doppelgangers** are the secondary antagonist, like Dark Samus (#153). Echoes of the hunter first appear as glimpses, then as rivals with their own upgrades. The doppelganger is also the pursuer you can spare: it warns you about your own power, and in the true ending it helps you purge the core (#187).
 - **Fusion-style set pieces:** labs of failed Echoblade replicas, mimics, and areas where some abilities are temporarily lost (#157).
-- **Fight corruption, not people** (#191). Your note adds that sparing only becomes possible after the climax.
 
 ## 9. Contracts, scanning and mercy
 
-- **Concord contracts** are a core mechanic. Each lists the target's ID, last known location, threat class, known biology, research objectives and reward (#60). **All contracts are scan-and-kill**, to keep the game simple (your note on #61).
-- **Scanning** analyzes anatomy, weaknesses, inscriptions, architecture, hazards, anomalies, history and customs (#55). Its location is still open (C16).
+- **Concord contracts** are a core mechanic. Each lists the target's ID, last known location, threat class, known biology, research objectives and reward (#60).
 - **The Hunter's Journal** replaces a dry database with sketches, observations, maps and personal notes that change as you learn (#78).
+- **Scanning** is done by the Echoblade. It analyzes anatomy, weaknesses, inscriptions, architecture, hazards, anomalies, history and customs (#55, C16).
 
-> **Decision needed: killing vs. mercy (C8).**
-> - **What clashes:**
->   - Your notes make every contract scan-and-kill and allow sparing only after the climax.
->   - #191 says fight corruption, not people, yet #37 has a contract on a Kharuun warlord and #119 lists rival hunters as enemies.
->   - #181 wants most max-health growth to come from mercy, which would then only start late. #131 already gives health through artifacts.
-> - **Option 1: kill creatures before the climax, mercy after.**
->   - Contracts target creatures only.
->   - Max health comes mainly from artifacts.
->   - After the climax, mercy grants a few extra health upgrades.
->   - Kharuun and rival-hunter fights end in defeat, not death.
-> - **Option 2: allow some mercy from the start,** so #181 stays as written.
+### Mercy unlocks at the climax (C8, #201)
+
+- **Contracts target creatures, never people.** Before the climax, every contract is scan-and-kill (#61).
+- **Humanoid fights:** encounters with the Kharuun (#37) and with rival hunters, the Collectors (#119), are duels that end in defeat rather than death, or are against corrupted individuals. This fits "fight corruption, not people" (#191).
+- **After the Concord's agenda is revealed,** the player can spare creatures and redeemable bosses.
+- **Max health** comes mainly from minor artifacts (#131). Acts of mercy after the climax grant a few extra health upgrades.
 
 ## 10. Checkpoints and death
 
-- **Echo Anchors** are ancient structures that stabilize the boundary between worlds. They let you save, heal, fast travel, upgrade the Echoblade and read the archive. Resting respawns ordinary enemies (#146).
-- **Wayside chapels:** small roadside shrines with a lamp, a bench and a spring. Resting is a vigil, and lighting a new lamp spreads a little light (#177). Your note says Echo Anchors could be these lamps.
-- **On death you restart at your last save** (your note on denied #147). Nothing is dropped.
-- **Stewardship:** you might give away ammo at shrines (your note says "to the gods"), and it's restored when you revive (#180 and your note). The overall loop teaches generosity rather than hoarding.
+### Echo Anchor lamp shrines (C11, #204)
 
-> **Decision needed: one checkpoint or two? (C11)** The suggested merge is **Echo Anchor lamp shrines**: quiet wayside shrines built around an ancient lamp that anchors the boundary between worlds.
+Checkpoints are small wayside shrines built around an ancient lamp, the Echo Anchor, which stabilizes the boundary between worlds. They are quiet and beautiful, not churchy.
+- Lighting a new one spreads a little light into the surroundings.
+- They save, heal, offer fast travel and Echoblade upgrades.
+- Resting respawns ordinary enemies.
+- They are not portals between worlds (C3).
 
-> **Decision needed: what death means (C10).**
-> #178 makes death part of the story, with NPCs remembering it. #179 dims the hunter after repeated deaths, with repentance automatic on respawn (your note). Both conflict with simply reloading a save.
-> - **Reload the save, and keep the meaning in the presentation:** respawning is framed as being raised, with no NPC memory and no dimming.
-> - **A persistent world:** respawn at the checkpoint with world state kept, so #178 and #179 work as written.
+### Death reloads the last checkpoint (C10, #203)
+
+- On death you wake at the last shrine, with the world state of that save.
+- Waking is framed visually as being raised rather than a game over (#178), but that is framing only: NPCs don't remember your deaths.
+- There's no despair dimming and no dropped currency.
+- **Stewardship** (#180): ammo you offer at shrines is restored when you revive. The game keeps a generosity-over-hoarding theme while staying simple.
 
 ## 11. Story, antagonist and endings
 
-### What's settled
+### The Sleeper
 
-- **The Sleeper** (#62) is an enormous entity beyond the Dreamlands whose dreams shape reality. The Vaelith think it created Veyr; the Concord thinks it's a planet-destabilizing organism.
-- **The Sleeper is waking, and Veyr may be its dream** (#63):
+- **The Sleeper** (#62, #199) is a vast created being whose dreams warp Veyr. The Vaelith wrongly think it created Veyr; the Concord thinks it's a planet-destabilizing organism.
+- **It is waking, and Veyr may be its dream** (#63):
   - If it wakes, Veyr may end.
-  - If it dies, the Dreamlands may collapse.
+  - If it dies, the Shadow World may collapse.
   - If it keeps dreaming, the world grows unstable.
+
+### How the story unfolds
+
 - **A looming catastrophe without a timer** (#148), in the spirit of Majora's Mask:
   - regional disturbances
   - NPCs whose routines shift
@@ -285,48 +293,37 @@ Also undecided are the overworld chain linking regions (#113) and the cathedral 
 - **Important NPCs speak cryptically** at first, then become understandable as you learn more (#149).
 - **Environmental storytelling** (#144):
   - a village barricaded from the inside
-  - a battlefield that holds the dead in one world and soldiers still fighting in the other
+  - a battlefield that holds the dead in the Light World and soldiers still fighting in the Shadow World
   - clocks all stopped at the same time
   - an ancient machine that recognizes you
-- **Echo Recordings** (#145): the Echoblade reconstructs past events as translucent projections, and revisiting a room can reveal a different one.
-- **Dream Echoes** (#82): memories met as people or events. They give clues only.
-- **The Sleeper endings** (#68):
-  - **Preservation:** the Sleeper doesn't wake; the physical world is saved and the Dreamlands stagnate.
-  - **Awakening:** Veyr is transformed.
-  - **Severance:** the worlds are separated and their inhabitants changed.
-- **Endings depend on choices made throughout play,** not a final dialogue choice (#69). Your note on #170 adds that there should be multiple paths.
-- **The faith-shaped finale ideas:**
-  - A ruler clings to a dying light; only laying power down breaks the loop (#182).
-  - A eucatastrophe: rescue comes from outside the player when all seems lost (#169, #175).
-  - The tempting object decides the ending (#186). Your note makes it the Echoblade, purged in the final act while you resist the Concord.
-  - The pursuer you spared helps you at the end (#187). Your note makes this the doppelganger, which warns you about your own power and helps you rid yourself of the Echoblade's technology.
+- **Echoes of the past** (C17, #207): scanning residue makes the Echoblade project translucent reconstructions of past events or people. They give only clues and lore; they never fight or deceive. Some figures are distorted or missing, and revisiting a place can reveal another fragment. This one system replaces both Dream Echoes and Echo Recordings.
 
-> **Decision needed: the shape of the finale (C5).**
-> - **Unify:**
->   - **Preservation:** obey the Concord and use the Echoblade's full power to suppress the Sleeper. The world survives, but the cycle continues.
->   - **Awakening:** seize the power for yourself, and the dream collapses.
->   - **True ending (replaces Severance):** lay down the Echoblade's ancient technology. You may fail at the brink alone, but the spared doppelganger helps you and rescue arrives from outside you.
-> - **Keep the Sleeper endings as written** and express the faith ideas only as the tone of the Severance ending.
+### Endings (C5, #198)
 
-> **Decision needed: one memory system or two? (C17)**
-> - **Merge** Echo Recordings and Dream Echoes into one system of clue-only projections.
-> - **Keep both:** Dream Echoes appear on their own in the other world, and Echo Recordings appear when you scan.
+The Echoblade's core is the burden, and the Sleeper is what's at stake. Which endings are available depends on choices made during play, not on a final dialogue choice (#69).
 
-*Undecided:* the act structure. Options are five acts (#65) or four (Collector, Echoes, Origin, Unbound; #158). Also undecided:
-- extra endings Convergence, Inheritance and Unbound (#159)
+| Ending | What happens |
+|---|---|
+| **Preservation** | Obey the Concord and use the Echoblade's full power to suppress the Sleeper. The world survives, but the cycle continues. |
+| **Awakening** | Seize the core's power for yourself. The dream collapses. |
+| **True ending** (replaces Severance) | Lay down the Echoblade's ancient technology. You may fail at the brink alone. If you spared the doppelganger, it helps you, and deliverance arrives from outside you: the eucatastrophe (#169, #175, #182). |
+
+*Still open:*
+- the act structure: five acts (#65) or four (Collector, Echoes, Origin, Unbound; #158)
+- extra endings: Convergence, Inheritance and Unbound (#159)
 - the twist that the sword and the organization caused the catastrophe (#160)
-- side quests #138–#143 (the Last Archivist, the Silent Village, the Missing Expedition, A Necessary Sacrifice, the False Classification, delayed consequences)
-- outlining early-game missions (#90)
+- the side quests (#138–#143)
+- outlining the early-game missions (#90)
 
 ## 12. Faith and theme
 
-The Christian layer follows [CHRISTIANITY.md](CHRISTIANITY.md). Your chosen lens is Protestant (Baptist) (#190).
+The Christian layer follows [CHRISTIANITY.md](CHRISTIANITY.md), through a Protestant (Baptist) lens (#190), and is realized through the decisions above: cosmology (C6), religion (C7), the burden (C12), mercy (C8) and the endings (C5).
 
 - **Theology lives in the mechanics.** For every system, ask what doing it a hundred times teaches (#165).
 - **Applicability, not allegory.** No sermons and no one-to-one "this character is Jesus" figures (#166).
-- **Break the loop with grace from outside.** The way through is giving yourself up, not seizing power (#167).
+- **Break the loop with grace from outside.** The way through is laying down power, not seizing it (#167). This is the true ending.
 - **An earned eucatastrophe.** The catastrophe must be real, and the player should nearly fail (#169).
-- **The hero is small and never the Christ figure** (#170). See C9.
+- **The hero is small and never the Christ figure** (#170, #202).
 - **Providence with freedom.** Unseen guidance sets up choices without making them (#174).
 - **Victory belongs to God, not the player** (#175).
 - **Never force sacred acts, and never base enemies on real-world peoples or faiths** (#176).
@@ -334,85 +331,90 @@ The Christian layer follows [CHRISTIANITY.md](CHRISTIANITY.md). Your chosen lens
 - **Visible souls:** spiritual states shown through light, color, sound and posture. Blessed places get open vowels in their names; corrupted ones get harsh sounds (#173).
 - **Dungeons as descents** with biblical shapes but no biblical names: a beast's belly, a drowned city, a furnace with a fourth figure, a final harrowing (#184).
 - **The idolatry knight:** a sincere knight chases a created light and is saved only by being found (#185).
-- **Fellowship:** companions help but never replace you, and online co-op is wordless help (#183). Your note says this needs online co-op.
 - **Write the mythology first:** a creation and fall myth, the previous age, and the origin of the burden. Reveal them in Souls-style fragments (#192).
 
-> **Decision needed: isolation vs. fellowship (C18).**
-> Shadow of the Colossus and Metroid Prime isolation (#7, #86) pull against #183.
-> - **Alone in the field, fellowship at the edges:** companions are found at shrines and hubs, and online help is limited to wordless signs or boss summons.
-> - **Drop online co-op** to keep the scope down.
+### Fellowship (C18)
 
-Also see C6 (cosmology), C7 (visible religion) and C12 (the Echoblade as the burden) above.
+**There is no online co-op.** Companions are NPCs only. Field exploration stays solitary, in the spirit of Shadow of the Colossus and Metroid Prime (#7, #86).
+
+> **Still open:** the fellowship idea itself (#183) is marked **Revisit**. Decide whether NPC companions whose friendships deepen stay in the game, now that co-op is gone.
 
 ## 13. Art and audio
 
 - **Style:** low-poly, Morrowind-like models with atmospheric lighting, strong silhouettes and carefully chosen textures (#70 and your note).
-- **The ordinary world:** muted greens, browns, grays and blues, heavy fog, strong directional light, and only deliberate glows (#71).
-- **The other world:** deep purples, pale blues, desaturated pinks, unnatural greens and near-black spaces. **Only the other world has impossible geometry**, as a nod to Lovecraft (#72 and your note).
-- **Shared geometry:** both worlds reuse the same room spaces with different objects and environments (#73 and your note).
-- **The Light/Shadow visual table** (#161):
-
-  | | Light | Shadow |
-  |---|---|---|
-  | **Lighting** | Warm, natural | Unnatural |
-  | **Vegetation** | Green, overgrown | Black, bioluminescent |
-  | **Architecture** | Stone and wood | Fused, organic |
-  | **Water** | Reflective | Black, sometimes suspended |
-
-  This palette overlaps #71/#72 and is resolved by C1.
+- **Light World:** muted greens, browns, grays and blues, heavy fog, strong directional light, and only deliberate glows (#71). Lighting is warm and natural, vegetation green and overgrown, architecture stone and wood, water reflective (#161).
+- **Shadow World:** the Dreamlands palette (#72, C1).
+  - Deep purples, pale blues, desaturated pinks, unnatural greens and near-black spaces.
+  - Black and bioluminescent vegetation; fused, organic architecture; black water that is sometimes suspended (#161).
+  - **Only the Shadow World has impossible geometry**, as a nod to Lovecraft.
+- **Shared geometry:** both worlds reuse the same room footprints with different objects and materials (#73, #196).
 - **Audio:**
-  - The ordinary world has orchestral drones, medieval instruments, wind and wildlife, and biomechanical sounds (#74).
-  - The other world has reversed textures, distant choirs, and melodies that shift on revisits (#75). It sometimes carries stray sounds from the ordinary world (#77).
+  - The Light World has orchestral drones, medieval instruments, wind and wildlife, and biomechanical sounds (#74).
+  - The Shadow World has the Dreamlands soundscape: reversed textures, distant choirs, melodies that shift on revisits (#75), and stray sounds from the Light World (#77).
   - Each region has one theme with a version for each world, crossfading when you switch (#162). Music plays throughout, since you denied #76.
 
 ## 14. Technology
 
 - **Stack:** pygame-ce, ModernGL (OpenGL 4.3) and NumPy. You've ruled out switching to Godot (#194).
 - **Asset tools** (from [text/notes.txt](../text/notes.txt)): Tripo3D, Meshy and PixelLab for art, and ElevenLabs for voice.
-- *Undecided:*
-  - data-driven rooms that store both world states and share geometry (#163)
-  - two candidate vertical slices: a corner of the Verdant Expanse (#164), or a faith-themed slice with a home village, chapel, death loop and spare-or-kill choice (#193)
+- **Still open:**
+  - data-driven rooms that store both world states and share geometry (#163); this fits the shared-footprint decision (C2)
+  - two candidate vertical slices: a corner of the Verdant Expanse (#164), or a faith-themed slice (#193). The faith slice included a death-dimming loop and a home village, which are now cut (C10, #188), so it needs trimming if chosen.
 
-## 15. Still undecided
+## 15. Still open
 
-There are 34 ideas still pending in the tracker. The most consequential:
+There are no open conflicts. What remains is undecided:
 
-| Area | Pending ideas |
+| Area | Open item |
 |---|---|
-| Regions | Two competing region sets (#43–#47 vs. #106–#112); overworld chain (#113) |
-| Story | Five-act (#65) vs. four-act (#158); extra endings (#159); the twist (#160); early missions (#90) |
+| Title | *Shadow Echoes* (fits C1) or *Echoes of the Dreamlands* (the idea queue's name) |
+| Story | Five-act (#65) or four-act (#158) structure; extra endings (#159); the twist (#160); early missions (#90); what the Concord's hidden agenda is (#197) |
+| Regions | Two competing region sets (#43–#47 or #106–#112); overworld chain (#113) |
 | Quests and factions | Six side quests (#138–#143); Shadow Echoes factions (#137) |
-| Echoblade | Older five-configuration set (#21, #22); upgrade list (#99); Biological Assimilation (#133) |
+| Echoblade | Upgrade list (#99); Biological Assimilation (#133) |
 | Economy | Research specimens instead of currency (#127) |
 | Puzzles | The cathedral bell puzzle (#103) |
+| Companions | The fellowship idea (#183, marked Revisit) |
 | Production | Data-driven rooms (#163); vertical slice (#164 or #193) |
+
+### Loose ends from the resolutions
+
+These won't change the plan, but they will keep the trackers in step with it:
+- **#21 and #22**, the old five-configuration set, are still **pending**. C14 decided to deny them.
+- **#55, #59 and #115** still have their old text. Their notes record the decisions ("the Echoblade scans", "Frost/Pyre example", "add a Frost seal"), and #206 carries the final version.
 
 ## 16. Ruled out
 
-These ideas were denied, with your reasons where you gave one, so they don't creep back in:
+These ideas were denied, with your reasons or the conflict that settled them, so they don't creep back in:
 
 - **The weapon:**
   - a sword with a biological cost that feeds on kills (#24)
   - a sword made from an earlier hunter (#67)
+  - a transforming ranged mode (#126, C13)
   - a final evolution choice (#136)
   - Echo Stagger (#118)
 - **The worlds:**
+  - switching worlds anywhere (#102, C3)
   - dream corruption that grows with time spent (#32); distortion follows the plot instead
-  - shots through the world boundary (#100); each world is only reachable from within itself
+  - shots through the world boundary (#100)
   - Echo Imprinting (#104)
 - **Progression and research:**
+  - max health mainly from mercy (#181, C8: mostly from artifacts instead)
   - scans that reveal more over time (#56)
   - species research sets (#128: too complex)
   - unreliable organization data (#129)
   - skill trees (#132: none)
   - reality-bending artifacts (#134: too complicated)
-- **Death and economy:**
-  - dropping currency on death (#147); you restart at your last save instead
+- **Death and checkpoints:**
+  - despair dimming (#179, C10)
+  - dropping currency on death (#147)
+  - separate Echo Anchors and wayside chapels (#146, #177), merged into #204
   - sacramental gift items (#189)
 - **Story and setting:**
+  - separate Dream Echoes and Echo Recordings (#82, #145), merged into #207
   - the lost-hunters twist (#66)
   - a protagonist from a hostile alien species (#92)
-  - the Mnemonic Authority (#94: use the Asterion Concord)
+  - the Mnemonic Authority (#94)
   - the Dreaming Statues (#79)
   - Living Technology (#80)
   - the Three Moons (#81)
@@ -423,22 +425,20 @@ These ideas were denied, with your reasons where you gave one, so they don't cre
   - the Memory Ecosystem (#154)
   - a mountain that's secretly an organism (#122)
 - **Other:**
+  - online co-op (C18)
   - music that isn't always playing (#76)
   - Eternal Darkness and Hyper Light Drifter as study references (#84, #85)
   - Godot (#194)
 
 ## 17. Next steps
 
-1. **Settle the foundational conflicts first.** C1 (the second world) decides the title, the art and the vocabulary used everywhere. C6 (cosmology) and C5 (the finale) set the story's spine. Then settle C12, C4 and C8, which follow from those choices.
-2. **Clear the quick housekeeping conflicts:**
-   - C11: merge the checkpoints.
-   - C14: energy names.
-   - C19: update the Concord name in #155.
-   - C17: memory projections.
-3. **Decide the pending region set and act structure** using the region template (#42).
-4. **Write the mythology** (#192): the creation and fall myth, the previous age, and the origin of the burden.
-5. **Design the Echoblade upgrade system** (#91) and the protagonist's backstory (#89).
-6. **Pick and build a vertical slice** (#164 or #193).
+1. **Tidy the trackers:** deny #21 and #22, and update the old text of #55, #59 and #115 (see [§15](#15-still-open)).
+2. **Pick the title.**
+3. **Define the Concord's hidden agenda** (#197). The climax, mercy and the endings all hinge on it.
+4. **Choose the act structure and the region set** (#65/#158, #43–#47/#106–#112), using the region template (#42).
+5. **Write the mythology** (#192): the creation and fall, the previous age, the Sleeper's origin, and where the Echoblade's core came from.
+6. **Design the Echoblade upgrade system** (#91) around the seven energy types and the core/blade split. Write the protagonist's backstory (#89).
+7. **Pick and build a vertical slice** (#164, or a trimmed #193).
 
 Tools:
 

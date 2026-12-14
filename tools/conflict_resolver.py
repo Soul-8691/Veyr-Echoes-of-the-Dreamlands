@@ -237,7 +237,11 @@ def scan(ideas_db: dict, cdb: dict, threshold: float = 0.2, limit: int = 40) -> 
     used_keys = {c["scan_key"] for c in cdb["conflicts"] if c.get("scan_key")}
     covered = set()
     for c in cdb["conflicts"]:
-        for a, b in itertools.combinations(c["ideas"], 2):
+        members = list(c["ideas"])
+        merged = (c.get("resolution") or {}).get("merged_idea")
+        if merged:  # a merged idea cites its sources; that isn't a new conflict
+            members.append(merged)
+        for a, b in itertools.combinations(members, 2):
             covered.add(pair_key(a, b))
     skip = ignored | used_keys | covered
     cands: list[dict] = []
