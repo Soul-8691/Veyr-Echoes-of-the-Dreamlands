@@ -4456,16 +4456,20 @@
         "christianity",
         "principle"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:08:31-05:00",
+      "decided_at": "2026-12-14T10:08:31-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:08:31-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4481,16 +4485,20 @@
         "principle",
         "tone"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:08:41-05:00",
+      "decided_at": "2026-12-14T10:08:41-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:08:41-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4506,16 +4514,20 @@
         "principle",
         "ending"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:08:54-05:00",
+      "decided_at": "2026-12-14T10:08:54-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:08:54-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4530,16 +4542,20 @@
         "christianity",
         "world"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:09:03-05:00",
+      "decided_at": "2026-12-14T10:09:03-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:09:03-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4554,16 +4570,20 @@
         "christianity",
         "ending"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:09:09-05:00",
+      "decided_at": "2026-12-14T10:09:09-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:09:09-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4578,16 +4598,20 @@
         "christianity",
         "protagonist"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "The game should have multiple paths based on choices the player makes",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:12:40-05:00",
+      "decided_at": "2026-12-14T10:12:40-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:12:40-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4602,16 +4626,20 @@
         "christianity",
         "worldbuilding"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:12:44-05:00",
+      "decided_at": "2026-12-14T10:12:44-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:12:44-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4626,16 +4654,20 @@
         "christianity",
         "art"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:12:48-05:00",
+      "decided_at": "2026-12-14T10:12:48-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:12:48-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4651,16 +4683,20 @@
         "art",
         "naming"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:12:55-05:00",
+      "decided_at": "2026-12-14T10:12:55-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:12:55-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4675,16 +4711,20 @@
         "christianity",
         "story"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:13:04-05:00",
+      "decided_at": "2026-12-14T10:13:04-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:13:04-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4699,16 +4739,20 @@
         "christianity",
         "ending"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:13:13-05:00",
+      "decided_at": "2026-12-14T10:13:13-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:13:13-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4723,16 +4767,20 @@
         "christianity",
         "pitfalls"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:13:19-05:00",
+      "decided_at": "2026-12-14T10:13:19-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:13:19-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4747,16 +4795,20 @@
         "christianity",
         "checkpoints"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "Echo Anchors could be lamps",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:13:58-05:00",
+      "decided_at": "2026-12-14T10:13:58-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:13:58-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4771,16 +4823,20 @@
         "christianity",
         "death"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:14:05-05:00",
+      "decided_at": "2026-12-14T10:14:05-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:14:05-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4796,16 +4852,20 @@
         "death",
         "mechanic"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "Repentence would be automatic as the player respawns from checkpoints",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:15:20-05:00",
+      "decided_at": "2026-12-14T10:15:20-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:15:20-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4820,16 +4880,20 @@
         "christianity",
         "economy"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "I want the game to be relatively simple, so there won't be much to carry to begin with; maybe you could give away ammo to the gods that gets restored on revival",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:16:51-05:00",
+      "decided_at": "2026-12-14T10:16:51-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:16:51-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4845,16 +4909,20 @@
         "health",
         "progression"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:17:01-05:00",
+      "decided_at": "2026-12-14T10:17:01-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:17:01-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4869,16 +4937,20 @@
         "christianity",
         "ending"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:17:26-05:00",
+      "decided_at": "2026-12-14T10:17:26-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:17:26-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4893,16 +4965,20 @@
         "christianity",
         "companions"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "Will need online co-op, but I like it",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:17:56-05:00",
+      "decided_at": "2026-12-14T10:17:56-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:17:56-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4917,16 +4993,20 @@
         "christianity",
         "dungeons"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:17:57-05:00",
+      "decided_at": "2026-12-14T10:17:57-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:17:57-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4942,16 +5022,20 @@
         "npc",
         "quest"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:18:04-05:00",
+      "decided_at": "2026-12-14T10:18:04-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:18:04-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4967,16 +5051,20 @@
         "mechanic",
         "temptation"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "I think the Echoblade playing this role would be wonderful, with the final act being to optionally undo the ancient technology inside and resist the Asterion Concord",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:20:35-05:00",
+      "decided_at": "2026-12-14T10:20:15-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:20:15-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4992,16 +5080,20 @@
         "npc",
         "mercy"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "See #153 Echo Dopplegangers; secondary antagonist turns out to be warning you of your own power and if you choose the right path helps you rid yourself of the Echoblade's technology in the final act",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:22:11-05:00",
+      "decided_at": "2026-12-14T10:22:11-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:22:11-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -5016,16 +5108,20 @@
         "christianity",
         "hub"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:22:40-05:00",
+      "decided_at": "2026-12-14T10:22:40-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:22:40-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -5040,16 +5136,20 @@
         "christianity",
         "items"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:22:48-05:00",
+      "decided_at": "2026-12-14T10:22:48-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:22:48-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -5064,16 +5164,20 @@
         "christianity",
         "decision"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "Both Tolkien/Zelda's way, and Protestant (Baptist)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:24:16-05:00",
+      "decided_at": "2026-12-14T10:24:16-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:24:16-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -5089,16 +5193,20 @@
         "combat",
         "mercy"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "You will only get the option to spare creatures after the climax of the story, where you realize the Asterion Concord's true intentions",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:26:16-05:00",
+      "decided_at": "2026-12-14T10:26:00-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:26:00-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -5114,16 +5222,20 @@
         "lore",
         "process"
       ],
-      "status": "pending",
+      "status": "approved",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:26:24-05:00",
+      "decided_at": "2026-12-14T10:26:24-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:26:24-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -5163,16 +5275,20 @@
         "tech",
         "engine"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-14T10:27:22-05:00",
+      "decided_at": "2026-12-14T10:27:22-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T10:27:22-05:00",
+          "status": "denied"
         }
       ]
     }
