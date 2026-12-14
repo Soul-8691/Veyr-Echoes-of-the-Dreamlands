@@ -51,17 +51,39 @@
           "detail": "Light World and Shadow World as the core pair, with the Dreamlands as a deep late-game layer beneath both. Triples the art workload for rooms that have all three."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "term:Second world",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:25:02-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:25:02-05:00",
+        "decision": "Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
+        "option": "Shadow World = the Dreamlands overtaking Veyr",
+        "actions": {
+          "5": "keep",
+          "8": "keep",
+          "25": "keep",
+          "34": "keep",
+          "72": "keep",
+          "75": "keep",
+          "95": "keep",
+          "101": "keep",
+          "161": "keep",
+          "162": "keep"
+        },
+        "merged_idea": 195
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:25:02-05:00",
+          "status": "resolved",
+          "note": "Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influenc"
         }
       ]
     },
@@ -97,17 +119,35 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:25:36-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:25:36-05:00",
+        "decision": "Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
+        "option": "Same room footprint, different contents (Echoes)",
+        "actions": {
+          "8": "keep",
+          "25": "keep",
+          "73": "keep",
+          "101": "keep",
+          "26": "keep",
+          "33": "keep"
+        },
+        "merged_idea": 196
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:25:36-05:00",
+          "status": "resolved",
+          "note": "Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable."
         }
       ]
     },
@@ -138,17 +178,33 @@
           "detail": "Each checkpoint is also a portal between worlds; mirrors and organisms are extra portals in between."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:26:11-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:26:11-05:00",
+        "decision": "Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.",
+        "option": "Fixed portals only (mirrors and organisms)",
+        "actions": {
+          "27": "keep",
+          "102": "deny",
+          "54": "keep",
+          "146": "keep"
+        },
+        "merged_idea": null
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:26:11-05:00",
+          "status": "resolved",
+          "note": "Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles."
         }
       ]
     },
@@ -179,17 +235,34 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:26:38-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:26:38-05:00",
+        "decision": "Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.",
+        "option": "Rational front, hidden agenda",
+        "actions": {
+          "16": "keep",
+          "17": "keep",
+          "155": "keep",
+          "186": "keep",
+          "191": "keep"
+        },
+        "merged_idea": 197
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:26:38-05:00",
+          "status": "resolved",
+          "note": "Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'."
         }
       ]
     },
@@ -225,17 +298,39 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:26:53-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:26:53-05:00",
+        "decision": "Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
+        "option": "Unify: the Echoblade is the burden, the Sleeper is the stakes",
+        "actions": {
+          "62": "keep",
+          "63": "keep",
+          "68": "keep",
+          "69": "keep",
+          "169": "keep",
+          "175": "keep",
+          "182": "keep",
+          "186": "keep",
+          "187": "keep",
+          "153": "keep"
+        },
+        "merged_idea": 198
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:26:53-05:00",
+          "status": "resolved",
+          "note": "Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severanc"
         }
       ]
     },
@@ -271,17 +366,39 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "term:Cosmology",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:27:01-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:27:01-05:00",
+        "decision": "The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
+        "option": "The Sleeper is a creature, not the Creator",
+        "actions": {
+          "4": "keep",
+          "11": "keep",
+          "15": "keep",
+          "62": "keep",
+          "63": "keep",
+          "167": "keep",
+          "168": "keep",
+          "175": "keep",
+          "190": "keep",
+          "180": "keep"
+        },
+        "merged_idea": 199
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:01-05:00",
+          "status": "resolved",
+          "note": "The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from t"
         }
       ]
     },
@@ -312,17 +429,34 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:27:17-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:27:17-05:00",
+        "decision": "Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
+        "option": "Constructed faiths on the surface, the true faith in the structure",
+        "actions": {
+          "166": "keep",
+          "190": "keep",
+          "1": "keep",
+          "14": "keep",
+          "176": "keep"
+        },
+        "merged_idea": 200
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:17-05:00",
+          "status": "resolved",
+          "note": "Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending "
         }
       ]
     },
@@ -357,17 +491,38 @@
           "detail": "Change your #191 note: occasional spare choices exist early (e.g. the doppelganger), so #181 can stay."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:27:25-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:27:25-05:00",
+        "decision": "Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
+        "option": "Kill creatures before the climax, mercy after; health from artifacts",
+        "actions": {
+          "61": "keep",
+          "18": "keep",
+          "6": "keep",
+          "17": "keep",
+          "191": "keep",
+          "181": "deny",
+          "37": "keep",
+          "119": "keep",
+          "131": "keep"
+        },
+        "merged_idea": 201
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:25-05:00",
+          "status": "resolved",
+          "note": "Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra conta"
         }
       ]
     },
@@ -397,17 +552,33 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:27:35-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:27:35-05:00",
+        "decision": "Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
+        "option": "Elite to the Concord, small in the world",
+        "actions": {
+          "170": "keep",
+          "18": "keep",
+          "93": "keep",
+          "6": "keep"
+        },
+        "merged_idea": 202
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:35-05:00",
+          "status": "resolved",
+          "note": "Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart."
         }
       ]
     },
@@ -437,17 +608,33 @@
           "detail": "No reload: you respawn at the last checkpoint but the world keeps its state, so #178 and #179 work as written."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:28:08-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:28:08-05:00",
+        "decision": "Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.",
+        "option": "Reload the last save; meaning is in the framing only",
+        "actions": {
+          "178": "keep",
+          "179": "deny",
+          "146": "keep",
+          "180": "keep"
+        },
+        "merged_idea": 203
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:08-05:00",
+          "status": "resolved",
+          "note": "Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival."
         }
       ]
     },
@@ -472,17 +659,31 @@
           "merge_category": "Survival & Checkpoints"
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "term:Checkpoints",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:28:34-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:28:34-05:00",
+        "decision": "Merge: Echo Anchors are lamp shrines. One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds.",
+        "option": "Merge: Echo Anchors are lamp shrines",
+        "actions": {
+          "146": "deny",
+          "177": "deny"
+        },
+        "merged_idea": 204
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:34-05:00",
+          "status": "resolved",
+          "note": "Merge: Echo Anchors are lamp shrines. One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds."
         }
       ]
     },
@@ -514,17 +715,35 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:28:48-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:28:48-05:00",
+        "decision": "The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
+        "option": "The core is the burden, the blade remains",
+        "actions": {
+          "20": "keep",
+          "97": "keep",
+          "135": "keep",
+          "186": "keep",
+          "187": "keep",
+          "155": "keep"
+        },
+        "merged_idea": 205
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:48-05:00",
+          "status": "resolved",
+          "note": "The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on k"
         }
       ]
     },
@@ -550,17 +769,32 @@
           "detail": "A ranged form fires energy beams (doors, puzzles); the crescent is the charged melee swing."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:29:09-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:29:09-05:00",
+        "decision": "Crescent swing only. Ranged attacks come from sword swings; no transforming mode.",
+        "option": "Crescent swing only",
+        "actions": {
+          "23": "keep",
+          "58": "keep",
+          "126": "deny"
+        },
+        "merged_idea": null
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:29:09-05:00",
+          "status": "resolved",
+          "note": "Crescent swing only. Ranged attacks come from sword swings; no transforming mode."
         }
       ]
     },
@@ -582,17 +816,32 @@
           "merge_category": "Weapon"
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "term:Energy type names",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:29:16-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:29:16-05:00",
+        "decision": "Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
+        "option": "Use #98's names + Frost everywhere",
+        "actions": {
+          "59": "keep",
+          "98": "keep",
+          "115": "keep"
+        },
+        "merged_idea": 206
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:29:16-05:00",
+          "status": "resolved",
+          "note": "Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21."
         }
       ]
     },
@@ -621,17 +870,33 @@
           "detail": "Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:34:00-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:34:00-05:00",
+        "decision": "Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects.",
+        "option": "Split by job: abilities move you, beams open the world",
+        "actions": {
+          "49": "keep",
+          "51": "keep",
+          "53": "keep",
+          "98": "keep"
+        },
+        "merged_idea": null
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:34:00-05:00",
+          "status": "resolved",
+          "note": "Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects."
         }
       ]
     },
@@ -657,17 +922,32 @@
           "detail": "Keep #55; remove scanning from #96 and #97."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:31:38-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:31:38-05:00",
+        "decision": "The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade.",
+        "option": "The Echoblade scans",
+        "actions": {
+          "55": "keep",
+          "96": "keep",
+          "97": "keep"
+        },
+        "merged_idea": null
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:31:38-05:00",
+          "status": "resolved",
+          "note": "The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade."
         }
       ]
     },
@@ -696,17 +976,31 @@
           "detail": "Dream Echoes appear unprompted in the Shadow World; Echo Recordings are triggered by scanning."
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:31:51-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:31:51-05:00",
+        "decision": "Merge into one system. One kind of memory projection, used for clues and lore.",
+        "option": "Merge into one system",
+        "actions": {
+          "82": "deny",
+          "145": "deny"
+        },
+        "merged_idea": 207
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:31:51-05:00",
+          "status": "resolved",
+          "note": "Merge into one system. One kind of memory projection, used for clues and lore."
         }
       ]
     },
@@ -732,53 +1026,32 @@
           }
         }
       ],
-      "status": "open",
+      "status": "resolved",
       "source": "Claude",
       "scan_key": "",
       "created_at": "2026-12-14T10:37:16-05:00",
-      "updated_at": "2026-12-14T10:37:16-05:00",
-      "resolution": null,
+      "updated_at": "2026-12-14T13:34:13-05:00",
+      "resolution": {
+        "at": "2026-12-14T13:34:13-05:00",
+        "decision": "Drop online co-op for scope. Keep companions as NPCs only.",
+        "option": "Drop online co-op for scope",
+        "actions": {
+          "86": "keep",
+          "7": "keep",
+          "183": "revisit"
+        },
+        "merged_idea": null
+      },
       "history": [
         {
           "at": "2026-12-14T10:37:16-05:00",
           "status": "open",
           "note": "created"
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "title": "Competing terms: Organization",
-      "summary": "concord: #2, #6, #16, #17, #18, #35, #36, #37, #60, #62, #63, #89, #186, #191; mnemonic authority: #155",
-      "ideas": [
-        2,
-        6,
-        16,
-        17,
-        18,
-        35,
-        36,
-        37,
-        60,
-        62,
-        63,
-        89,
-        155,
-        186,
-        191
-      ],
-      "options": [],
-      "status": "open",
-      "source": "scan",
-      "scan_key": "term:Organization",
-      "created_at": "2026-12-14T12:05:31-05:00",
-      "updated_at": "2026-12-14T12:05:31-05:00",
-      "resolution": null,
-      "history": [
+        },
         {
-          "at": "2026-12-14T12:05:31-05:00",
-          "status": "open",
-          "note": "created"
+          "at": "2026-12-14T13:34:13-05:00",
+          "status": "resolved",
+          "note": "Drop online co-op for scope. Keep companions as NPCs only."
         }
       ]
     }

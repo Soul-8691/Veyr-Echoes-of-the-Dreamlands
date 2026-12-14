@@ -14,9 +14,9 @@
         "worldbuilding"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C7] Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:15:48-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
       "decided_at": "2026-12-01T23:15:48-05:00",
       "history": [
         {
@@ -95,9 +95,9 @@
         "tone"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:16:10-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-01T23:16:10-05:00",
       "history": [
         {
@@ -123,9 +123,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:16:14-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-01T23:16:14-05:00",
       "history": [
         {
@@ -151,9 +151,9 @@
         "theme"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:16:28-05:00",
+      "updated_at": "2026-12-14T13:27:35-05:00",
       "decided_at": "2026-12-01T23:16:28-05:00",
       "history": [
         {
@@ -178,9 +178,9 @@
         "pillar"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:16:51-05:00",
+      "updated_at": "2026-12-14T13:34:13-05:00",
       "decided_at": "2026-12-01T23:16:51-05:00",
       "history": [
         {
@@ -206,9 +206,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.\n[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:17:17-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-01T23:17:17-05:00",
       "history": [
         {
@@ -288,9 +288,9 @@
         "pillar"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:17:34-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-01T23:17:34-05:00",
       "history": [
         {
@@ -371,9 +371,9 @@
         "religion"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C7] Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:02-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
       "decided_at": "2026-12-01T23:18:02-05:00",
       "history": [
         {
@@ -399,9 +399,9 @@
         "story"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:08-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-01T23:18:08-05:00",
       "history": [
         {
@@ -427,9 +427,9 @@
         "concord"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C4] Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:20-05:00",
+      "updated_at": "2026-12-14T13:26:38-05:00",
       "decided_at": "2026-12-01T23:18:20-05:00",
       "history": [
         {
@@ -456,9 +456,9 @@
         "theme"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C4] Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.\n[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:29-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-01T23:18:29-05:00",
       "history": [
         {
@@ -483,9 +483,9 @@
         "protagonist"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:41-05:00",
+      "updated_at": "2026-12-14T13:27:35-05:00",
       "decided_at": "2026-12-01T23:18:41-05:00",
       "history": [
         {
@@ -538,9 +538,9 @@
         "weapon"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:18:57-05:00",
+      "updated_at": "2026-12-14T13:28:48-05:00",
       "decided_at": "2026-12-01T23:18:57-05:00",
       "history": [
         {
@@ -616,9 +616,9 @@
         "beams"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C13] Crescent swing only. Ranged attacks come from sword swings; no transforming mode.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:19:21-05:00",
+      "updated_at": "2026-12-14T13:29:09-05:00",
       "decided_at": "2026-12-01T23:19:21-05:00",
       "history": [
         {
@@ -671,9 +671,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.\n[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:19:33-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-01T23:19:33-05:00",
       "history": [
         {
@@ -699,9 +699,9 @@
         "level-design"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:19:38-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-01T23:19:38-05:00",
       "history": [
         {
@@ -727,9 +727,9 @@
         "traversal"
       ],
       "status": "approved",
-      "notes": "Mirrors and organisms",
+      "notes": "Mirrors and organisms\n[Conflict C3] Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:21:45-05:00",
+      "updated_at": "2026-12-14T13:26:11-05:00",
       "decided_at": "2026-12-01T23:21:45-05:00",
       "history": [
         {
@@ -895,9 +895,9 @@
         "level-design"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:22:11-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-01T23:22:11-05:00",
       "history": [
         {
@@ -923,9 +923,9 @@
         "story"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:22:14-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-01T23:22:14-05:00",
       "history": [
         {
@@ -1007,9 +1007,9 @@
         "enemy"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:22:35-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-01T23:22:35-05:00",
       "history": [
         {
@@ -1321,9 +1321,9 @@
         "upgrade"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C15] Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:26-05:00",
+      "updated_at": "2026-12-14T13:34:00-05:00",
       "decided_at": "2026-12-01T23:23:26-05:00",
       "history": [
         {
@@ -1377,9 +1377,9 @@
         "movement"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C15] Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:31-05:00",
+      "updated_at": "2026-12-14T13:34:00-05:00",
       "decided_at": "2026-12-01T23:23:31-05:00",
       "history": [
         {
@@ -1432,9 +1432,9 @@
         "upgrade"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C15] Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:38-05:00",
+      "updated_at": "2026-12-14T13:34:00-05:00",
       "decided_at": "2026-12-01T23:23:38-05:00",
       "history": [
         {
@@ -1461,9 +1461,9 @@
         "puzzles"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C3] Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:44-05:00",
+      "updated_at": "2026-12-14T13:26:11-05:00",
       "decided_at": "2026-12-01T23:23:44-05:00",
       "history": [
         {
@@ -1488,9 +1488,9 @@
         "scanning"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C16] The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:57-05:00",
+      "updated_at": "2026-12-14T13:31:38-05:00",
       "decided_at": "2026-12-01T23:23:57-05:00",
       "history": [
         {
@@ -1570,9 +1570,9 @@
         "combat"
       ],
       "status": "approved",
-      "notes": "Biological energy should be spouted upon enemy death as health/ammo pickups like in Metroid Prime; and no finisher",
+      "notes": "Biological energy should be spouted upon enemy death as health/ammo pickups like in Metroid Prime; and no finisher\n[Conflict C13] Crescent swing only. Ranged attacks come from sword swings; no transforming mode.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:27:42-05:00",
+      "updated_at": "2026-12-14T13:29:09-05:00",
       "decided_at": "2026-12-03T13:27:42-05:00",
       "history": [
         {
@@ -1598,9 +1598,9 @@
         "weapon"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:27:50-05:00",
+      "updated_at": "2026-12-14T13:29:16-05:00",
       "decided_at": "2026-12-03T13:27:50-05:00",
       "history": [
         {
@@ -1654,9 +1654,9 @@
         "choice"
       ],
       "status": "approved",
-      "notes": "All contracts should be scan and kill contracts to simplify the game process",
+      "notes": "All contracts should be scan and kill contracts to simplify the game process\n[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:28:35-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-03T13:28:35-05:00",
       "history": [
         {
@@ -1682,9 +1682,9 @@
         "story"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).\n[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:28:39-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-03T13:28:39-05:00",
       "history": [
         {
@@ -1711,9 +1711,9 @@
         "twist"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).\n[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:28:41-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-03T13:28:41-05:00",
       "history": [
         {
@@ -1849,9 +1849,9 @@
         "endings"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:29:18-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
       "decided_at": "2026-12-03T13:29:18-05:00",
       "history": [
         {
@@ -1878,9 +1878,9 @@
         "choice"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:29:26-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
       "decided_at": "2026-12-03T13:29:26-05:00",
       "history": [
         {
@@ -1962,9 +1962,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "Only the Dreamlands should have impossible geometry as a reference to Lovecraft",
+      "notes": "Only the Dreamlands should have impossible geometry as a reference to Lovecraft\n[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:30:36-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-03T13:30:36-05:00",
       "history": [
         {
@@ -1991,9 +1991,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "Yes, like in Metroid Prime 2: Echoes, the world should have the same \"room spaces\", albeit with different objects and environments",
+      "notes": "Yes, like in Metroid Prime 2: Echoes, the world should have the same \"room spaces\", albeit with different objects and environments\n[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:31:28-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-03T13:31:28-05:00",
       "history": [
         {
@@ -2046,9 +2046,9 @@
         "dreamlands"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:31:36-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-03T13:31:36-05:00",
       "history": [
         {
@@ -2240,11 +2240,11 @@
         "dreamlands",
         "npc"
       ],
-      "status": "approved",
-      "notes": "Clues only",
+      "status": "denied",
+      "notes": "Clues only\n[Conflict C17] Merge into one system. One kind of memory projection, used for clues and lore. (merged into #207)",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:32:44-05:00",
-      "decided_at": "2026-12-03T13:32:44-05:00",
+      "updated_at": "2026-12-14T13:31:51-05:00",
+      "decided_at": "2026-12-14T13:31:51-05:00",
       "history": [
         {
           "at": "2026-12-01T21:30:04-05:00",
@@ -2254,6 +2254,11 @@
         {
           "at": "2026-12-03T13:32:44-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:31:51-05:00",
+          "status": "denied",
+          "note": "conflict C17 (merged into #207)"
         }
       ]
     },
@@ -2349,9 +2354,9 @@
         "reference"
       ],
       "status": "approved",
-      "notes": "I like the element of betrayal of the natural order SotC parallels with this story",
+      "notes": "I like the element of betrayal of the natural order SotC parallels with this story\n[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:33:35-05:00",
+      "updated_at": "2026-12-14T13:34:13-05:00",
       "decided_at": "2026-12-03T13:33:35-05:00",
       "history": [
         {
@@ -2537,9 +2542,9 @@
         "naming"
       ],
       "status": "approved",
-      "notes": "Veyr-07",
+      "notes": "Veyr-07\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:13:34-05:00",
+      "updated_at": "2026-12-14T13:27:35-05:00",
       "decided_at": "2026-12-13T23:13:34-05:00",
       "history": [
         {
@@ -2593,9 +2598,9 @@
         "story"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:14:36-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-13T23:14:36-05:00",
       "history": [
         {
@@ -2621,9 +2626,9 @@
         "naming"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C16] The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:14:49-05:00",
+      "updated_at": "2026-12-14T13:31:38-05:00",
       "decided_at": "2026-12-13T23:14:49-05:00",
       "history": [
         {
@@ -2649,9 +2654,9 @@
         "pillar"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.\n[Conflict C16] The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:14:55-05:00",
+      "updated_at": "2026-12-14T13:31:38-05:00",
       "decided_at": "2026-12-13T23:14:55-05:00",
       "history": [
         {
@@ -2677,9 +2682,9 @@
         "beams"
       ],
       "status": "approved",
-      "notes": "Also Frost (white; freezes objects)",
+      "notes": "Also Frost (white; freezes objects)\n[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.\n[Conflict C15] Split by job: abilities move you, beams open the world. Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:15:41-05:00",
+      "updated_at": "2026-12-14T13:34:00-05:00",
       "decided_at": "2026-12-13T23:15:41-05:00",
       "history": [
         {
@@ -2758,9 +2763,9 @@
         "level-design"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.\n[Conflict C2] Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:16:42-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
       "decided_at": "2026-12-13T23:16:42-05:00",
       "history": [
         {
@@ -2785,11 +2790,11 @@
         "light-shadow",
         "mechanic"
       ],
-      "status": "approved",
-      "notes": "Not sure about Phase Anchor",
+      "status": "denied",
+      "notes": "Not sure about Phase Anchor\n[Conflict C3] Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:17:07-05:00",
-      "decided_at": "2026-12-13T23:16:55-05:00",
+      "updated_at": "2026-12-14T13:26:11-05:00",
+      "decided_at": "2026-12-14T13:26:11-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -2799,6 +2804,11 @@
         {
           "at": "2026-12-13T23:16:55-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:26:11-05:00",
+          "status": "denied",
+          "note": "conflict C3"
         }
       ]
     },
@@ -3115,9 +3125,9 @@
         "puzzles"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:18:47-05:00",
+      "updated_at": "2026-12-14T13:29:16-05:00",
       "decided_at": "2026-12-13T23:18:47-05:00",
       "history": [
         {
@@ -3226,9 +3236,9 @@
         "enemies"
       ],
       "status": "approved",
-      "notes": "Plus more",
+      "notes": "Plus more\n[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:19:29-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-13T23:19:29-05:00",
       "history": [
         {
@@ -3419,11 +3429,11 @@
       "tags": [
         "weapon"
       ],
-      "status": "approved",
-      "notes": "",
+      "status": "denied",
+      "notes": "[Conflict C13] Crescent swing only. Ranged attacks come from sword swings; no transforming mode.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:20:37-05:00",
-      "decided_at": "2026-12-13T23:20:37-05:00",
+      "updated_at": "2026-12-14T13:29:09-05:00",
+      "decided_at": "2026-12-14T13:29:09-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -3433,6 +3443,11 @@
         {
           "at": "2026-12-13T23:20:37-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:29:09-05:00",
+          "status": "denied",
+          "note": "conflict C13"
         }
       ]
     },
@@ -3557,9 +3572,9 @@
         "progression"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:21:54-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-13T23:21:54-05:00",
       "history": [
         {
@@ -3665,9 +3680,9 @@
         "art"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:22:45-05:00",
+      "updated_at": "2026-12-14T13:28:48-05:00",
       "decided_at": "2026-12-13T23:22:45-05:00",
       "history": [
         {
@@ -3913,11 +3928,11 @@
         "storytelling",
         "lore"
       ],
-      "status": "approved",
-      "notes": "",
+      "status": "denied",
+      "notes": "[Conflict C17] Merge into one system. One kind of memory projection, used for clues and lore. (merged into #207)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:23:44-05:00",
-      "decided_at": "2026-12-13T23:23:44-05:00",
+      "updated_at": "2026-12-14T13:31:51-05:00",
+      "decided_at": "2026-12-14T13:31:51-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -3927,6 +3942,11 @@
         {
           "at": "2026-12-13T23:23:44-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:31:51-05:00",
+          "status": "denied",
+          "note": "conflict C17 (merged into #207)"
         }
       ]
     },
@@ -3940,11 +3960,11 @@
       "tags": [
         "checkpoints"
       ],
-      "status": "approved",
-      "notes": "",
+      "status": "denied",
+      "notes": "[Conflict C3] Fixed portals only (mirrors and organisms). Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.\n[Conflict C10] Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.\n[Conflict C11] Merge: Echo Anchors are lamp shrines. One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds. (merged into #204)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:23:48-05:00",
-      "decided_at": "2026-12-13T23:23:48-05:00",
+      "updated_at": "2026-12-14T13:28:34-05:00",
+      "decided_at": "2026-12-14T13:28:34-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -3954,6 +3974,11 @@
         {
           "at": "2026-12-13T23:23:48-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:28:34-05:00",
+          "status": "denied",
+          "note": "conflict C11 (merged into #204)"
         }
       ]
     },
@@ -4139,9 +4164,9 @@
         "original"
       ],
       "status": "approved",
-      "notes": "Sounds like a great secondary antagonist, similar to Dark Samus",
+      "notes": "Sounds like a great secondary antagonist, similar to Dark Samus\n[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:25:34-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
       "decided_at": "2026-12-13T23:25:24-05:00",
       "history": [
         {
@@ -4187,7 +4212,7 @@
     {
       "id": 155,
       "title": "Organization talks through the sword",
-      "description": "No radio: the Mnemonic Authority sends messages and assignments through the Echoblade's interface. Later you get messages it denies sending (from the Shadow World, or the sword itself), and learn it's been using the sword to collect data on you.",
+      "description": "No radio: the Asterion Concord sends messages and assignments through the Echoblade's interface. Later you get messages it denies sending (from the Shadow World, or the sword itself), and learn it's been using the sword to collect data on you.",
       "category": "Story",
       "source": "ChatGPT",
       "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14G)",
@@ -4197,9 +4222,9 @@
         "original"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C4] Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.\n[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:25:56-05:00",
+      "updated_at": "2026-12-14T13:33:02-05:00",
       "decided_at": "2026-12-13T23:25:56-05:00",
       "history": [
         {
@@ -4353,9 +4378,9 @@
         "light-shadow"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:26:27-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-13T23:26:27-05:00",
       "history": [
         {
@@ -4381,9 +4406,9 @@
         "light-shadow"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C1] Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:26:31-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
       "decided_at": "2026-12-13T23:26:31-05:00",
       "history": [
         {
@@ -4486,9 +4511,9 @@
         "tone"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C7] Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:08:41-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
       "decided_at": "2026-12-14T10:08:41-05:00",
       "history": [
         {
@@ -4515,9 +4540,9 @@
         "ending"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:08:54-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-14T10:08:54-05:00",
       "history": [
         {
@@ -4543,9 +4568,9 @@
         "world"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:09:03-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-14T10:09:03-05:00",
       "history": [
         {
@@ -4571,9 +4596,9 @@
         "ending"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:09:09-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
       "decided_at": "2026-12-14T10:09:09-05:00",
       "history": [
         {
@@ -4599,9 +4624,9 @@
         "protagonist"
       ],
       "status": "approved",
-      "notes": "The game should have multiple paths based on choices the player makes",
+      "notes": "The game should have multiple paths based on choices the player makes\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:12:40-05:00",
+      "updated_at": "2026-12-14T13:27:35-05:00",
       "decided_at": "2026-12-14T10:12:40-05:00",
       "history": [
         {
@@ -4740,9 +4765,9 @@
         "ending"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).\n[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:13:13-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
       "decided_at": "2026-12-14T10:13:13-05:00",
       "history": [
         {
@@ -4768,9 +4793,9 @@
         "pitfalls"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C7] Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:13:19-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
       "decided_at": "2026-12-14T10:13:19-05:00",
       "history": [
         {
@@ -4795,11 +4820,11 @@
         "christianity",
         "checkpoints"
       ],
-      "status": "approved",
-      "notes": "Echo Anchors could be lamps",
+      "status": "denied",
+      "notes": "Echo Anchors could be lamps\n[Conflict C11] Merge: Echo Anchors are lamp shrines. One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds. (merged into #204)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:13:58-05:00",
-      "decided_at": "2026-12-14T10:13:58-05:00",
+      "updated_at": "2026-12-14T13:28:34-05:00",
+      "decided_at": "2026-12-14T13:28:34-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -4809,6 +4834,11 @@
         {
           "at": "2026-12-14T10:13:58-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:28:34-05:00",
+          "status": "denied",
+          "note": "conflict C11 (merged into #204)"
         }
       ]
     },
@@ -4824,9 +4854,9 @@
         "death"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C10] Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:14:05-05:00",
+      "updated_at": "2026-12-14T13:28:08-05:00",
       "decided_at": "2026-12-14T10:14:05-05:00",
       "history": [
         {
@@ -4852,11 +4882,11 @@
         "death",
         "mechanic"
       ],
-      "status": "approved",
-      "notes": "Repentence would be automatic as the player respawns from checkpoints",
+      "status": "denied",
+      "notes": "Repentence would be automatic as the player respawns from checkpoints\n[Conflict C10] Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival. (merged into #203)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:15:20-05:00",
-      "decided_at": "2026-12-14T10:15:20-05:00",
+      "updated_at": "2026-12-14T13:28:08-05:00",
+      "decided_at": "2026-12-14T13:28:08-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -4866,6 +4896,11 @@
         {
           "at": "2026-12-14T10:15:20-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:28:08-05:00",
+          "status": "denied",
+          "note": "conflict C10 (merged into #203)"
         }
       ]
     },
@@ -4881,9 +4916,9 @@
         "economy"
       ],
       "status": "approved",
-      "notes": "I want the game to be relatively simple, so there won't be much to carry to begin with; maybe you could give away ammo to the gods that gets restored on revival",
+      "notes": "I want the game to be relatively simple, so there won't be much to carry to begin with; maybe you could give away ammo to the gods that gets restored on revival\n[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.\n[Conflict C10] Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:16:51-05:00",
+      "updated_at": "2026-12-14T13:28:08-05:00",
       "decided_at": "2026-12-14T10:16:51-05:00",
       "history": [
         {
@@ -4909,11 +4944,11 @@
         "health",
         "progression"
       ],
-      "status": "approved",
-      "notes": "",
+      "status": "denied",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers. (merged into #201)",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:17:01-05:00",
-      "decided_at": "2026-12-14T10:17:01-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
+      "decided_at": "2026-12-14T13:27:25-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -4923,6 +4958,11 @@
         {
           "at": "2026-12-14T10:17:01-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:27:25-05:00",
+          "status": "denied",
+          "note": "conflict C8 (merged into #201)"
         }
       ]
     },
@@ -4938,9 +4978,9 @@
         "ending"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:17:26-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
       "decided_at": "2026-12-14T10:17:26-05:00",
       "history": [
         {
@@ -4965,11 +5005,11 @@
         "christianity",
         "companions"
       ],
-      "status": "approved",
-      "notes": "Will need online co-op, but I like it",
+      "status": "revisit",
+      "notes": "Will need online co-op, but I like it\n[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:17:56-05:00",
-      "decided_at": "2026-12-14T10:17:56-05:00",
+      "updated_at": "2026-12-14T13:34:13-05:00",
+      "decided_at": "2026-12-14T13:34:13-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -4979,6 +5019,11 @@
         {
           "at": "2026-12-14T10:17:56-05:00",
           "status": "approved"
+        },
+        {
+          "at": "2026-12-14T13:34:13-05:00",
+          "status": "revisit",
+          "note": "conflict C18"
         }
       ]
     },
@@ -5052,9 +5097,9 @@
         "temptation"
       ],
       "status": "approved",
-      "notes": "I think the Echoblade playing this role would be wonderful, with the final act being to optionally undo the ancient technology inside and resist the Asterion Concord",
+      "notes": "I think the Echoblade playing this role would be wonderful, with the final act being to optionally undo the ancient technology inside and resist the Asterion Concord\n[Conflict C4] Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.\n[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).\n[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:20:35-05:00",
+      "updated_at": "2026-12-14T13:28:48-05:00",
       "decided_at": "2026-12-14T10:20:15-05:00",
       "history": [
         {
@@ -5081,9 +5126,9 @@
         "mercy"
       ],
       "status": "approved",
-      "notes": "See #153 Echo Dopplegangers; secondary antagonist turns out to be warning you of your own power and if you choose the right path helps you rid yourself of the Echoblade's technology in the final act",
+      "notes": "See #153 Echo Dopplegangers; secondary antagonist turns out to be warning you of your own power and if you choose the right path helps you rid yourself of the Echoblade's technology in the final act\n[Conflict C5] Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).\n[Conflict C12] The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:22:11-05:00",
+      "updated_at": "2026-12-14T13:28:48-05:00",
       "decided_at": "2026-12-14T10:22:11-05:00",
       "history": [
         {
@@ -5165,9 +5210,9 @@
         "decision"
       ],
       "status": "approved",
-      "notes": "Both Tolkien/Zelda's way, and Protestant (Baptist)",
+      "notes": "Both Tolkien/Zelda's way, and Protestant (Baptist)\n[Conflict C6] The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.\n[Conflict C7] Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:24:16-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
       "decided_at": "2026-12-14T10:24:16-05:00",
       "history": [
         {
@@ -5194,9 +5239,9 @@
         "mercy"
       ],
       "status": "approved",
-      "notes": "You will only get the option to spare creatures after the climax of the story, where you realize the Asterion Concord's true intentions",
+      "notes": "You will only get the option to spare creatures after the climax of the story, where you realize the Asterion Concord's true intentions\n[Conflict C4] Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.\n[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T10:26:16-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
       "decided_at": "2026-12-14T10:26:00-05:00",
       "history": [
         {
@@ -5289,6 +5334,357 @@
         {
           "at": "2026-12-14T10:27:22-05:00",
           "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "title": "Light World and Shadow World (the Shadow World is the Dreamlands overtaking Veyr)",
+      "description": "The two playable realities are the Light World (Veyr as it was) and the Shadow World (Veyr after the Shadowing). The Shadowing is the Dreamlands bleeding into reality, so the Shadow World uses the Dreamlands palette, impossible geometry, soundscape and dream-born inhabitants. 'Dreamlands' survives as the in-world name scholars like the Vaelith use for the source of the Shadow.",
+      "category": "Light & Shadow Worlds",
+      "source": "User",
+      "ref": "design/conflicts.json (C1)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C1] Merged from #5, #8, #25, #34, #72, #75, #95, #101, #161, #162. Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
+      "created_at": "2026-12-14T13:25:02-05:00",
+      "updated_at": "2026-12-14T13:25:02-05:00",
+      "decided_at": "2026-12-14T13:25:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:25:02-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:25:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "title": "Rooms share a footprint across worlds",
+      "description": "Each room exists in both worlds with the same footprint and door positions (Metroid Prime 2: Echoes). What differs is everything inside: objects, platforms, hazards, enemies, water levels, lighting and materials. Counterpart pairs (#26) and shared landmarks (#33) are expressed through these differences, not through different geography.",
+      "category": "Light & Shadow Worlds",
+      "source": "User",
+      "ref": "design/conflicts.json (C2)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C2] Merged from #8, #25, #73, #101, #26, #33. Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
+      "created_at": "2026-12-14T13:25:36-05:00",
+      "updated_at": "2026-12-14T13:25:36-05:00",
+      "decided_at": "2026-12-14T13:25:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:25:36-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:25:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "title": "The Asterion Concord's hidden agenda",
+      "description": "Publicly, and to most of its staff, the Asterion Concord is the rational scientific body of #16. Its leadership has a hidden purpose for Veyr (to be defined, e.g. capturing the Sleeper or harvesting the Echoblade's data on the hunter), revealed at the story's climax. From then on the player can resist it, and mercy becomes possible (#191).",
+      "category": "Setting & Lore",
+      "source": "User",
+      "ref": "design/conflicts.json (C4)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C4] Merged from #16, #17, #155, #186, #191. Rational front, hidden agenda. The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.",
+      "created_at": "2026-12-14T13:26:38-05:00",
+      "updated_at": "2026-12-14T13:26:38-05:00",
+      "decided_at": "2026-12-14T13:26:38-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:26:38-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:26:38-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "title": "Endings: Preservation, Awakening, and the true ending",
+      "description": "Preservation: obey the Concord and use the Echoblade's full power to suppress the Sleeper; the world survives but the loop continues. Awakening: seize the power for yourself; the dream collapses. True ending: lay down the Echoblade's ancient technology. You may fail at the brink alone; if you spared the doppelganger (#153/#187) it helps you, and deliverance arrives from outside you (#169, #175). Which endings are available depends on choices made during play (#69).",
+      "category": "Story",
+      "source": "User",
+      "ref": "design/conflicts.json (C5)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C5] Merged from #62, #63, #68, #69, #169, #175, #182, #186, #187, #153. Unify: the Echoblade is the burden, the Sleeper is the stakes. Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
+      "created_at": "2026-12-14T13:26:53-05:00",
+      "updated_at": "2026-12-14T13:26:53-05:00",
+      "decided_at": "2026-12-14T13:26:53-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:26:53-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:26:53-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "title": "The Sleeper is created, not the Creator",
+      "description": "The Sleeper is an immense created being, or a fallen power, whose dreams warp Veyr. Many cultures mistake it for a god, and the Vaelith wrongly believe it created Veyr. The true Source of the world is good, mostly unseen, and acts through grace, providence and the final eucatastrophe. The Lovecraftian horror of the Dreamlands is what reality looks like when cut off from that Source.",
+      "category": "Setting & Lore",
+      "source": "User",
+      "ref": "design/conflicts.json (C6)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C6] Merged from #4, #11, #15, #62, #63, #167, #168, #175, #190, #180. The Sleeper is a creature, not the Creator. The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
+      "created_at": "2026-12-14T13:27:01-05:00",
+      "updated_at": "2026-12-14T13:27:01-05:00",
+      "decided_at": "2026-12-14T13:27:01-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:27:01-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:01-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "title": "Two layers of religion",
+      "description": "Surface: Veyr's cultures have visible, constructed religions with temples, priests and rites, some worshipping ancient technology or the Sleeper, and none of them preach to the player. Structure: the Christian meaning lives in the game's mechanics, symbols and ending, never stated outright. Sacred acts are always optional (#176).",
+      "category": "Faith & Theme",
+      "source": "User",
+      "ref": "design/conflicts.json (C7)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C7] Merged from #166, #190, #1, #14, #176. Constructed faiths on the surface, the true faith in the structure. Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
+      "created_at": "2026-12-14T13:27:17-05:00",
+      "updated_at": "2026-12-14T13:27:17-05:00",
+      "decided_at": "2026-12-14T13:27:17-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:27:17-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:17-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "title": "Mercy unlocks at the climax",
+      "description": "Contracts target creatures, never people. Before the climax every contract is scan-and-kill (#61). After the Concord's true intentions are revealed, the player can spare creatures and redeemable bosses. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers (a reduced #181). Kharuun and Collector encounters are duels that end in defeat, not death, or are against corrupted individuals.",
+      "category": "Combat",
+      "source": "User",
+      "ref": "design/conflicts.json (C8)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C8] Merged from #61, #18, #6, #17, #191, #181, #37, #119, #131. Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
+      "created_at": "2026-12-14T13:27:25-05:00",
+      "updated_at": "2026-12-14T13:27:25-05:00",
+      "decided_at": "2026-12-14T13:27:25-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:27:25-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:25-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "title": "Veyr-07: a replaceable asset, not a chosen one",
+      "description": "Veyr-07 is a skilled Concord hunter but only one of many numbered operatives, with no prophecy or special bloodline. On Veyr they are an outsider out of their depth. The arc moves from detached professional (#6) to someone humbled and changed; the choices the player makes decide how far that change goes.",
+      "category": "Protagonist",
+      "source": "User",
+      "ref": "design/conflicts.json (C9)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C9] Merged from #170, #18, #93, #6. Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
+      "created_at": "2026-12-14T13:27:35-05:00",
+      "updated_at": "2026-12-14T13:27:35-05:00",
+      "decided_at": "2026-12-14T13:27:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:27:35-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:27:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "title": "Death reloads the last checkpoint",
+      "description": "On death the player wakes at the last checkpoint with the world state of that save, framed visually as being raised rather than a game over. No currency is dropped. Ammo offered at shrines is restored on revival (#180 note). Resting respawns ordinary enemies (#146).",
+      "category": "Survival & Checkpoints",
+      "source": "User",
+      "ref": "design/conflicts.json (C10)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C10] Merged from #178, #179, #146, #180. Reload the last save; meaning is in the framing only. Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.",
+      "created_at": "2026-12-14T13:28:08-05:00",
+      "updated_at": "2026-12-14T13:28:08-05:00",
+      "decided_at": "2026-12-14T13:28:08-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:28:08-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:08-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "title": "Echo Anchor lamp shrines (checkpoints)",
+      "description": "Checkpoints are small wayside shrines built around an ancient lamp, the Echo Anchor, which stabilizes the boundary between worlds. Lighting a new one spreads a little light into the surroundings. They save, heal, offer fast travel and Echoblade upgrades. Resting respawns ordinary enemies. Quiet and beautiful, not churchy.",
+      "category": "Survival & Checkpoints",
+      "source": "User",
+      "ref": "design/conflicts.json (C11)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C11] Merged from #146, #177. Merge: Echo Anchors are lamp shrines. One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds.",
+      "created_at": "2026-12-14T13:28:34-05:00",
+      "updated_at": "2026-12-14T13:28:34-05:00",
+      "decided_at": "2026-12-14T13:28:34-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:28:34-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:34-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "title": "The Echoblade's ancient core is the burden",
+      "description": "The Echoblade is two things: a living blade bonded to the hunter, and an ancient technological core grafted in by the Concord. The core grants the most powerful abilities, 'suggests' itself at weak moments, and reports on the hunter (#155). In the final act the player may purge the core (true ending path), keeping the humbler living blade.",
+      "category": "Weapon",
+      "source": "User",
+      "ref": "design/conflicts.json (C12)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C12] Merged from #20, #97, #135, #186, #187, #155. The core is the burden, the blade remains. The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
+      "created_at": "2026-12-14T13:28:48-05:00",
+      "updated_at": "2026-12-14T13:28:48-05:00",
+      "decided_at": "2026-12-14T13:28:48-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:28:48-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:28:48-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "title": "Seven energy types",
+      "description": "Aether (starting), Pyre, Verdance, Volt, Solace, Umbral, and Frost (white; freezes objects and liquids). Each opens matching door seals and has both combat and exploration uses. Layered defenses use these names, e.g. freeze an armored shell with Frost, then strike with Pyre.",
+      "category": "Weapon",
+      "source": "User",
+      "ref": "design/conflicts.json (C14)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C14] Merged from #59, #98, #115. Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
+      "created_at": "2026-12-14T13:29:16-05:00",
+      "updated_at": "2026-12-14T13:29:16-05:00",
+      "decided_at": "2026-12-14T13:29:16-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:29:16-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:29:16-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "title": "Echoes of the past",
+      "description": "Scanning residue in key places makes the Echoblade project translucent reconstructions of past events or people. They only give clues and lore: they never fight or deceive. Some figures are distorted or missing, and revisiting can reveal another fragment.",
+      "category": "Atmosphere & Storytelling",
+      "source": "User",
+      "ref": "design/conflicts.json (C17)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C17] Merged from #82, #145. Merge into one system. One kind of memory projection, used for clues and lore.",
+      "created_at": "2026-12-14T13:31:51-05:00",
+      "updated_at": "2026-12-14T13:31:51-05:00",
+      "decided_at": "2026-12-14T13:31:51-05:00",
+      "history": [
+        {
+          "at": "2026-12-14T13:31:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-14T13:31:51-05:00",
+          "status": "approved"
         }
       ]
     }
