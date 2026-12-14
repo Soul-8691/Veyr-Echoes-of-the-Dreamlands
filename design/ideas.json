@@ -2496,6 +2496,2685 @@
           "status": "approved"
         }
       ]
+    },
+    {
+      "id": 92,
+      "title": "Protagonist is a member of a hostile alien species",
+      "description": "The hunter/information collector belongs to a hostile, highly intelligent species whose biological technology lets it interface with ancient tech, living organisms and other intelligences. Not a traditional hero: NPCs don't automatically see them as benevolent.",
+      "category": "Protagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§1)",
+      "tags": [
+        "protagonist",
+        "species"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:13:16-05:00",
+      "decided_at": "2026-12-13T23:13:16-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:13:16-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Protagonist known by a designation, not a name",
+      "description": "Give the protagonist an organizational designation instead of a human name. Options: Veyr-07, The Seventh Collector, ECHO-09, The Unbound, The Last Surveyor, Subject V-01.",
+      "category": "Protagonist",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§1)",
+      "tags": [
+        "protagonist",
+        "naming"
+      ],
+      "status": "approved",
+      "notes": "Veyr-07",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:13:34-05:00",
+      "decided_at": "2026-12-13T23:13:34-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:13:34-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "The Mnemonic Authority",
+      "description": "Alternative/new organization (other name options: Veyr Institute, Orison Collective, Directorate of Biological Inquiry, Pale Archive, Axiom). Officially preserves knowledge from civilizations threatened by the Shadowing; really wants to harvest their knowledge, biology, memories and tech before they vanish. The player's 'routine retrieval' turns out to serve something sinister. Compare #16 Asterion Concord.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§1)",
+      "tags": [
+        "faction",
+        "organization"
+      ],
+      "status": "denied",
+      "notes": "Asterion Concord",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:14:21-05:00",
+      "decided_at": "2026-12-13T23:14:21-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:14:21-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "The Shadowing",
+      "description": "The cataclysm that didn't just destroy civilization but created an alternate state of reality overlapping the original world. Light World = the world before the Shadowing (ruined, reclaimed by nature); Shadow World = familiar geography distorted by hostile organisms, unnatural architecture and reality-altering phenomena. Neither world is fully safe.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§1)",
+      "tags": [
+        "world",
+        "story"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:14:36-05:00",
+      "decided_at": "2026-12-13T23:14:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:14:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "The Echoblade",
+      "description": "Name for the biomechanical sword arm: a living weapon surgically bonded to the protagonist that is sword, ranged weapon, scanner and interface with ancient tech.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§2)",
+      "tags": [
+        "weapon",
+        "naming"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:14:49-05:00",
+      "decided_at": "2026-12-13T23:14:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:14:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Echoblade is the centerpiece of every system",
+      "description": "One of ChatGPT's 'must preserve' ideas: the sword arm is the weapon, the key, the scanner, the research instrument and potentially a character in its own right; its upgrades should keep changing how the player approaches the world.",
+      "category": "Core Direction",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§2, §18)",
+      "tags": [
+        "weapon",
+        "pillar"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:14:55-05:00",
+      "decided_at": "2026-12-13T23:14:55-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:14:55-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "Six energy types: Aether, Pyre, Verdance, Volt, Solace, Umbral",
+      "description": "Aether (starting, basic beam, activates machinery). Pyre (red; burns organic barriers/webbing, melts frozen mechanisms). Verdance (green; interacts with/heals/damages organisms, wakes biological machinery). Volt (yellow/purple; powers generators, stuns machines, disables shields, conducts). Solace (white/gold; reveals hidden architecture, makes temporary bridges, weakens shadow enemies). Umbral (black; manipulates Shadow World structures, passes dimensional barriers, hits intangible creatures). Each has combat AND exploration uses. Alternative to #21.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§2)",
+      "tags": [
+        "weapon",
+        "beams"
+      ],
+      "status": "approved",
+      "notes": "Also Frost (white; freezes objects)",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:15:41-05:00",
+      "decided_at": "2026-12-13T23:15:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:15:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "Echoblade upgrade list",
+      "description": "Extended Resonance (range), Harmonic Splitter (split beams), Echo Charge (charged blast), Living Edge (melee damage), Predatory Reflex (counter after perfect parry), Phase Piercer (beams through barriers), Resonance Leech (absorb energy from kills), Void Capacitor (store energy for specials), Echo Recall (recall a projectile along its path), Dual Resonance (hybrid of two energies).",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§2)",
+      "tags": [
+        "weapon",
+        "upgrade"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Cross-world shots (Phase Piercer)",
+      "description": "Some upgrades change how you interact with the world, e.g. fire a beam through a wall in the Light World to hit a mechanism in the Shadow World.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§2)",
+      "tags": [
+        "weapon",
+        "puzzles",
+        "light-shadow"
+      ],
+      "status": "denied",
+      "notes": "Light World is only accessible in the Light World; same with Dark World",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:16:26-05:00",
+      "decided_at": "2026-12-13T23:16:26-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:16:26-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Two worlds differ in geography, not just darkness",
+      "description": "Avoid making the Shadow World a darker reskin. Each area's two versions differ in inhabitants, hazards and even layout. ChatGPT also says (§13 Echoes) they should share the same underlying geography with different environmental states, e.g. river → chasm, forest → biological maze, factory → organic machine, settlement → hostile home of its transformed inhabitants. Compare #73.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§3, §13)",
+      "tags": [
+        "light-shadow",
+        "level-design"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:16:42-05:00",
+      "decided_at": "2026-12-13T23:16:42-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:16:42-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "World switching: fixed points first, anywhere later",
+      "description": "Switch worlds only at designated locations at first, later almost anywhere (Phase Anchor artifact). Switching has consequences: world-only enemies, platforms and doors; different water levels and hazards; objects moved in one world affect the other; bosses damageable in only one world; rooms that change layout.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§3)",
+      "tags": [
+        "light-shadow",
+        "mechanic"
+      ],
+      "status": "approved",
+      "notes": "Not sure about Phase Anchor",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:17:07-05:00",
+      "decided_at": "2026-12-13T23:16:55-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:16:55-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Example puzzle: the cathedral bell",
+      "description": "Light World: working bell tower, altar unreachable. Shadow World: tower collapsed, passage under the altar blocked by growth. Ring the bell with Volt in the Light World, switch, the vibration destabilizes the growth, burn the rest with Pyre, enter.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§3)",
+      "tags": [
+        "light-shadow",
+        "puzzles"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Echo Imprinting",
+      "description": "The Echoblade records the last known state of objects/creatures and identifies cross-world relationships: an elevator intact in one world and destroyed in the other, a tree alive in one and dead in the other, a corpse here that is a living creature there, a missing bridge.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§3)",
+      "tags": [
+        "light-shadow",
+        "mechanic"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:17:30-05:00",
+      "decided_at": "2026-12-13T23:17:30-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:17:30-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "title": "The world remembers your actions across realities",
+      "description": "Shadow World reacts to Light World actions: a creature killed in the Light World leaves a corrupted corpse in the Shadow World; destroying a machine affects its counterpart; opening a passage creates an unstable one in the other world; felling an ancient tree collapses a Shadow structure. The player learns the worlds share an underlying system.",
+      "category": "Light & Shadow Worlds",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14A, §18)",
+      "tags": [
+        "light-shadow",
+        "original"
+      ],
+      "status": "approved",
+      "notes": "Possible but used sparingly and with lore reason",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:18:10-05:00",
+      "decided_at": "2026-12-13T23:18:10-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:18:10-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Region: The Verdant Expanse (early game)",
+      "description": "Forest of ancient settlements. Light: lush forest, abandoned villages, shrines, caverns. Shadow: huge mutated trees, carnivorous plants, corrupted wildlife, living architecture. Artifact: Verdant Core (Verdance). Optional: a giant tree grown around an ancient research facility. Boss: the Hollow Stag, a huge deer-like creature with an exposed biomechanical skeleton whose antlers connect to the trees.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Region: The Drowned Kingdom",
+      "description": "Medieval kingdom around a lake that swallowed its capital. Light: flooded streets, castles, churches, waterways. Shadow: water replaced by black substance, floating buildings, drowned inhabitants walking the streets. Artifact: Abyssal Lens (enhanced Aether). Optional: submerged royal archive with records of the Shadowing. Boss: the Drowned Regent, a monarch fused with the throne/aquatic organism beneath the lake.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Region: The Frostbound Reach",
+      "description": "Mountains with fortresses and mining settlements. Light: snow, frozen lakes, mines, villages. Shadow: fractured mountains, ice growing from buildings, creatures moving under the ice. Artifact: Cryostatic Heart (Pyre). Optional: a research outpost sealed from the inside. Boss: the Pale Warden, a giant armored creature that freezes parts of the arena.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Region: The Ashen Meridian",
+      "description": "Desert of a sun-worshipping civilization. Light: dunes, buried temples, observatories, sandstone cities. Shadow: black sand, inverted-gravity chambers, giant skeletal structures. Artifact: Solar Prism (Solace). Optional: an observatory mapping places outside the known world. Boss: the Sunken Oracle, a many-limbed creature above a solar mechanism.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Region: The Iron Depths",
+      "description": "Underground industrial complex that built weapons and biomechanical gear. Light: factories, tunnels, labs, elevators. Shadow: machines fused with tissue, self-moving conveyors, living industrial organisms. Artifact: Conductive Heart (Volt). Optional: records of the Echoblade's creation. Boss: the Foundry Saint, a mechanical-organic machine that manufactures enemies mid-fight.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Region: The Umbral Cathedral",
+      "description": "A cathedral existing in both worlds at once. Light: impossible geometry, huge stained glass. Shadow: the cathedral is a living organism with rearranging corridors and breathing walls. Artifact: Umbral Fragment (Umbral). Optional: the first documented Shadowing. Boss: the Choir of Silence, many bodies sharing one consciousness.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "title": "Region: The Origin (final)",
+      "description": "Source of the Shadowing. Light: empty landscape with enormous ancient structures. Shadow: physical laws breaking down. Artifact: the First Echo (full Echoblade synchronization). Optional: the true origin of the protagonist's species. Final boss: the Architect, the intelligence maintaining the separation between realities.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "region",
+        "boss",
+        "endgame"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "title": "Overworld chain with hidden links",
+      "description": "Regions connect physically: Verdant Expanse → Drowned Kingdom → (underground waterway) Frostbound Reach → overlooks Ashen Meridian → (elevator) Iron Depths → Umbral Cathedral → The Origin. Plus hidden late-game connections, and routes that exist in only one world (a bridge collapsed in Light, intact in Shadow), so the overworld itself is a puzzle.",
+      "category": "Regions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§4)",
+      "tags": [
+        "level-design",
+        "overworld"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "title": "Room types",
+      "description": "Every room has a purpose: combat, puzzle, exploration, boss, safe (rest/upgrades/NPCs), traversal, archive (story/science), transition, and hunting (dangerous creatures, rare specimens).",
+      "category": "Level Design",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§5)",
+      "tags": [
+        "level-design",
+        "rooms"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:18:40-05:00",
+      "decided_at": "2026-12-13T23:18:40-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:18:40-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "title": "Color-coded energy seals and combination locks",
+      "description": "Each door shows what opens it (Aether/Pyre/Verdance/Volt/Solace/Umbral seal). Late game adds combination locks, e.g. Volt to power the circuitry, then Solace to stabilize the dimensional seal: harder puzzles without new abilities.",
+      "category": "Level Design",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§5)",
+      "tags": [
+        "doors",
+        "puzzles"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:18:47-05:00",
+      "decided_at": "2026-12-13T23:18:47-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:18:47-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "title": "Shortcuts that loop back to the entrance",
+      "description": "Souls/Prime-style: enter, explore, hit a locked door, get the artifact, open a shortcut back. Examples: mine elevator, bridge extendable only from the far side, waterway joining two regions, portal restored by power, Shadow-only hidden passage. The player often recognizes a place from a new angle.",
+      "category": "Level Design",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§5)",
+      "tags": [
+        "level-design",
+        "shortcuts"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:18:51-05:00",
+      "decided_at": "2026-12-13T23:18:51-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:18:51-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "title": "Room map with separate Light/Shadow layers",
+      "description": "Room-and-connection map with explored/unexplored/completed icons, colored door icons, separate Light and Shadow maps plus a combined overlap view, markers for artifacts/bosses/saves, and custom markers. Optional 'Echo Map' that fills in as you scan architecture.",
+      "category": "UI & Map",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§5)",
+      "tags": [
+        "map",
+        "ui"
+      ],
+      "status": "approved",
+      "notes": "No Echo Map",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:19:07-05:00",
+      "decided_at": "2026-12-13T23:19:07-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:19:07-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Echo Stagger",
+      "description": "Hitting an enemy with the right energy destabilizes its biological resonance; once full it staggers: armor opens, attacks are interrupted, weak points show, a finisher is possible, energy can be harvested. E.g. Volt strips armored plating; a regenerating creature dies only when its Verdance core is destroyed. Note: #58's notes say no finisher.",
+      "category": "Combat",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§6)",
+      "tags": [
+        "combat",
+        "mechanic"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:19:14-05:00",
+      "decided_at": "2026-12-13T23:19:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:19:14-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "title": "Enemy families",
+      "description": "Shadowborn (transformed former inhabitants, keep fragments of old behavior), Organics (evolved/mutated in the Shadow World, bio-armor), Sentinels (ancient mechanical defenses), Echoforms (partly outside reality, must be revealed first), Apex Predators (territorial), Collectors (rival members of the protagonist's species).",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§6)",
+      "tags": [
+        "enemies"
+      ],
+      "status": "approved",
+      "notes": "Plus more",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:19:29-05:00",
+      "decided_at": "2026-12-13T23:19:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:19:29-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "title": "Enemy behaviors",
+      "description": "Stalk from a distance, play dead, flee at low health, call for help, guard artifacts, hunt in packs, follow you between rooms, grow more aggressive in the Shadow World or change patterns per reality. Creepy extras: one that moves only when you aren't looking; one that imitates the sounds of dead enemies or machinery.",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§6)",
+      "tags": [
+        "enemies",
+        "ai"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:19:33-05:00",
+      "decided_at": "2026-12-13T23:19:33-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:19:33-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "title": "Boss encounter variety",
+      "description": "Bosses as ecological or historical discoveries, not all humanoids with health bars: colossal beast (climb/exploit body), ancient guardian (patterns + environment), biological organism (destroy organs), dimensional entity (switch worlds to expose it), rival hunter (duel), mechanical intelligence (disable systems in order). Extra concept: the Oathbreaker, a guardian whose armor holds its original inhabitants.",
+      "category": "Bosses",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§6)",
+      "tags": [
+        "boss"
+      ],
+      "status": "approved",
+      "notes": "I don't know what \"armor holds its original inhabitatants\" means",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:10-05:00",
+      "decided_at": "2026-12-13T23:20:10-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:10-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "title": "Mountain that is a dormant organism",
+      "description": "A boss that first looks like a distant mountain; up close it's a sleeping organism.",
+      "category": "Bosses",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 SotC)",
+      "tags": [
+        "boss",
+        "scale"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:14-05:00",
+      "decided_at": "2026-12-13T23:20:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:14-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "title": "Second phases and multi-form enemies",
+      "description": "Enemies with multiple forms as health drops; bosses with disturbing second phases that change their patterns (Bloodborne).",
+      "category": "Bosses",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Bloodborne)",
+      "tags": [
+        "boss",
+        "enemies"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:27-05:00",
+      "decided_at": "2026-12-13T23:20:27-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:27-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "title": "Overleveled creatures met early",
+      "description": "Some creatures can be encountered long before you can beat them.",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Bloodborne)",
+      "tags": [
+        "enemies",
+        "progression"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:29-05:00",
+      "decided_at": "2026-12-13T23:20:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:29-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "title": "Non-hostile cosmic entities",
+      "description": "Some regions contain strange cosmic entities that aren't necessarily hostile.",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Bloodborne)",
+      "tags": [
+        "enemies",
+        "mystery"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:31-05:00",
+      "decided_at": "2026-12-13T23:20:31-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:31-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "title": "Sword / ranged transforming configurations",
+      "description": "The Echoblade physically transforms between sword and ranged configurations (trick-weapon idea).",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Bloodborne)",
+      "tags": [
+        "weapon"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:20:37-05:00",
+      "decided_at": "2026-12-13T23:20:37-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:20:37-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "title": "Research specimens instead of plain currency",
+      "description": "Echo Residue (Shadow creatures → Echoblade upgrades), Biological Samples (Organics → bio enhancements), Ancient Alloy (ruins/Sentinels → mechanical upgrades), Resonance Crystals (anomalies → energy capacity), Memory Fragments (historic sites → lore), Apex Cores (bosses → major upgrades).",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§7)",
+      "tags": [
+        "resources",
+        "progression"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "title": "Species research sets",
+      "description": "Reward studying whole species: scan one to identify, several to learn behavior, find its habitat for its ecological role, find its Shadow counterpart, take a sample. Completed sets grant upgrades, health, energy, special attacks, artifact locations or lore. Feeds an 'Expedition Archive' (compare #78 Hunter's Journal).",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§7)",
+      "tags": [
+        "scanning",
+        "progression"
+      ],
+      "status": "denied",
+      "notes": "Too complex",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:21:10-05:00",
+      "decided_at": "2026-12-13T23:21:10-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:21:10-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "title": "Unreliable organization data",
+      "description": "The organization supplies wrong classifications, incomplete histories or deliberately altered research. Contradictions emerge: a 'predator' is actually defending something; a civilization that 'vanished naturally' was visited by the organization before the Shadowing. Collecting information isn't the same as understanding. Related to #56 (denied) but driven by contradiction, not re-scans.",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§7)",
+      "tags": [
+        "scanning",
+        "story",
+        "organization"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:21:19-05:00",
+      "decided_at": "2026-12-13T23:21:19-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:21:19-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "title": "Scan-only secrets",
+      "description": "Some secrets are found by scanning objects rather than just finding them; enemy weaknesses learned through observation.",
+      "category": "Scanning",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Prime)",
+      "tags": [
+        "scanning",
+        "secrets"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:21:24-05:00",
+      "decided_at": "2026-12-13T23:21:24-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:21:24-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "title": "Artifact tiers: major, minor, relics",
+      "description": "Major artifacts unlock abilities (Pyre Core, Verdant Core, Conductive Heart, Solar Prism, Umbral Fragment, Phase Anchor for advanced switching, Resonance Crown for dual-energy). Minor artifacts give permanent stat boosts (health, energy, regen, melee, scan range, dodge damage reduction, detection range). Ancient relics are rare lore/unique-ability collectibles (a civilization's last memory, creature-communication artifact, AI fragment, passage revealer, enemy-behavior changer).",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§8)",
+      "tags": [
+        "artifacts",
+        "progression"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:21:54-05:00",
+      "decided_at": "2026-12-13T23:21:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:21:54-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "title": "Skill tree: Predation / Resonance / Perception",
+      "description": "Small three-branch tree. Predation: melee, combos, parry, finishers, stagger. Resonance: beam damage, energy capacity, charged and dual-energy attacks, regen. Perception: scan range, weakness ID, hidden passage and artifact detection, richer archive entries.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§8)",
+      "tags": [
+        "progression",
+        "skills"
+      ],
+      "status": "denied",
+      "notes": "No skill trees",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:22:06-05:00",
+      "decided_at": "2026-12-13T23:22:06-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:22:06-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "title": "Biological Assimilation",
+      "description": "Rare species carry unique traits you extract into the Echoblade: regenerative tissue (better healing), electric organism (temporary shield), shadow creature (short phase dodge), armored predator (defensive counter), flying organism (temporary aerial movement). Rare and species-specific so they feel meaningful.",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Aria of Sorrow)",
+      "tags": [
+        "progression",
+        "biology"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "title": "Rare reality-bending artifacts",
+      "description": "Optional late-game puzzle artifacts: the Inverter (swaps some Light/Shadow states), Null Compass (reveals rooms in neither world), Chronolith (temporarily reconstructs a past state), Symbiote (talk to some hostile organisms), Paradox Engine (temporary copy of an object in the other world), Pale Eye (reveals hidden enemies/structures).",
+      "category": "Abilities & Upgrades",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14H)",
+      "tags": [
+        "artifacts",
+        "puzzles"
+      ],
+      "status": "denied",
+      "notes": "Too complicated",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:22:40-05:00",
+      "decided_at": "2026-12-13T23:22:40-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:22:40-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "title": "Echoblade visibly evolves",
+      "description": "The living weapon changes look as you upgrade: tendrils spread up the arm, new mechanical parts, visible energy channels, new blade shapes, more complex idle animations. Purely visual here; the 'is it equipment or an organism?' question overlaps #24 (denied).",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14B)",
+      "tags": [
+        "weapon",
+        "art"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:22:45-05:00",
+      "decided_at": "2026-12-13T23:22:45-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:22:45-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "title": "Final Echoblade evolution choice",
+      "description": "In the final act, permanently evolve the Echoblade into the Harvester (absorb biological info), Severer (destroy Shadow entities), Conductor (manipulate both realities) or Synthesis (bio + tech). Affects the final boss and ending.",
+      "category": "Weapon",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14J)",
+      "tags": [
+        "weapon",
+        "endgame"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:23:03-05:00",
+      "decided_at": "2026-12-13T23:23:03-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:23:03-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "title": "Factions",
+      "description": "The Remnants (survivors rebuilding), the Veiled (adapted to the Shadow World), the Ascendants (religious group who see the Shadowing as necessary transformation), the Wardens (ancient regional guardians), the Mnemonic Authority, and the Unbound (protagonist's species who deserted the organization).",
+      "category": "Races & Factions",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "factions"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "title": "Quest: The Last Archivist",
+      "description": "An archivist in a ruined library withholds information until you recover records from both worlds; you learn he's been hiding information about the Shadowing.",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "quest"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "title": "Quest: The Silent Village",
+      "description": "An empty village whose people are visible in the Shadow World, repeating their final moments. Destroy the mechanism sustaining it, or preserve it. Compare #43's Kingdom of Yesterday.",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "quest",
+        "light-shadow"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "title": "Quest: The Missing Expedition",
+      "description": "A fellow collector vanished in the Iron Depths; follow their equipment and recordings and find them transformed into something hostile. Overlaps #66 (denied) in spirit, but is a single quest.",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "quest"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "title": "Quest: A Necessary Sacrifice",
+      "description": "Survivors ask you to destroy a Shadow organism consuming their settlement; scanning shows it's also keeping a far worse organism out. You decide.",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "quest",
+        "moral-choice"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "title": "Quest: The False Classification",
+      "description": "Ordered to exterminate an 'invasive' species that actually protects an ancient ecosystem. Obey or report your findings. Compare #61 (and its note that contracts are scan-and-kill).",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
+      "tags": [
+        "quest",
+        "moral-choice",
+        "organization"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "title": "Delayed quest consequences",
+      "description": "Some quest outcomes only show much later; decisions can change a region's state (Witcher 3).",
+      "category": "Quests",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9, §13 Witcher)",
+      "tags": [
+        "quest",
+        "consequences"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "title": "Environmental storytelling set pieces",
+      "description": "A lab with a half-finished experiment; a village barricaded from inside; statues in different positions between worlds; a research station whose recordings grow incoherent; a battlefield with the dead in the Light World and soldiers still fighting in the Shadow World; every clock stopped at the same time; a room of identical specimens; an ancient machine that recognizes the protagonist.",
+      "category": "Atmosphere & Storytelling",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§10)",
+      "tags": [
+        "storytelling"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:23:41-05:00",
+      "decided_at": "2026-12-13T23:23:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:23:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "title": "Echo Recordings (holographic reconstructions)",
+      "description": "Instead of audio logs, the Echoblade reconstructs past events from residue as translucent projections; some figures are distorted or missing; revisiting a room can reveal a different recording. Compare #82 Dream Echoes.",
+      "category": "Atmosphere & Storytelling",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§10)",
+      "tags": [
+        "storytelling",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:23:44-05:00",
+      "decided_at": "2026-12-13T23:23:44-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:23:44-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "title": "Echo Anchors (checkpoints)",
+      "description": "Ancient structures that stabilize the boundary between worlds: save, heal, fast travel, upgrade the Echoblade, access the archive. Resting may respawn ordinary enemies.",
+      "category": "Survival & Checkpoints",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§11)",
+      "tags": [
+        "checkpoints"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:23:48-05:00",
+      "decided_at": "2026-12-13T23:23:48-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:23:48-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "title": "Lost Resonance (death drop)",
+      "description": "Dying drops your Echo Residue where you fell; recover it by returning, lose it if you die first. Artifacts and permanent upgrades are never lost. Compare the 'carry vs. give' idea from CHRISTIANITY.md.",
+      "category": "Survival & Checkpoints",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§11)",
+      "tags": [
+        "death",
+        "economy"
+      ],
+      "status": "denied",
+      "notes": "Restart at last save",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:24:13-05:00",
+      "decided_at": "2026-12-13T23:24:13-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:24:13-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "title": "Majora-style looming catastrophe without a timer",
+      "description": "Periodic regional Shadow disturbances; NPCs move and change behavior with regional events; side quests about events repeating between worlds; a celestial phenomenon that grows more visible as the story advances; characters who remember what you did in the other world. No strict time limit.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Majora)",
+      "tags": [
+        "atmosphere",
+        "npcs"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:24:20-05:00",
+      "decided_at": "2026-12-13T23:24:20-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:24:20-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "title": "NPCs with cryptic dialogue that clarifies over time",
+      "description": "Important NPCs speak cryptically at first and become understandable as you learn more (Dark Souls).",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Dark Souls)",
+      "tags": [
+        "npcs",
+        "dialogue"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:24:23-05:00",
+      "decided_at": "2026-12-13T23:24:23-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:24:23-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "title": "Each region has its own beliefs about the Shadowing",
+      "description": "Morrowind-style: different civilizations (not all humanoid) with distinct biology, tech and architecture each explain the Shadowing differently, and factions disagree about the two worlds' fate.",
+      "category": "Setting & Lore",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Morrowind)",
+      "tags": [
+        "cultures",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:24:29-05:00",
+      "decided_at": "2026-12-13T23:24:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:24:29-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "title": "Investigate before you kill",
+      "description": "Witcher-style loop: identify an enemy's biology and habitat, prepare the right Echoblade energy, and decide whether it deserves to die. Some dangerous creatures aren't evil. Note #61's 'scan and kill' simplification.",
+      "category": "Bounty System",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Witcher)",
+      "tags": [
+        "contracts",
+        "moral-choice"
+      ],
+      "status": "denied",
+      "notes": "Too complex",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:24:47-05:00",
+      "decided_at": "2026-12-13T23:24:42-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:24:42-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "title": "Optional hunting grounds with roaming Apex Predators",
+      "description": "Each major region has an optional, very dangerous hunting ground whose predator roams instead of waiting in an arena: a forest patroller, a predator moving between rooms underground, a desert circler, one that appears only in Shadow disturbances, a territorial artifact guardian. Research contracts send you there; not every one requires a kill. Giant predators can form parts of the environment, be peaceful unless provoked, and permanently change the ecosystem when killed.",
+      "category": "Bounty System",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14C, §13 SotC)",
+      "tags": [
+        "contracts",
+        "apex",
+        "original"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:25:01-05:00",
+      "decided_at": "2026-12-13T23:25:01-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:25:01-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "title": "Echo Doppelgangers",
+      "description": "Echoes of the protagonist: first a silhouette around a corner or signs someone used an Echo Anchor, later alternate versions of yourself that may fight, talk or carry different upgrades; one may have finished a previous expedition. Related: an enemy that mimics your attack patterns and energy types (Fusion).",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14D, §13 Fusion)",
+      "tags": [
+        "enemies",
+        "story",
+        "original"
+      ],
+      "status": "approved",
+      "notes": "Sounds like a great secondary antagonist, similar to Dark Samus",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:25:34-05:00",
+      "decided_at": "2026-12-13T23:25:24-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:25:24-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "title": "Memory Ecosystem",
+      "description": "Memories exist as physical phenomena (a forest's creatures, a battlefield's soldiers, a lab's researchers). Collect them to reconstruct history, but gathering many attracts creatures that feed on memories: a research-vs-risk tradeoff.",
+      "category": "Atmosphere & Storytelling",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14E)",
+      "tags": [
+        "memory",
+        "risk-reward",
+        "original"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:25:49-05:00",
+      "decided_at": "2026-12-13T23:25:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:25:49-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "title": "Organization talks through the sword",
+      "description": "No radio: the Mnemonic Authority sends messages and assignments through the Echoblade's interface. Later you get messages it denies sending (from the Shadow World, or the sword itself), and learn it's been using the sword to collect data on you.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14G)",
+      "tags": [
+        "organization",
+        "weapon",
+        "original"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:25:56-05:00",
+      "decided_at": "2026-12-13T23:25:56-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:25:56-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "title": "Simple ecosystem simulation",
+      "description": "Creatures hunt each other, compete for territory, feed, flee bigger predators, return to nests and react to conditions. A handful of convincing interactions is enough.",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§14I)",
+      "tags": [
+        "ai",
+        "ecology",
+        "original"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:26:02-05:00",
+      "decided_at": "2026-12-13T23:26:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:26:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "title": "Fusion-style setpieces",
+      "description": "An enemy resembling the protagonist's species; labs full of failed Echoblade replicas; creatures that imitate scanned biological signatures; stalkers that follow across rooms; areas where you temporarily lose some Echoblade abilities.",
+      "category": "Enemies",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§13 Fusion)",
+      "tags": [
+        "enemies",
+        "horror"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:26:14-05:00",
+      "decided_at": "2026-12-13T23:26:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:26:14-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "title": "Four-act story: Collector, Echoes, Origin, Unbound",
+      "description": "I: investigate anomalies in the Verdant Expanse; the organization knew about the Shadowing for longer than it said. II: regions, artifacts, past expeditions; motives grow suspicious. III: the Shadowing isn't natural; it's tied to an ancient intelligence and your species' bio-tech. IV: decide what to do with what you collected. Alternative to #65.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§12)",
+      "tags": [
+        "story",
+        "structure"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "title": "Extra endings: Convergence, Inheritance, Unbound",
+      "description": "Beyond Preservation/Severance (#68): Convergence (the worlds merge into a new reality), Inheritance (you take over the ancient intelligence and become the new Architect), Unbound (reject the organization, release your knowledge to the survivors). Availability depends on research, factions, optional bosses and artifacts.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§12)",
+      "tags": [
+        "endings"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "title": "Twist: the sword and the organization caused the catastrophe",
+      "description": "Closing vision: you gradually discover that the weapon on your arm and the organization that sent you are both connected to the catastrophe you were sent to investigate.",
+      "category": "Story",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§18)",
+      "tags": [
+        "twist",
+        "story"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "title": "Light vs. Shadow visual table",
+      "description": "Lighting: natural/warm vs. unnatural/dark/saturated. Vegetation: green/overgrown vs. mutated/black/bioluminescent. Architecture: stone/wood/metal vs. organic/distorted/fused. Water: reflective vs. black, luminous, sometimes suspended. Creatures: wildlife vs. mutants and Echoforms. Audio: wind/wildlife/machinery vs. distortion, organic movement, whispers. Overall: gothic science fantasy, glowing energy channels that carry gameplay info, strong silhouettes.",
+      "category": "Visual Style",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§15)",
+      "tags": [
+        "art",
+        "light-shadow"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:26:27-05:00",
+      "decided_at": "2026-12-13T23:26:27-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:26:27-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "title": "Same music theme, altered per world, crossfading on switch",
+      "description": "Each region has a recognizable theme; the Light World plays a melodic version and the Shadow World an altered version; the music changes seamlessly when switching. Styles: gothic orchestral, low drones, unusual choir, industrial percussion, distorted electronics, organic sounds.",
+      "category": "Audio",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§15)",
+      "tags": [
+        "music",
+        "light-shadow"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:26:31-05:00",
+      "decided_at": "2026-12-13T23:26:31-05:00",
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-13T23:26:31-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "title": "Data-driven rooms with both world states",
+      "description": "Each room is a data file: id, region, Light and Shadow environments, geometry, door links, enemies, artifacts, objects, puzzles, lighting, ambience, save state. Rooms know their connections but not other rooms' internals. Both worlds share base geometry and swap materials/lighting/objects; switching uses material/lighting transitions, visibility changes, particles and screen distortion. Plus a manager-per-system architecture.",
+      "category": "Tech",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§16)",
+      "tags": [
+        "tech",
+        "architecture"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "title": "Vertical slice: a corner of the Verdant Expanse",
+      "description": "First prototype: small overworld, 6-8 rooms with Light and Shadow versions, one Echo Anchor, one Aether door, one Pyre door, two enemy types, one environmental puzzle, one artifact, one basic boss, a working Echoblade and map. Built after the 8-phase roadmap (foundation, core gameplay, two worlds, Metroidvania systems, combat, research, content, polish).",
+      "category": "Tech",
+      "source": "ChatGPT",
+      "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§17)",
+      "tags": [
+        "prototype",
+        "roadmap"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "title": "Put the faith in the mechanics, not the art",
+      "description": "Games make meaning through what the player does. A cross on a shield is set dressing; a death-and-return loop that teaches grace is theology. For every core system ask: what does doing this a hundred times teach?",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §3 #1)",
+      "tags": [
+        "christianity",
+        "principle"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "title": "Tolkien's method: applicability, not allegory",
+      "description": "Work faith into the world's structure, symbols, cosmology and ending instead of preaching it. No sermon scenes, no one-to-one 'this character IS Jesus' mappings, no constant scripture quotes. Let players find meaning themselves.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §2C, §3 #2, #18)",
+      "tags": [
+        "christianity",
+        "principle",
+        "tone"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "title": "Answer Dark Souls' loop with grace from outside",
+      "description": "Use the Souls structure of a dying world stuck in a loop, but break the loop: the answer comes from outside (grace), and the way through is self-giving, not seizing power. An ending that just restarts the cycle rebuilds Dark Souls' nihilism.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §2B, §6)",
+      "tags": [
+        "christianity",
+        "principle",
+        "ending"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "title": "A fallen world that keeps its original goodness",
+      "description": "Corruption is a sickness on a good world (Zelda's Hyrule, Tolkien's 'recovery'). The world is dimming because it turned from its Source, not by nature; it's meant to be bright. Monsters are twisted creatures, not people groups.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §3 #14, §4.10)",
+      "tags": [
+        "christianity",
+        "world"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "title": "Eucatastrophe ending, earned by real catastrophe",
+      "description": "End with Tolkien's 'good catastrophe': the sudden joyful turn when all seems lost. It only works if the loss is real, so let the player nearly fail. A happy ending without catastrophe is trite.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §2C.2, §3 #9)",
+      "tags": [
+        "christianity",
+        "ending"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "title": "Make the hero small, never the Christ figure",
+      "description": "The player is a humble, ordinary, unchosen pilgrim; humble characters hold key moments ('the ennoblement of the ignoble'). Christ is glimpsed in the deliverance from outside, not embodied by the player. Tension: Veyr's protagonist is a hostile-species hunter, which could fit an outsider-who-is-changed arc (#6).",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§1, §3 #6, §5.2)",
+      "tags": [
+        "christianity",
+        "protagonist"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "title": "Inner consistency of reality",
+      "description": "Protect secondary belief with consistent rules, languages, history and physics. No modern slang or self-contradicting lore.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.2, §3 #10)",
+      "tags": [
+        "christianity",
+        "worldbuilding"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "title": "Recovery as art direction",
+      "description": "Make ordinary things (bread, water, light, trees, home) look wondrous, so players return to real life seeing them anew.",
+      "category": "Visual Style",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.2, §3 #11)",
+      "tags": [
+        "christianity",
+        "art"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "title": "Visible souls: moral states as light, color, sound and posture",
+      "description": "Show spiritual/moral states visually and aurally. Blessed places get warm light and bright open vowels in their names; corrupted places get harsh sounds and choking shadow. Build a small naming system around this.",
+      "category": "Visual Style",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.4, §3 #12, §4.10, §7.3)",
+      "tags": [
+        "christianity",
+        "art",
+        "naming"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "title": "Providence with freedom",
+      "description": "Unseen guidance sets up choices without making them; the player still chooses freely.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.4, §3 #13)",
+      "tags": [
+        "christianity",
+        "story"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "title": "Victory belongs to God, not the player",
+      "description": "The player is faithful; final deliverance comes from outside them, unlike games that hand final judgment to the player.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2A.2, §3 #15)",
+      "tags": [
+        "christianity",
+        "ending"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "title": "Never force sacred acts or real-world othering",
+      "description": "Sacramental moments are invitations, cutscenes or optional; never press-a-button-to-be-baptized (BioShock Infinite). No enemy faction built on a real religion, ethnicity or church. No prayer as a stat vending machine.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§3 #16-17, §6)",
+      "tags": [
+        "christianity",
+        "pitfalls"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "title": "Wayside chapels as checkpoints",
+      "description": "Small roadside shrines with a lamp, bench, carved image and spring; resting is a vigil; lighting a new lamp spreads a little light into the dark world. Quiet and beautiful, not churchy. Compare Echo Anchors.",
+      "category": "Survival & Checkpoints",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.1)",
+      "tags": [
+        "christianity",
+        "checkpoints"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "title": "Death as resurrection, not reset",
+      "description": "Death is part of the story: NPCs remember it and the world moves on. Waking at the checkpoint is framed as being raised.",
+      "category": "Survival & Checkpoints",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.2)",
+      "tags": [
+        "christianity",
+        "death"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "title": "Despair dimming, healed freely by grace",
+      "description": "Repeated deaths gradually dim the character: colors fade, music thins, NPCs grow distant (acedia). Kneeling at any checkpoint restores you fully and for free; the only cost is turning back (repentance).",
+      "category": "Survival & Checkpoints",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.3)",
+      "tags": [
+        "christianity",
+        "death",
+        "mechanic"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "title": "Carry vs. give: steward, don't hoard",
+      "description": "Anything you carry can be lost on death; anything you give away (at a shrine or to people in need) is kept for good as blessings: allies, restored villages, permanent upgrades (Matthew 6:19-20; Gollum's hoarding as the warning). A grind loop teaches greed; this loop teaches generosity. Compare Lost Resonance.",
+      "category": "Abilities & Upgrades",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.3, §4.4)",
+      "tags": [
+        "christianity",
+        "economy"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "title": "Max health grows from mercy",
+      "description": "Most max-health increases come from mercy: helping people in side stories, sparing redeemable enemies, carrying a wounded NPC to safety. Rushing the main path leaves you fragile.",
+      "category": "Abilities & Upgrades",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2A.1, §4.5)",
+      "tags": [
+        "christianity",
+        "health",
+        "progression"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "title": "Ending: a ruler clinging to the dying light, then laying power down",
+      "description": "A pitiable ruler clings to the dying light (sad theme, not epic fight). Seize the crown: light flares then fades, loop continues. Let it go dark: a new tyranny, loop continues. True ending: you try to lay power down, may fail at the brink alone, then deliverance arrives from outside through grace and a mercy you showed earlier. New Game+ framed as new creation.",
+      "category": "Story",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.6)",
+      "tags": [
+        "christianity",
+        "ending"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "title": "Fellowship and wordless co-op",
+      "description": "A small fellowship whose friendships deepen; companions and departed saints help but never replace the player. Online help is Souls-style wordless (bearing one another's burdens).",
+      "category": "Additional Features",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.7)",
+      "tags": [
+        "christianity",
+        "companions"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "title": "Dungeons as descents and harrowings",
+      "description": "Each dungeon is a descent that leads to rising, using biblical shapes not names: a beast's belly (Jonah), a drowned city (Flood), a furnace where a fourth figure walks with you (Daniel 3), a final harrowing. Each is the ruin of an older age with its own history. Best rewards hidden in hard, humbling, off-path descents.",
+      "category": "Level Design",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2A.1, §3 #7, §4.8)",
+      "tags": [
+        "christianity",
+        "dungeons"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "title": "The idolatry knight",
+      "description": "A sincere knight seeking a created light (relic, crown, false sun) instead of its Source; left alone the idol consumes them. Saving them takes hidden, costly effort; they're saved by being found, not by finding their light.",
+      "category": "Quests",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2B.2, §4.9)",
+      "tags": [
+        "christianity",
+        "npc",
+        "quest"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "title": "The burden: a tempting object with a will",
+      "description": "An original object of power (crown, lamp, seed, key; never a ring). It offers shortcuts (damage, skipping fights, commanding enemies), but each use deepens the despair dimming, drains your stewardship and makes NPCs fear or covet you. It 'suggests' itself when you're weakest, e.g. a prompt at low health. Resisting it is the main moral thread; its fate decides the ending. Could the Echoblade itself play this role?",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.11)",
+      "tags": [
+        "christianity",
+        "mechanic",
+        "temptation"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "title": "The pursuer you spare",
+      "description": "A wretched creature, once like you and ruined by desire for the burden, stalks you. Several times you can kill (easy, pays off) or spare (costs you). If spared, it plays a part in the final eucatastrophe, with no hint beforehand.",
+      "category": "Story",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.12)",
+      "tags": [
+        "christianity",
+        "npc",
+        "mercy"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "title": "Home: there and back again",
+      "description": "Start in a small, humble home village (gardens, trees, neighbors). Return between acts; it grows as you steward your gifts. At the end you come home changed and see it with 'recovered' eyes. Tending and replanting the land can be part of restoration. (Would need a home base for the protagonist, e.g. a Concord outpost or a village that adopts them.)",
+      "category": "Setting & Lore",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.13)",
+      "tags": [
+        "christianity",
+        "hub"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "title": "Sacramental gift items",
+      "description": "Ordinary items that carry grace, given as gifts and never sold: waybread from a friend that restores more than its stats say, water from blessed springs, a vial of light that works best in the deepest dark.",
+      "category": "Abilities & Upgrades",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§4.14)",
+      "tags": [
+        "christianity",
+        "items"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "title": "Decide how explicit the faith is",
+      "description": "Options: Tolkien's way (recommended: faith is structure, symbol and ending; simple visible piety, no institutional church), Zelda's way (a full constructed in-world religion), or explicit (real biblical names; smallest audience). Also decide tradition (Catholic/Orthodox vs. Protestant affects saints, intercession, sacraments) and get a pastor or theologian to review.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§5.1, §5.3)",
+      "tags": [
+        "christianity",
+        "decision"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "title": "Fight corruption, not people; some bosses redeemable",
+      "description": "Combat targets corrupted creatures and spiritual evil rather than people; some bosses have a redemption path and sparing matters.",
+      "category": "Combat",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§5.4)",
+      "tags": [
+        "christianity",
+        "combat",
+        "mercy"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "title": "Write the mythology first",
+      "description": "Before levels: a creation and fall myth, the previous age, the origin of the burden, the shape of the eucatastrophe, plus a one-page theology bible and a mechanics-to-meaning map. Reveal deep history in Souls-style fragments.",
+      "category": "Story",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§2C.4, §5.6, §7)",
+      "tags": [
+        "christianity",
+        "lore",
+        "process"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "title": "Faith-themed vertical slice and playtest",
+      "description": "Slice: home village, one chapel, a short area and mini-dungeon with boss, the death/despair/kneel loop, carry-vs-give currency, first temptation by the burden, one spare-or-kill with the pursuer. Playtest with Christians and non-Christians using open questions without explaining the meaning first.",
+      "category": "Tech",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§7.4-7.5)",
+      "tags": [
+        "christianity",
+        "prototype",
+        "playtest"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "title": "Consider Godot instead of pygame-ce",
+      "description": "pygame-ce has no 3D renderer, so a Twilight Princess / Dark Souls-scale 3D game means writing an engine. Godot has a full 3D pipeline, free licence, Python-like GDScript, and imports glTF/GLB and WAV/OGG from Tripo3D, Meshy and ElevenLabs. (The ChatGPT conversation instead plans around pygame-ce + ModernGL + NumPy.)",
+      "category": "Tech",
+      "source": "Claude",
+      "ref": "docs/CHRISTIANITY.md (§7 note on tools)",
+      "tags": [
+        "tech",
+        "engine"
+      ],
+      "status": "pending",
+      "notes": "",
+      "created_at": "2026-12-13T23:11:49-05:00",
+      "updated_at": "2026-12-13T23:11:49-05:00",
+      "decided_at": null,
+      "history": [
+        {
+          "at": "2026-12-13T23:11:49-05:00",
+          "status": "pending",
+          "note": "created"
+        }
+      ]
     }
   ]
 }
