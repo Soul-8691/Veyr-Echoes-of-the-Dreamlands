@@ -1,0 +1,828 @@
+{
+  "schema_version": 1,
+  "conflicts": [
+    {
+      "id": 1,
+      "title": "What is the second world: the Dreamlands or the Shadow World?",
+      "summary": "Two approved models of the game's other reality. Dreamlands ideas (#5, #8, #25, #34, #72, #75) describe a Lovecraftian dream realm behind the physical world, with its own geography, inhabitants and history. Light/Shadow ideas (#95, #101, #161, #162) describe the same land before and after a cataclysm (the Shadowing). They disagree on what the other world is, and they split the art, audio and vocabulary of dozens of other ideas.",
+      "ideas": [
+        5,
+        8,
+        25,
+        34,
+        72,
+        75,
+        95,
+        101,
+        161,
+        162
+      ],
+      "options": [
+        {
+          "label": "Shadow World = the Dreamlands overtaking Veyr",
+          "detail": "Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
+          "merge_title": "Light World and Shadow World (the Shadow World is the Dreamlands overtaking Veyr)",
+          "merge_description": "The two playable realities are the Light World (Veyr as it was) and the Shadow World (Veyr after the Shadowing). The Shadowing is the Dreamlands bleeding into reality, so the Shadow World uses the Dreamlands palette, impossible geometry, soundscape and dream-born inhabitants. 'Dreamlands' survives as the in-world name scholars like the Vaelith use for the source of the Shadow.",
+          "merge_category": "Light & Shadow Worlds"
+        },
+        {
+          "label": "Dreamlands only",
+          "detail": "Drop the Light/Shadow framing; the two worlds are the physical world and the Dreamlands.",
+          "actions": {
+            "95": "deny",
+            "101": "deny",
+            "161": "deny",
+            "162": "revisit"
+          }
+        },
+        {
+          "label": "Light/Shadow only",
+          "detail": "Drop the Dreamlands as a concept; the Shadow World is a corrupted state with no dream origin.",
+          "actions": {
+            "5": "deny",
+            "25": "deny",
+            "34": "deny",
+            "72": "revisit",
+            "75": "revisit"
+          }
+        },
+        {
+          "label": "Three layers (scope warning)",
+          "detail": "Light World and Shadow World as the core pair, with the Dreamlands as a deep late-game layer beneath both. Triples the art workload for rooms that have all three."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "term:Second world",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Do the two worlds share the same room layouts?",
+      "summary": "#25 says the other world is 'not a 1:1 geographic mirror' and #8 says the worlds have different geography. Your note on #73 says the worlds should share the same 'room spaces' like Metroid Prime 2: Echoes. #101 says layouts can differ but share underlying geography. #26 and #33 describe counterpart pairs and shared landmarks.",
+      "ideas": [
+        8,
+        25,
+        73,
+        101,
+        26,
+        33
+      ],
+      "options": [
+        {
+          "label": "Same room footprint, different contents (Echoes)",
+          "detail": "Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
+          "merge_title": "Rooms share a footprint across worlds",
+          "merge_description": "Each room exists in both worlds with the same footprint and door positions (Metroid Prime 2: Echoes). What differs is everything inside: objects, platforms, hazards, enemies, water levels, lighting and materials. Counterpart pairs (#26) and shared landmarks (#33) are expressed through these differences, not through different geography.",
+          "merge_category": "Light & Shadow Worlds"
+        },
+        {
+          "label": "Mostly shared footprint, a few rooms diverge",
+          "detail": "Same footprint by default; a handful of special rooms (boss arenas, story set pieces) have different layouts in each world."
+        },
+        {
+          "label": "Independent geography",
+          "detail": "Each world has its own map, linked only at transition points.",
+          "actions": {
+            "73": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "When and where can the player switch worlds?",
+      "summary": "#27 allows entering the other world only at specific places (your note: mirrors and organisms). #102 starts with fixed points and later allows switching almost anywhere (your note: unsure about the Phase Anchor). #54 Astral Projection sends only the mind across. #146 Echo Anchors 'stabilize the boundary between worlds', which could make them switch points.",
+      "ideas": [
+        27,
+        102,
+        54,
+        146
+      ],
+      "options": [
+        {
+          "label": "Fixed portals only (mirrors and organisms)",
+          "detail": "Switching only happens at mirrors and dream-inducing organisms placed in rooms. No switch-anywhere upgrade. Astral Projection stays as a limited exception for specific puzzles.",
+          "actions": {
+            "102": "deny"
+          }
+        },
+        {
+          "label": "Fixed portals early, switch-anywhere late",
+          "detail": "Mirrors and organisms first; a late upgrade allows switching in most rooms (Phase Anchor or a renamed equivalent)."
+        },
+        {
+          "label": "Echo Anchors are the switch points",
+          "detail": "Each checkpoint is also a portal between worlds; mirrors and organisms are extra portals in between."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Is the Asterion Concord rational, or secretly villainous?",
+      "summary": "#16 describes the Concord's aims as largely rational and #17 frames the tension as an organization that doesn't understand the world. But your notes on #186 and #191 say the player resists the Concord after discovering its 'true intentions' at the climax, and #155 has it secretly collecting data on the protagonist through the sword. #155 also still names the Mnemonic Authority, which you denied in favour of the Concord.",
+      "ideas": [
+        16,
+        17,
+        155,
+        186,
+        191
+      ],
+      "options": [
+        {
+          "label": "Rational front, hidden agenda",
+          "detail": "The Concord presents itself as #16 describes and most staff believe it; its leadership has a hidden goal that the climax reveals. Update #155 to say 'Asterion Concord'.",
+          "merge_title": "The Asterion Concord's hidden agenda",
+          "merge_description": "Publicly, and to most of its staff, the Asterion Concord is the rational scientific body of #16. Its leadership has a hidden purpose for Veyr (to be defined, e.g. capturing the Sleeper or harvesting the Echoblade's data on the hunter), revealed at the story's climax. From then on the player can resist it, and mercy becomes possible (#191).",
+          "merge_category": "Setting & Lore"
+        },
+        {
+          "label": "Well-meaning but blind",
+          "detail": "No secret villainy: the Concord is sincerely wrong, and the climax reveals the damage its objectivity causes. Rewrite the notes on #186 and #191 accordingly.",
+          "actions": {
+            "155": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Who is the final antagonist, and how do the endings work?",
+      "summary": "The approved ideas propose several finales: the Sleeper's waking with three endings (#62, #63, #68); a ruler clinging to a dying light where only laying power down leads to the true ending (#182); a eucatastrophe where deliverance comes from outside the player (#169, #175); and your notes making the Echoblade the tempting burden that you rid yourself of in the final act, helped by the doppelganger secondary antagonist (#186, #187, #153). #69 and your note on #170 want endings to depend on choices made during play.",
+      "ideas": [
+        62,
+        63,
+        68,
+        69,
+        169,
+        175,
+        182,
+        186,
+        187,
+        153
+      ],
+      "options": [
+        {
+          "label": "Unify: the Echoblade is the burden, the Sleeper is the stakes",
+          "detail": "Endings map onto #68: Preservation (obey the Concord and use the Echoblade's full power to suppress the Sleeper: the loop continues), Awakening (seize the power for yourself: the dream collapses), and a true ending that replaces Severance: lay down the Echoblade's ancient technology; if you spared the doppelganger it helps you, and deliverance arrives from outside (eucatastrophe).",
+          "merge_title": "Endings: Preservation, Awakening, and the true ending",
+          "merge_description": "Preservation: obey the Concord and use the Echoblade's full power to suppress the Sleeper; the world survives but the loop continues. Awakening: seize the power for yourself; the dream collapses. True ending: lay down the Echoblade's ancient technology. You may fail at the brink alone; if you spared the doppelganger (#153/#187) it helps you, and deliverance arrives from outside you (#169, #175). Which endings are available depends on choices made during play (#69).",
+          "merge_category": "Story"
+        },
+        {
+          "label": "Keep the Sleeper endings, treat the faith ideas as subtext",
+          "detail": "Use #68 as written; express #169/#175 as tone inside the Severance ending only.",
+          "actions": {
+            "182": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Cosmology: an amoral cosmic Sleeper or a good Creator?",
+      "summary": "The Lovecraftian ideas make the deepest power something 'beyond good and evil' (#62), possibly the creator of Veyr (the Vaelith's belief) or the dreamer of it (#63, #15). The faith ideas say the world was made good and is dimming because it turned from its Source (#168), that final victory belongs to God (#175), and you chose a Protestant (Baptist) lens (#190). Your note on #180 also mentions giving ammo 'to the gods'.",
+      "ideas": [
+        4,
+        11,
+        15,
+        62,
+        63,
+        167,
+        168,
+        175,
+        190,
+        180
+      ],
+      "options": [
+        {
+          "label": "The Sleeper is a creature, not the Creator",
+          "detail": "The Sleeper is a vast created being (or a fallen power) that cultures mistake for a god; the Vaelith are wrong that it made Veyr. The true Source stays mostly unseen and works through grace and the eucatastrophe. Cosmic horror is what things cut off from the Source look like. 'The gods' in #180 become the people's mistaken worship, or are replaced with a single unnamed Source.",
+          "merge_title": "The Sleeper is created, not the Creator",
+          "merge_description": "The Sleeper is an immense created being, or a fallen power, whose dreams warp Veyr. Many cultures mistake it for a god, and the Vaelith wrongly believe it created Veyr. The true Source of the world is good, mostly unseen, and acts through grace, providence and the final eucatastrophe. The Lovecraftian horror of the Dreamlands is what reality looks like when cut off from that Source.",
+          "merge_category": "Setting & Lore"
+        },
+        {
+          "label": "Keep the cosmos ambiguous",
+          "detail": "Leave the Sleeper's nature open and keep the Christian layer as applicability only; no in-world Creator figure.",
+          "actions": {
+            "175": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "term:Cosmology",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "How visible is religion in the world?",
+      "summary": "#166 (Tolkien's method) says no sermons and no institutional church. Your note on #190 picks both Tolkien's and Zelda's way, and Zelda's way means a full constructed religion with temples, priests and rituals. #1 says locals don't distinguish religion, magic and science, and #14 has cultures worshipping ancient technology. #176 forbids forced sacred acts.",
+      "ideas": [
+        166,
+        190,
+        1,
+        14,
+        176
+      ],
+      "options": [
+        {
+          "label": "Constructed faiths on the surface, the true faith in the structure",
+          "detail": "Veyr's cultures have visible, constructed religions (Zelda's way): temples, priests, rites, some worshipping tech or the Sleeper. The Christian meaning is never preached by any of them; it lives in the mechanics, symbols and ending (Tolkien's way). Shrines and lamps are the one quiet, simple exception.",
+          "merge_title": "Two layers of religion",
+          "merge_description": "Surface: Veyr's cultures have visible, constructed religions with temples, priests and rites, some worshipping ancient technology or the Sleeper, and none of them preach to the player. Structure: the Christian meaning lives in the game's mechanics, symbols and ending, never stated outright. Sacred acts are always optional (#176).",
+          "merge_category": "Faith & Theme"
+        },
+        {
+          "label": "Tolkien's way only",
+          "detail": "Minimal visible religion; no priesthoods.",
+          "actions": {
+            "190": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Killing vs. mercy: who do you fight, and when can you spare them?",
+      "summary": "Your note on #61 makes every contract scan-and-kill, and your note on #191 allows sparing only after the climax. But #191 itself says fight corruption, not people, while #37 has a contract to kill a Kharuun warlord and #119 lists Collectors (rival hunters) as enemies. #181 makes most max-health growth come from mercy, which then only becomes possible late; #131 already gives health through minor artifacts.",
+      "ideas": [
+        61,
+        18,
+        6,
+        17,
+        191,
+        181,
+        37,
+        119,
+        131
+      ],
+      "options": [
+        {
+          "label": "Kill creatures before the climax, mercy after; health from artifacts",
+          "detail": "Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
+          "actions": {
+            "181": "deny"
+          },
+          "merge_title": "Mercy unlocks at the climax",
+          "merge_description": "Contracts target creatures, never people. Before the climax every contract is scan-and-kill (#61). After the Concord's true intentions are revealed, the player can spare creatures and redeemable bosses. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers (a reduced #181). Kharuun and Collector encounters are duels that end in defeat, not death, or are against corrupted individuals.",
+          "merge_category": "Combat"
+        },
+        {
+          "label": "Allow some mercy from the start",
+          "detail": "Change your #191 note: occasional spare choices exist early (e.g. the doppelganger), so #181 can stay."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Is the protagonist a small pilgrim or an elite licensed hunter?",
+      "summary": "#170 wants an ordinary, unchosen, humble hero (never a chosen champion). #18 makes the protagonist a licensed elite multi-role hunter, #93 gives the designation Veyr-07, and #6 has them start detached and become invested. Your note on #170 adds that the game should branch on player choices.",
+      "ideas": [
+        170,
+        18,
+        93,
+        6
+      ],
+      "options": [
+        {
+          "label": "Elite to the Concord, small in the world",
+          "detail": "Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
+          "merge_title": "Veyr-07: a replaceable asset, not a chosen one",
+          "merge_description": "Veyr-07 is a skilled Concord hunter but only one of many numbered operatives, with no prophecy or special bloodline. On Veyr they are an outsider out of their depth. The arc moves from detached professional (#6) to someone humbled and changed; the choices the player makes decide how far that change goes.",
+          "merge_category": "Protagonist"
+        },
+        {
+          "label": "Drop the 'small hero' principle",
+          "detail": "Keep #18 as is.",
+          "actions": {
+            "170": "deny"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "What happens when you die?",
+      "summary": "You denied Lost Resonance with 'Restart at last save'. #178 says death is part of the story (NPCs remember, the world moves on), which conflicts with reloading a save. #179 dims the character after repeated deaths (your note: repentance is automatic on respawn). #146 respawns enemies when resting. Your note on #180 gives away ammo that is restored on revival.",
+      "ideas": [
+        178,
+        179,
+        146,
+        180
+      ],
+      "options": [
+        {
+          "label": "Reload the last save; meaning is in the framing only",
+          "detail": "Death reloads the last Echo Anchor save. Waking there is framed as being raised (#178 as framing only: no NPC memory). No despair dimming. Ammo given away is restored on revival.",
+          "actions": {
+            "179": "deny"
+          },
+          "merge_title": "Death reloads the last checkpoint",
+          "merge_description": "On death the player wakes at the last checkpoint with the world state of that save, framed visually as being raised rather than a game over. No currency is dropped. Ammo offered at shrines is restored on revival (#180 note). Resting respawns ordinary enemies (#146).",
+          "merge_category": "Survival & Checkpoints"
+        },
+        {
+          "label": "Persistent world, respawn at the checkpoint",
+          "detail": "No reload: you respawn at the last checkpoint but the world keeps its state, so #178 and #179 work as written."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Echo Anchors and wayside chapels are the same checkpoint",
+      "summary": "Both are the checkpoint. Your note on #177 says Echo Anchors could be lamps.",
+      "ideas": [
+        146,
+        177
+      ],
+      "options": [
+        {
+          "label": "Merge: Echo Anchors are lamp shrines",
+          "detail": "One checkpoint: a small shrine with a lamp that stabilizes the boundary between worlds.",
+          "actions": {
+            "146": "deny",
+            "177": "deny"
+          },
+          "merge_title": "Echo Anchor lamp shrines (checkpoints)",
+          "merge_description": "Checkpoints are small wayside shrines built around an ancient lamp, the Echo Anchor, which stabilizes the boundary between worlds. Lighting a new one spreads a little light into the surroundings. They save, heal, offer fast travel and Echoblade upgrades. Resting respawns ordinary enemies. Quiet and beautiful, not churchy.",
+          "merge_category": "Survival & Checkpoints"
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "term:Checkpoints",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Is the Echoblade a trusted tool or the tempting burden?",
+      "summary": "#97 makes the Echoblade the centerpiece of every system and #135 has it visibly evolve. Your note on #186 makes it the tempting object with a will that you optionally strip of its ancient technology in the final act, and #187 has the doppelganger help you do it. You previously denied #24 (a sword that isn't fully under your control and feeds on what it kills), which is close to the burden idea. Open question: what can the player still do after the tech is removed?",
+      "ideas": [
+        20,
+        97,
+        135,
+        186,
+        187,
+        155
+      ],
+      "options": [
+        {
+          "label": "The core is the burden, the blade remains",
+          "detail": "The Echoblade has a biological blade (yours) and an ancient core (the burden). The core powers the strongest abilities and tempts you; in the true ending you purge the core and keep a humbler living blade. #24 stays denied: the blade itself never feeds on kills.",
+          "merge_title": "The Echoblade's ancient core is the burden",
+          "merge_description": "The Echoblade is two things: a living blade bonded to the hunter, and an ancient technological core grafted in by the Concord. The core grants the most powerful abilities, 'suggests' itself at weak moments, and reports on the hunter (#155). In the final act the player may purge the core (true ending path), keeping the humbler living blade.",
+          "merge_category": "Weapon"
+        },
+        {
+          "label": "Separate burden object",
+          "detail": "Keep the Echoblade as a trusted tool and make the burden a different object.",
+          "actions": {
+            "186": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Ranged attack: crescent swing or transforming gun mode?",
+      "summary": "#23 fires a crescent beam when you swing the sword, and #58 makes the charged attack a ranged crescent. #126 has the Echoblade physically transform between sword and ranged configurations (a trick weapon).",
+      "ideas": [
+        23,
+        58,
+        126
+      ],
+      "options": [
+        {
+          "label": "Crescent swing only",
+          "detail": "Ranged attacks come from sword swings; no transforming mode.",
+          "actions": {
+            "126": "deny"
+          }
+        },
+        {
+          "label": "Transform for beams, crescent for the charged swing",
+          "detail": "A ranged form fires energy beams (doors, puzzles); the crescent is the charged melee swing."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Energy type names don't match",
+      "summary": "#59's example uses Lunar and Solar, from the five configurations in #21 (still pending). #98 approves the six types (Aether, Pyre, Verdance, Volt, Solace, Umbral) and your note adds Frost. #115 lists door seals for the six but not Frost.",
+      "ideas": [
+        59,
+        98,
+        115
+      ],
+      "options": [
+        {
+          "label": "Use #98's names + Frost everywhere",
+          "detail": "Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
+          "merge_title": "Seven energy types",
+          "merge_description": "Aether (starting), Pyre, Verdance, Volt, Solace, Umbral, and Frost (white; freezes objects and liquids). Each opens matching door seals and has both combat and exploration uses. Layered defenses use these names, e.g. freeze an armored shell with Frost, then strike with Pyre.",
+          "merge_category": "Weapon"
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "term:Energy type names",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Suit abilities duplicate energy types",
+      "summary": "Spectral Sight (#49) reveals hidden structures, as Solace does. Phase Step (#51) passes through barriers, as Umbral does. Biological Resonance (#53) activates organisms, as Verdance does.",
+      "ideas": [
+        49,
+        51,
+        53,
+        98
+      ],
+      "options": [
+        {
+          "label": "Beams do it; drop the duplicate abilities",
+          "detail": "Those effects belong to the energy types.",
+          "actions": {
+            "49": "deny",
+            "51": "deny",
+            "53": "deny"
+          }
+        },
+        {
+          "label": "Split by job: abilities move you, beams open the world",
+          "detail": "Phase Step is a dodge through enemies or thin barriers; Spectral Sight is a visor mode for scanning hidden things; Biological Resonance is a scan effect. Beams handle doors and puzzle objects."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Where does scanning live: the armor or the Echoblade?",
+      "summary": "#55 makes the scanner a biological sensory organ built into the armor. #96 and #97 make the Echoblade the scanner, as part of being the centerpiece of every system.",
+      "ideas": [
+        55,
+        96,
+        97
+      ],
+      "options": [
+        {
+          "label": "The Echoblade scans",
+          "detail": "Edit #55 so the sensory organ is part of the Echoblade.",
+          "actions": {
+            "55": "keep"
+          }
+        },
+        {
+          "label": "The armor scans",
+          "detail": "Keep #55; remove scanning from #96 and #97."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Two kinds of memory projection",
+      "summary": "#82 Dream Echoes are memories met as people, creatures or events (your note: clues only). #145 Echo Recordings are translucent reconstructions of past events made by the Echoblade. Same job, two systems.",
+      "ideas": [
+        82,
+        145
+      ],
+      "options": [
+        {
+          "label": "Merge into one system",
+          "detail": "One kind of memory projection, used for clues and lore.",
+          "actions": {
+            "82": "deny",
+            "145": "deny"
+          },
+          "merge_title": "Echoes of the past",
+          "merge_description": "Scanning residue in key places makes the Echoblade project translucent reconstructions of past events or people. They only give clues and lore: they never fight or deceive. Some figures are distorted or missing, and revisiting can reveal another fragment.",
+          "merge_category": "Atmosphere & Storytelling"
+        },
+        {
+          "label": "Keep both",
+          "detail": "Dream Echoes appear unprompted in the Shadow World; Echo Recordings are triggered by scanning."
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Isolation vs. fellowship",
+      "summary": "#86 (Shadow of the Colossus) and the Metroid Prime inspiration (#7) lean on isolation and a lone hunter. #183 adds a fellowship of companions and online wordless co-op (your note: will need online co-op).",
+      "ideas": [
+        86,
+        7,
+        183
+      ],
+      "options": [
+        {
+          "label": "Alone in the field, fellowship at the edges",
+          "detail": "Exploration is solo. Companions are NPCs met at shrines and hubs, and online help is limited to wordless signs or summons for bosses."
+        },
+        {
+          "label": "Drop online co-op for scope",
+          "detail": "Keep companions as NPCs only.",
+          "actions": {
+            "183": "revisit"
+          }
+        }
+      ],
+      "status": "open",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-14T10:37:16-05:00",
+      "updated_at": "2026-12-14T10:37:16-05:00",
+      "resolution": null,
+      "history": [
+        {
+          "at": "2026-12-14T10:37:16-05:00",
+          "status": "open",
+          "note": "created"
+        }
+      ]
+    }
+  ],
+  "ignored": [],
+  "term_groups": [
+    {
+      "name": "Second world",
+      "alternatives": [
+        [
+          "dreamlands",
+          "physical world"
+        ],
+        [
+          "shadow world",
+          "light world",
+          "shadowing"
+        ]
+      ]
+    },
+    {
+      "name": "Organization",
+      "alternatives": [
+        [
+          "concord"
+        ],
+        [
+          "mnemonic authority"
+        ]
+      ]
+    },
+    {
+      "name": "Energy type names",
+      "alternatives": [
+        [
+          "lunar",
+          "solar",
+          "astral",
+          "verdant"
+        ],
+        [
+          "aether",
+          "pyre",
+          "verdance",
+          "volt",
+          "solace",
+          "frost"
+        ]
+      ]
+    },
+    {
+      "name": "Checkpoints",
+      "alternatives": [
+        [
+          "echo anchor",
+          "echo anchors"
+        ],
+        [
+          "chapel",
+          "chapels",
+          "shrine",
+          "shrines"
+        ]
+      ]
+    },
+    {
+      "name": "Cosmology",
+      "alternatives": [
+        [
+          "sleeper",
+          "beyond good and evil",
+          "lovecraftian"
+        ],
+        [
+          "source",
+          "grace",
+          "creator",
+          "god"
+        ]
+      ]
+    }
+  ]
+}
