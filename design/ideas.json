@@ -5731,6 +5731,34 @@
           "status": "approved"
         }
       ]
+    },
+    {
+      "id": 208,
+      "title": "First- and third-person cameras",
+      "description": "Both a first-person camera (Metroid Prime) and a third-person camera (Twilight Princess, Dark Souls) are available to the player.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "",
+      "tags": [
+        "camera",
+        "controls"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-15T11:48:05-05:00",
+      "updated_at": "2026-12-15T11:48:05-05:00",
+      "decided_at": "2026-12-15T11:48:05-05:00",
+      "history": [
+        {
+          "at": "2026-12-15T11:48:05-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:48:05-05:00",
+          "status": "approved"
+        }
+      ]
     }
   ]
 }

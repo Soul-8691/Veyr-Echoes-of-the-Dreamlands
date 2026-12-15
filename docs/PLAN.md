@@ -1,6 +1,6 @@
 # Veyr: the current plan
 
-A summary of where the design stands on 15 December 2026. It's built from the **136 approved ideas** in [design/ideas.json](../design/ideas.json) and the **18 resolved conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs, and (C5) marks the conflict whose resolution settled a point, so every statement can be traced back to the trackers. The trackers are the source of truth; [DREAMLANDS.md](DREAMLANDS.md) is out of date.
+A summary of where the design stands on 15 December 2026. It's built from the **137 approved ideas** in [design/ideas.json](../design/ideas.json) and the **18 resolved conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs, and (C5) marks the conflict whose resolution settled a point, so every statement can be traced back to the trackers. The trackers are the source of truth; [DREAMLANDS.md](DREAMLANDS.md) is out of date.
 
 There are no open conflicts, and a fresh scan finds no new ones. What remains are the **24 ideas still pending** in the tracker, plus design work that the decisions so far have created but not yet done. These are marked **Still open** below, collected in [§15](#15-still-open), and turned into a work plan in [§17](#17-next-steps).
 
@@ -261,6 +261,7 @@ Also open are the overworld chain linking regions (#113) and the cathedral bell 
 ## 8. Combat, enemies and bosses
 
 - **Deliberate and weighty:** positioning and observation matter more than acrobatics (#57).
+- **Two cameras:** the player can use either a first-person camera (Metroid Prime) or a third-person camera (Twilight Princess, Dark Souls) (#208). Combat, scanning and every room have to work in both.
 - **Moveset:** light attack, energy-infused heavy attack, charged crescent, configuration switch, parry and dodge. There's **no finisher**, and defeated enemies burst into health and ammo pickups, as in Metroid Prime (#58 and your note).
 - **Enemy families:** Shadowborn, Organics, Sentinels, Echoforms, Apex Predators and Collectors, "plus more" (#119).
 - **Behaviors:**
@@ -398,7 +399,7 @@ There are no open conflicts. These items are still undecided:
 | Area | Open item | Tracker state |
 |---|---|---|
 | Title | *Shadow Echoes* (fits C1 and the repository's name) or *Echoes of the Dreamlands* (the idea queue's name) | Not in the tracker |
-| Camera | First-person like Metroid Prime, or third-person like Twilight Princess and Dark Souls | **No idea covers this yet** |
+| Camera | How switching between the first- and third-person cameras works (#208) | Both cameras approved; details open |
 | Story | The act structure (both proposals denied); what the Concord's hidden agenda is (#197); early missions (#90) | #197 approved but "to be defined"; #90 pending |
 | Regions | Two competing region sets (#43–#47 or #106–#112); overworld chain (#113) | Pending |
 | Quests | Six side quests (#138–#143) | Pending |
@@ -477,7 +478,7 @@ Every stage feeds the tracker. New decisions become ideas to approve, and any cl
 
 ```
 A1 title ─────────────────────────────────────────────┐
-A2 camera ───────────────────────────────────────┐    │
+A2 camera details ───────────────────────────────┐    │
 A3 region set ──► B3 story spine ──► C1 gating chart ──► D build slice
                   ▲                  ▲   │
 B1 agenda ─► B2 mythology            │   └► C3 contracts, C4 enemies
@@ -490,17 +491,20 @@ These are small calls that unblock everything else.
 
 **A1. Pick the title.** *Veyr: Shadow Echoes* matches the repository, the Light World / Shadow World naming (C1) and the Echoblade. *Echoes of the Dreamlands* now names only the in-world scholars' term. Rename the idea queue to match (Idea Tracker → File → Rename project).
 
-**A2. Choose the camera.** No idea covers this yet, and it affects almost every other system: combat feel, scanning, platforming, how rooms are built, and how much animation work the hunter needs.
-- **First person (Metroid Prime):**
-  - makes scanning and the Echoblade's arm-mounted look central
-  - is the cheapest option for character animation
-  - melee is harder to read
-- **Third person (Twilight Princess, Dark Souls):**
-  - suits deliberate sword combat (#57), parry and dodge, and lock-on
-  - needs a full animated character model
-  - needs a camera that copes with tight rooms
+**A2. Settle the camera details.** Both a first-person and a third-person camera are available (#208). That keeps Metroid Prime's scanning and immersion alongside the readable sword combat of Twilight Princess and Dark Souls. It also means building and testing everything twice. Details to decide:
+- **Switching:**
+  - **Any time:** a button switches cameras whenever you like. This is the most flexible option, and the one I recommend.
+  - **By situation:** for example, first person for exploring and third person for combat.
+- **Scanning:** should scanning snap to first person, like a visor? I recommend yes: it makes the Echoblade's scan feel like Prime's and spares a third-person scanning interface.
+- **The default camera** for a new game.
+- **Lock-on:** I suggest it works in both cameras, so the crescent beam (#23) and melee stay usable in first person.
+- **Costs to plan for:**
+  - a full animated hunter model for third person
+  - a separate first-person arm-and-Echoblade rig with its own animations
+  - a third-person camera that handles collision in tight rooms
+- **Room design:** every room needs headroom and sightlines that work from both viewpoints. Check this in the room data format (#163).
 
-Add the choice to the tracker as an idea.
+Add each answer to the tracker as an idea.
 
 **A3. Choose the region set.** The two pending sets are:
 - **#106–#112:** built around the energy types. Each region yields one energy:
@@ -626,7 +630,7 @@ The goal is a vertical slice that proves the core loop: explore, cross worlds, o
 
 | # | Milestone | Proves |
 |---|---|---|
-| D1 | Window, camera (per A2), player movement, collision, simple lighting | The foundation |
+| D1 | Window, first- and third-person cameras with switching (#208, A2), player movement, collision, simple lighting | The foundation |
 | D2 | Room loader for the data format, with shared geometry and Light/Shadow layers (#163, C2); doors between rooms | The world model |
 | D3 | Echoblade: melee, crescent beam (#23), Aether and one more energy, color-coded door seals (#115) | The key mechanic |
 | D4 | World switching at a mirror portal (C3); objects and enemies that exist in only one world (#30) | Two worlds |
@@ -646,7 +650,7 @@ The goal is a vertical slice that proves the core loop: explore, cross worlds, o
 - the map
 
 **Asset pipeline test (run alongside D1–D2):**
-1. Generate one low-poly, Morrowind-style prop and one creature with Tripo3D or Meshy.
+1. Generate one low-poly, Morrowind-style prop, one creature, and the hunter's model with Tripo3D or Meshy. The hunter needs a full body for third person and the arm and Echoblade for first person (#208).
 2. Export them as glTF/GLB.
 3. Load them into ModernGL. This needs a glTF loader, such as `pygltflib` or `trimesh`; picking one is a small tech decision to make early.
 4. Test one ElevenLabs voice line and one ambient loop for each world (#74, #75).
