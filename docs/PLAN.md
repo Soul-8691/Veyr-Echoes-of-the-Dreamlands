@@ -1,8 +1,8 @@
 # Veyr: the current plan
 
-A summary of where the design stands on 14 December 2026. It's built from the **approved ideas** in [design/ideas.json](../design/ideas.json) and the **resolved conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs, and (C5) marks the conflict whose resolution settled a point, so every statement can be traced back to the trackers. The trackers are the source of truth; [DREAMLANDS.md](DREAMLANDS.md) is out of date.
+A summary of where the design stands on 15 December 2026. It's built from the **136 approved ideas** in [design/ideas.json](../design/ideas.json) and the **18 resolved conflicts** in [design/conflicts.json](../design/conflicts.json). Numbers like (#98) are idea IDs, and (C5) marks the conflict whose resolution settled a point, so every statement can be traced back to the trackers. The trackers are the source of truth; [DREAMLANDS.md](DREAMLANDS.md) is out of date.
 
-All 18 conflicts between approved ideas have been resolved, and a fresh scan finds no new ones. The forks that remain are ideas still **pending** in the tracker, and a few loose ends the resolutions left behind. They're marked **Still open** below and collected in [§15](#15-still-open).
+There are no open conflicts, and a fresh scan finds no new ones. What remains are the **24 ideas still pending** in the tracker, plus design work that the decisions so far have created but not yet done. These are marked **Still open** below, collected in [§15](#15-still-open), and turned into a work plan in [§17](#17-next-steps).
 
 ## Contents
 
@@ -34,7 +34,17 @@ A low-poly 3D action-adventure Metroidvania. **Veyr-07**, a numbered hunter for 
 
 ## 2. Guiding principles
 
-- **Keep it simple.** Your review consistently cut complexity: no skill trees (#132), no species research sets (#128), no reality-bending artifacts (#134), no investigate-before-kill loop (#151), no online co-op (C18), and kill contracts before the climax (#61, C8). Use this as a test for new ideas.
+- **Keep it simple.** Your review consistently cut complexity, so use this as a test for new ideas. Cut so far:
+  - skill trees (#132)
+  - species research sets (#128)
+  - reality-bending artifacts (#134)
+  - an investigate-before-kill loop (#151)
+  - a research-specimen economy (#127)
+  - Biological Assimilation (#133)
+  - a long upgrade list (#99)
+  - online co-op and a companion fellowship (C18, #183)
+
+  Contracts are kill contracts before the climax (#61, C8).
 - **Science, biology, religion and magic are intertwined.** Veyr's inhabitants don't distinguish between them (#1).
 - **Tone:** dark science-fantasy plus dark fairy-tale in the Light World; cosmic Lovecraftian weirdness in the Shadow World (#2–#5, C1).
 - **Five pillars** (#7–#11):
@@ -86,7 +96,19 @@ Every species is genuinely alien. Each one may be an ally, indifferent, or oppos
 | **Nhal** | Aquatic people of the subterranean oceans who sense dimensional disturbances | Mysterious, possibly hostile |
 | **Somnari** | Dream-born natives of the Shadow World with unstable bodies who manipulate memory and perception | Ally, hostile or incomprehensible |
 
-*Still open:* a second set of factions from the Shadow Echoes session: the Remnants, the Veiled, the Ascendants, the Wardens and the Unbound (#137).
+### Factions (#137)
+
+The peoples above are species. These factions cut across them and give the player someone to deal with on Veyr:
+
+| Faction | Description |
+|---|---|
+| **The Remnants** | Survivors trying to rebuild after the Shadowing |
+| **The Veiled** | People who have adapted to life in the Shadow World |
+| **The Ascendants** | A religious group who see the Shadowing as a necessary transformation; a natural home for Sleeper worship (C6, C7) |
+| **The Wardens** | Ancient guardians that protect particular regions |
+| **The Asterion Concord** | The hunter's employer (below) |
+
+The Unbound are cut (your note on #137).
 
 ### The Asterion Concord (C4)
 
@@ -143,7 +165,17 @@ The decision in C14 was to use these names everywhere (#206). Each type opens a 
 
 **Crescent swing only.** Swinging the blade releases a crescent of light (#23), and the charged attack is a ranged crescent (#58). The blade doesn't transform into a separate ranged form.
 
-*Still open:* the upgrade list (#99), Biological Assimilation (#133), and designing the upgrade system itself (#91, an approved follow-up task).
+### Upgrades
+
+Progression comes from a short list of sources:
+- the seven energy types, each unlocked by a major artifact
+- the traversal abilities ([§7](#7-world-structure-and-exploration))
+- minor artifacts that boost stats such as health (#131)
+- the core's temptations (#205)
+
+The long upgrade list (#99) and Biological Assimilation (#133) are cut.
+
+*Still open:* designing the upgrade system itself (#91, an approved follow-up task). That means deciding which artifact unlocks what, in which region, and in what order.
 
 ## 6. The Light World and the Shadow World
 
@@ -308,12 +340,12 @@ The Echoblade's core is the burden, and the Sleeper is what's at stake. Which en
 | **Awakening** | Seize the core's power for yourself. The dream collapses. |
 | **True ending** (replaces Severance) | Lay down the Echoblade's ancient technology. You may fail at the brink alone. If you spared the doppelganger, it helps you, and deliverance arrives from outside you: the eucatastrophe (#169, #175, #182). |
 
+There are three endings only; the extra endings are cut (#159). There's no twist that the sword and the Concord caused the catastrophe (#160).
+
 *Still open:*
-- the act structure: five acts (#65) or four (Collector, Echoes, Origin, Unbound; #158)
-- extra endings: Convergence, Inheritance and Unbound (#159)
-- the twist that the sword and the organization caused the catastrophe (#160)
-- the side quests (#138–#143)
-- outlining the early-game missions (#90)
+- **The act structure.** You denied both proposals, five acts (#65) and four (#158), so there is currently no candidate. [§17](#17-next-steps) sketches a starting point built only from approved story beats.
+- **The side quests** (#138–#143).
+- **Outlining the early-game missions** (#90).
 
 ## 12. Faith and theme
 
@@ -333,11 +365,9 @@ The Christian layer follows [CHRISTIANITY.md](CHRISTIANITY.md), through a Protes
 - **The idolatry knight:** a sincere knight chases a created light and is saved only by being found (#185).
 - **Write the mythology first:** a creation and fall myth, the previous age, and the origin of the burden. Reveal them in Souls-style fragments (#192).
 
-### Fellowship (C18)
+### Solitude (C18, #183)
 
-**There is no online co-op.** Companions are NPCs only. Field exploration stays solitary, in the spirit of Shadow of the Colossus and Metroid Prime (#7, #86).
-
-> **Still open:** the fellowship idea itself (#183) is marked **Revisit**. Decide whether NPC companions whose friendships deepen stay in the game, now that co-op is gone.
+**There's no online co-op and no companion fellowship.** Exploration is solitary, in the spirit of Shadow of the Colossus and Metroid Prime (#7, #86). Other people come in through NPCs met in settlements and at shrines, factions, contract-givers, and the doppelganger.
 
 ## 13. Art and audio
 
@@ -363,25 +393,18 @@ The Christian layer follows [CHRISTIANITY.md](CHRISTIANITY.md), through a Protes
 
 ## 15. Still open
 
-There are no open conflicts. What remains is undecided:
+There are no open conflicts. These items are still undecided:
 
-| Area | Open item |
-|---|---|
-| Title | *Shadow Echoes* (fits C1) or *Echoes of the Dreamlands* (the idea queue's name) |
-| Story | Five-act (#65) or four-act (#158) structure; extra endings (#159); the twist (#160); early missions (#90); what the Concord's hidden agenda is (#197) |
-| Regions | Two competing region sets (#43–#47 or #106–#112); overworld chain (#113) |
-| Quests and factions | Six side quests (#138–#143); Shadow Echoes factions (#137) |
-| Echoblade | Upgrade list (#99); Biological Assimilation (#133) |
-| Economy | Research specimens instead of currency (#127) |
-| Puzzles | The cathedral bell puzzle (#103) |
-| Companions | The fellowship idea (#183, marked Revisit) |
-| Production | Data-driven rooms (#163); vertical slice (#164 or #193) |
-
-### Loose ends from the resolutions
-
-These won't change the plan, but they will keep the trackers in step with it:
-- **#21 and #22**, the old five-configuration set, are still **pending**. C14 decided to deny them.
-- **#55, #59 and #115** still have their old text. Their notes record the decisions ("the Echoblade scans", "Frost/Pyre example", "add a Frost seal"), and #206 carries the final version.
+| Area | Open item | Tracker state |
+|---|---|---|
+| Title | *Shadow Echoes* (fits C1 and the repository's name) or *Echoes of the Dreamlands* (the idea queue's name) | Not in the tracker |
+| Camera | First-person like Metroid Prime, or third-person like Twilight Princess and Dark Souls | **No idea covers this yet** |
+| Story | The act structure (both proposals denied); what the Concord's hidden agenda is (#197); early missions (#90) | #197 approved but "to be defined"; #90 pending |
+| Regions | Two competing region sets (#43–#47 or #106–#112); overworld chain (#113) | Pending |
+| Quests | Six side quests (#138–#143) | Pending |
+| Puzzles | The cathedral bell puzzle (#103) | Pending |
+| Echoblade | The upgrade and gating design (#91) | Approved task, not done |
+| Production | Data-driven rooms (#163); vertical slice (#164 or #193) | Pending |
 
 ## 16. Ruled out
 
@@ -393,6 +416,8 @@ These ideas were denied, with your reasons or the conflict that settled them, so
   - a transforming ranged mode (#126, C13)
   - a final evolution choice (#136)
   - Echo Stagger (#118)
+  - the old five-configuration energy set (#21, #22, C14)
+  - a long upgrade list (#99)
 - **The worlds:**
   - switching worlds anywhere (#102, C3)
   - dream corruption that grows with time spent (#32); distortion follows the plot instead
@@ -400,6 +425,8 @@ These ideas were denied, with your reasons or the conflict that settled them, so
   - Echo Imprinting (#104)
 - **Progression and research:**
   - max health mainly from mercy (#181, C8: mostly from artifacts instead)
+  - Biological Assimilation (#133)
+  - research specimens instead of currency (#127)
   - scans that reveal more over time (#56)
   - species research sets (#128: too complex)
   - unreliable organization data (#129)
@@ -411,7 +438,12 @@ These ideas were denied, with your reasons or the conflict that settled them, so
   - separate Echo Anchors and wayside chapels (#146, #177), merged into #204
   - sacramental gift items (#189)
 - **Story and setting:**
+  - the five-act structure (#65)
+  - the four-act structure (#158)
+  - the extra endings: Convergence, Inheritance, Unbound (#159)
+  - the twist that the sword and the Concord caused the catastrophe (#160)
   - separate Dream Echoes and Echo Recordings (#82, #145), merged into #207
+  - the Unbound faction (your note on #137)
   - the lost-hunters twist (#66)
   - a protagonist from a hostile alien species (#92)
   - the Mnemonic Authority (#94)
@@ -425,24 +457,210 @@ These ideas were denied, with your reasons or the conflict that settled them, so
   - the Memory Ecosystem (#154)
   - a mountain that's secretly an organism (#122)
 - **Other:**
-  - online co-op (C18)
+  - online co-op and a companion fellowship (C18, #183)
   - music that isn't always playing (#76)
   - Eternal Darkness and Hyper Light Drifter as study references (#84, #85)
   - Godot (#194)
 
 ## 17. Next steps
 
-1. **Tidy the trackers:** deny #21 and #22, and update the old text of #55, #59 and #115 (see [§15](#15-still-open)).
-2. **Pick the title.**
-3. **Define the Concord's hidden agenda** (#197). The climax, mercy and the endings all hinge on it.
-4. **Choose the act structure and the region set** (#65/#158, #43–#47/#106–#112), using the region template (#42).
-5. **Write the mythology** (#192): the creation and fall, the previous age, the Sleeper's origin, and where the Echoblade's core came from.
-6. **Design the Echoblade upgrade system** (#91) around the seven energy types and the core/blade split. Write the protagonist's backstory (#89).
-7. **Pick and build a vertical slice** (#164, or a trimmed #193).
+The work splits into four stages. Each stage needs some of the one before it, but steps inside a stage can run in parallel.
 
-Tools:
+| Stage | What it produces | Who |
+|---|---|---|
+| **A. Quick decisions** | Answers to the open forks in [§15](#15-still-open) | You, in the trackers |
+| **B. Story foundation** | A mythology bible, the Concord's agenda, the story spine and the ending conditions | Drafts can be written for your review; you approve them |
+| **C. Systems design** | Progression and gating chart, core temptations, contracts, enemies, factions, quests | Same as B |
+| **D. Build** | A playable vertical slice in pygame-ce and ModernGL | Code |
+
+Every stage feeds the tracker. New decisions become ideas to approve, and any clash goes through the Conflict Resolver. That keeps this plan reproducible from the trackers.
+
+```
+A1 title ─────────────────────────────────────────────┐
+A2 camera ───────────────────────────────────────┐    │
+A3 region set ──► B3 story spine ──► C1 gating chart ──► D build slice
+                  ▲                  ▲   │
+B1 agenda ─► B2 mythology            │   └► C3 contracts, C4 enemies
+A4 slice choice ──────────────────────────────────────► D
+```
+
+### Stage A: Quick decisions
+
+These are small calls that unblock everything else.
+
+**A1. Pick the title.** *Veyr: Shadow Echoes* matches the repository, the Light World / Shadow World naming (C1) and the Echoblade. *Echoes of the Dreamlands* now names only the in-world scholars' term. Rename the idea queue to match (Idea Tracker → File → Rename project).
+
+**A2. Choose the camera.** No idea covers this yet, and it affects almost every other system: combat feel, scanning, platforming, how rooms are built, and how much animation work the hunter needs.
+- **First person (Metroid Prime):**
+  - makes scanning and the Echoblade's arm-mounted look central
+  - is the cheapest option for character animation
+  - melee is harder to read
+- **Third person (Twilight Princess, Dark Souls):**
+  - suits deliberate sword combat (#57), parry and dodge, and lock-on
+  - needs a full animated character model
+  - needs a camera that copes with tight rooms
+
+Add the choice to the tracker as an idea.
+
+**A3. Choose the region set.** The two pending sets are:
+- **#106–#112:** built around the energy types. Each region yields one energy:
+  - Verdant Core → Verdance
+  - Cryostatic Heart → Pyre
+  - Solar Prism → Solace
+  - Conductive Heart → Volt
+  - Umbral Fragment → Umbral
+- **#43–#47:** richer in story (the Kingdom of Yesterday, the Hollow King, the Mother of Roots), and tied to the Mycori, Nhal and Vaelith.
+
+A workable mix is the #106–#112 skeleton, with set pieces borrowed from #43–#47; for example, the Kingdom of Yesterday becomes the Drowned Kingdom's Shadow World. Whatever you pick needs:
+- a source for **Frost**, the seventh energy, which neither set has
+- a home for each people (#36–#40)
+- a home for each faction (#137)
+- one region per approach to the climax (see B3 below)
+
+Approve the chosen regions in the tracker and deny the rest. Then decide the overworld chain (#113).
+
+**A4. Pick the vertical slice.** I recommend **#164** (a corner of the first region), adjusted to the current decisions; its contents are listed in [D](#stage-d-build). #193 is built around a death-dimming loop and a home village, both of which are now cut.
+
+**A5. Clear the remaining pending ideas:**
+- **Data-driven rooms (#163):** recommended for approval, because the shared-footprint decision (C2) makes rooms with two world layers the natural data format.
+- **The bell puzzle (#103):** this works under C3 only if a mirror or organism portal sits in or next to the cathedral.
+- **The side quests (#138–#143):** check each against C8. Before the climax the player can only scan and kill, so any quest built on a spare-or-kill choice must come after it. That covers A Necessary Sacrifice (#141) and The False Classification (#142).
+- **The Missing Expedition (#140):** the transformed fellow hunter overlaps with the doppelganger (#153). Merge them or keep them distinct on purpose.
+
+### Stage B: Story foundation
+
+**B1. Define the Concord's hidden agenda (#197).** It has to meet these constraints:
+- it hides behind a rational front (#16)
+- it is revealed at the climax
+- it makes the Preservation ending ("obey the Concord and use the Echoblade's full power to suppress the Sleeper") a victory for the Concord
+- it makes purging the core an act of resistance (#205)
+- it explains why the core reports on the hunter (#155)
+
+Candidates built from approved ideas:
+- **A leash for the Sleeper.** The Concord wants to bind the Sleeper and control its dreams, as #63 already hints ("may want to capture/study it"). The Echoblade's core is a prototype leash, and Veyr-07 is the field test.
+- **A harvest.** The Concord wants Veyr's ancient technology and the Sleeper's power for itself. Hunters are disposable carriers who bring the core into the places researchers can't reach (#18, #202).
+- **Both.** The leash *is* the harvest. This keeps every story thread pointing at the core.
+
+**B2. Write the mythology bible (#192).** Deliverable: `docs/MYTHOLOGY.md`, kept short and written before any level. It covers:
+1. **Creation by the Source.** Veyr was made good and meant to be bright (#168).
+2. **The fall.** Why Veyr turned from its Source and began to dim.
+3. **The Sleeper's origin.** A created being or a fallen power (#199), and why it sleeps.
+4. **The previous ages.** The cycle of civilizations rising and falling (#14), and whose machines still run (#13).
+5. **The core's origin.** Who built the ancient technology the Concord grafted into the Echoblade, and what it was for.
+6. **The first Shadowing**, and why it is spreading now.
+7. **What each people and faction believes.** Their constructed religions (C7), including the Vaelith's mistaken creation belief and the Ascendants' welcome of the Shadowing.
+
+Follow the faith rules throughout: no sermons, no allegory, and sacred acts always optional (#166, #176). The truth should be found in fragments (#192), never stated by a narrator.
+
+**B3. Story spine and acts.** You denied both act proposals, so the next step is a new spine. Here is a starting point that uses only approved beats. It isn't a proposal you've approved; it's raw material.
+1. **Arrival.** Kill contracts in the Light World, with orders arriving through the sword (#60, #61, #155).
+2. **The crossing.** The first portal into the Shadow World. The Vaelith explain the Shadowing (#195).
+3. **Escalation.** The Sleeper stirs and regions change on revisits (#64, #148). The doppelganger appears in glimpses (#153). The core begins to tempt you (#205). Messages arrive that the Concord denies sending (#155).
+4. **The climax.** The Concord's agenda is revealed (#197) and mercy unlocks (#201).
+5. **The finale.** The three endings (#198).
+
+Questions the spine has to answer:
+- **How many acts?**
+- **Where does the climax fall?** C8 means mercy only matters if there's real play after the climax: a full act of regions to revisit with the option to spare.
+- **What fills that post-climax act?** Revisited regions that changed under the Sleeper (#64) are a natural fit.
+
+**B4. Ending conditions.** #69 says endings come from play, not a final choice, so decide what the game tracks. The simplest version that matches #198:
+
+| Ending | Suggested condition |
+|---|---|
+| **Preservation** | Follow the Concord's final order |
+| **Awakening** | Rely heavily on the core's powers (a running count of uses) |
+| **True ending** | Refuse the core enough, *and* spare the doppelganger every time you can after the climax |
+
+Keep it to two or three tracked values, in line with "keep it simple".
+
+**B5. Protagonist backstory (#89).** Veyr-07's past as one numbered operative among many (#202): training, earlier assignments, and why the Concord chose them for Veyr. This includes what they don't know about the core.
+
+**B6. Naming and languages (#171, #173).** A one-page guide:
+- naming patterns for each people
+- open vowels for blessed places and harsh sounds for corrupted ones
+- a short glossary of in-world terms: Shadowing, Echo Anchor, Echoblade, and the Vaelith word for the Dreamlands
+
+This keeps every later document consistent.
+
+### Stage C: Systems design
+
+**C1. Progression and gating chart (#91).** Deliverable: `docs/PROGRESSION.md`. A table listing, for each region:
+- the major artifact and the energy type it grants
+- the traversal ability found there (#49–#54)
+- the minor artifacts (#131)
+- the door seals that gate entry and exit (#115)
+- the portals between worlds (C3)
+- the shortcuts (#116)
+
+Checks the chart must pass:
+- **Seven energies.** Aether is the starting energy, so the other six need sources, including Frost.
+- **Six abilities**, with Astral Projection kept to specific puzzles.
+- **No soft-locks.** You can't get stuck in either world.
+- **Every energy is used twice.** Each one is needed for both a fight and an exploration puzzle (#206).
+- **Combination locks** appear only once both of their energies are available.
+
+**C2. The core's temptations (#186, #205).** Decide:
+- what the core offers: extra damage, skipping a fight, commanding an enemy
+- when the offer appears: at low health, per #186
+- what it costs: a count toward the Awakening ending (see B4)
+- what purging it removes in the final act, so the post-purge kit still works
+
+Keep it to one or two powers.
+
+**C3. Contract list.** One contract per regional boss, plus a few minor ones. Use the contract template (#60), creatures only (#201). After the climax, mark which contracts gain a spare option.
+
+**C4. Enemy and boss roster.** For each region:
+- two or three enemy types drawn from the families (#119)
+- which world each type lives in, and which can only be harmed in one world (#30)
+- which energy breaks each layered defense (#59)
+- the boss, its encounter type (#121) and its second phase (#123)
+
+**C5. Factions on the map.** Where the Remnants, Veiled, Ascendants and Wardens live, and what each wants from the hunter before and after the climax (#137).
+
+**C6. Side quests.** Write up the side quests approved in A5, place them on the act spine, and list each one's delayed consequences (#143) if approved.
+
+### Stage D: Build
+
+The goal is a vertical slice that proves the core loop: explore, cross worlds, open seals, scan, kill, save. Build it in pygame-ce + ModernGL + NumPy (#194). Each milestone is playable on its own.
+
+| # | Milestone | Proves |
+|---|---|---|
+| D1 | Window, camera (per A2), player movement, collision, simple lighting | The foundation |
+| D2 | Room loader for the data format, with shared geometry and Light/Shadow layers (#163, C2); doors between rooms | The world model |
+| D3 | Echoblade: melee, crescent beam (#23), Aether and one more energy, color-coded door seals (#115) | The key mechanic |
+| D4 | World switching at a mirror portal (C3); objects and enemies that exist in only one world (#30) | Two worlds |
+| D5 | Scanning through the Echoblade, with Hunter's Journal entries (#55, #78) | Investigation |
+| D6 | A lamp shrine that saves and heals; death reloads the last save (#203, #204) | The survival loop |
+| D7 | Two enemy types with layered defenses (#59); health and ammo pickups (#58); one boss; one kill contract (#60) | Combat |
+| D8 | Room map with Light and Shadow layers (#117) | Navigation |
+
+**Slice content** (#164, adjusted to current decisions):
+- 6–8 rooms, each with a Light and a Shadow version
+- one mirror portal
+- one lamp shrine
+- an Aether door and a door for the region's energy
+- two enemy types, one boss and one contract
+- one puzzle that uses both worlds
+- one major artifact
+- the map
+
+**Asset pipeline test (run alongside D1–D2):**
+1. Generate one low-poly, Morrowind-style prop and one creature with Tripo3D or Meshy.
+2. Export them as glTF/GLB.
+3. Load them into ModernGL. This needs a glTF loader, such as `pygltflib` or `trimesh`; picking one is a small tech decision to make early.
+4. Test one ElevenLabs voice line and one ambient loop for each world (#74, #75).
+
+**Playtest the slice** with a few players. Following [CHRISTIANITY.md](CHRISTIANITY.md) §7, ask open questions without explaining anything first:
+- Did crossing between worlds make sense?
+- Could you tell which energy opens which door?
+- What did resting at the shrine feel like?
+
+Then expand region by region using C1–C4.
+
+### Tools
 
 ```sh
 python tools/idea_tracker.py         # approve or deny ideas
-python tools/conflict_resolver.py    # settle conflicts between approved ideas
+python tools/conflict_resolver.py    # settle conflicts between approved ideas (Ctrl+K scans for new ones)
 ```
