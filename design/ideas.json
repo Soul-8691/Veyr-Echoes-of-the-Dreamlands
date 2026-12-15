@@ -565,16 +565,20 @@
         "weapon",
         "beams"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T21:30:04-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:26:57-05:00",
+      "decided_at": "2026-12-15T11:26:57-05:00",
       "history": [
         {
           "at": "2026-12-01T21:30:04-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:26:57-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -590,16 +594,20 @@
         "puzzles",
         "progression"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T21:30:04-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:26:58-05:00",
+      "decided_at": "2026-12-15T11:26:58-05:00",
       "history": [
         {
           "at": "2026-12-01T21:30:04-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:26:58-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -1480,7 +1488,7 @@
     {
       "id": 55,
       "title": "Biological sensory organ (Scan Visor equivalent)",
-      "description": "Keep a Metroid Prime-style scanner, but as a biological sensory organ built into the armor. Analyzes anatomy, weaknesses, inscriptions, architecture, hazards, dimensional anomalies, history, and civilizations' customs.",
+      "description": "Keep a Metroid Prime-style scanner, but as a biological sensory organ built into the Echoblade. Analyzes anatomy, weaknesses, inscriptions, architecture, hazards, dimensional anomalies, history, and civilizations' customs.",
       "category": "Scanning",
       "source": "ChatGPT",
       "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6B)",
@@ -1490,7 +1498,7 @@
       "status": "approved",
       "notes": "[Conflict C16] The Echoblade scans. Edit #55 so the sensory organ is part of the Echoblade.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-14T13:31:38-05:00",
+      "updated_at": "2026-12-15T11:27:42-05:00",
       "decided_at": "2026-12-01T23:23:57-05:00",
       "history": [
         {
@@ -1589,7 +1597,7 @@
     {
       "id": 59,
       "title": "Layered enemy defenses",
-      "description": "Enemies with multiple defense layers, e.g. freeze an armored shell with Lunar, then strike the exposed body with Solar. Encourages experimenting instead of always using the highest-damage mode.",
+      "description": "Enemies with multiple defense layers, e.g. freeze an armored shell with Frost, then strike the exposed body with Pyre. Encourages experimenting instead of always using the highest-damage mode.",
       "category": "Combat",
       "source": "ChatGPT",
       "ref": "https://chatgpt.com/share/6b0f8031-d554-83e9-8975-63a19e311d67 (§6C)",
@@ -1600,7 +1608,7 @@
       "status": "approved",
       "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-14T13:29:16-05:00",
+      "updated_at": "2026-12-15T11:28:23-05:00",
       "decided_at": "2026-12-03T13:27:50-05:00",
       "history": [
         {
@@ -1766,16 +1774,20 @@
         "story",
         "structure"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T21:30:04-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:29:52-05:00",
+      "decided_at": "2026-12-15T11:29:52-05:00",
       "history": [
         {
           "at": "2026-12-01T21:30:04-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:29:52-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -2709,16 +2721,20 @@
         "weapon",
         "upgrade"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:30:04-05:00",
+      "decided_at": "2026-12-15T11:30:04-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:30:04-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -3116,7 +3132,7 @@
     {
       "id": 115,
       "title": "Color-coded energy seals and combination locks",
-      "description": "Each door shows what opens it (Aether/Pyre/Verdance/Volt/Solace/Umbral seal). Late game adds combination locks, e.g. Volt to power the circuitry, then Solace to stabilize the dimensional seal: harder puzzles without new abilities.",
+      "description": "Each door shows what opens it (Aether/Pyre/Verdance/Volt/Solace/Umbral/Frost seal). Late game adds combination locks, e.g. Volt to power the circuitry, then Solace to stabilize the dimensional seal: harder puzzles without new abilities.",
       "category": "Level Design",
       "source": "ChatGPT",
       "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§5)",
@@ -3127,7 +3143,7 @@
       "status": "approved",
       "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T13:29:16-05:00",
+      "updated_at": "2026-12-15T11:28:44-05:00",
       "decided_at": "2026-12-13T23:18:47-05:00",
       "history": [
         {
@@ -3462,16 +3478,20 @@
         "resources",
         "progression"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:30:33-05:00",
+      "decided_at": "2026-12-15T11:30:33-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:30:33-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -3627,16 +3647,20 @@
         "progression",
         "biology"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:30:51-05:00",
+      "decided_at": "2026-12-15T11:30:51-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:30:51-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -3727,23 +3751,27 @@
     {
       "id": 137,
       "title": "Factions",
-      "description": "The Remnants (survivors rebuilding), the Veiled (adapted to the Shadow World), the Ascendants (religious group who see the Shadowing as necessary transformation), the Wardens (ancient regional guardians), the Mnemonic Authority, and the Unbound (protagonist's species who deserted the organization).",
+      "description": "The Remnants (survivors rebuilding), the Veiled (adapted to the Shadow World), the Ascendants (religious group who see the Shadowing as necessary transformation), the Wardens (ancient regional guardians), the Asterion Concord, and the Unbound (protagonist's species who deserted the organization).",
       "category": "Races & Factions",
       "source": "ChatGPT",
       "ref": "https://chatgpt.com/c/6b1df078-aa44-83ea-a557-423ad29361eb (§9)",
       "tags": [
         "factions"
       ],
-      "status": "pending",
-      "notes": "",
+      "status": "approved",
+      "notes": "No Unbound",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:32:16-05:00",
+      "decided_at": "2026-12-15T11:32:16-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:32:16-05:00",
+          "status": "approved"
         }
       ]
     },
@@ -4306,16 +4334,20 @@
         "story",
         "structure"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:32:53-05:00",
+      "decided_at": "2026-12-15T11:32:53-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:32:53-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -4329,16 +4361,20 @@
       "tags": [
         "endings"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:33:13-05:00",
+      "decided_at": "2026-12-15T11:33:13-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:33:13-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -4353,16 +4389,20 @@
         "twist",
         "story"
       ],
-      "status": "pending",
+      "status": "denied",
       "notes": "",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:11:49-05:00",
-      "decided_at": null,
+      "updated_at": "2026-12-15T11:33:52-05:00",
+      "decided_at": "2026-12-15T11:33:52-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
           "status": "pending",
           "note": "created"
+        },
+        {
+          "at": "2026-12-15T11:33:52-05:00",
+          "status": "denied"
         }
       ]
     },
@@ -5005,11 +5045,11 @@
         "christianity",
         "companions"
       ],
-      "status": "revisit",
+      "status": "denied",
       "notes": "Will need online co-op, but I like it\n[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T13:34:13-05:00",
-      "decided_at": "2026-12-14T13:34:13-05:00",
+      "updated_at": "2026-12-15T11:26:46-05:00",
+      "decided_at": "2026-12-15T11:26:46-05:00",
       "history": [
         {
           "at": "2026-12-13T23:11:49-05:00",
@@ -5024,6 +5064,10 @@
           "at": "2026-12-14T13:34:13-05:00",
           "status": "revisit",
           "note": "conflict C18"
+        },
+        {
+          "at": "2026-12-15T11:26:46-05:00",
+          "status": "denied"
         }
       ]
     },
