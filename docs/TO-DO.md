@@ -129,5 +129,5 @@ These approved ideas still disagree with later decisions. Fix each one in the tr
 
 - [ ] **Mechanics-to-meaning map (#165, #192).** For every core system, what doing it a hundred times teaches: shrines, death, offerings, scanning, mercy, the core.
 - [ ] **Theology review (#190).** Have a pastor or theologian read the mythology bible and the meaning map.
-- [ ] **Update [PLAN.md](PLAN.md).** It still describes two player cameras and doesn't cover the Dreamlands dungeons, offerings or civilizations.
+- [ ] **Update [SHADOW_ECHOES.md](SHADOW_ECHOES.md).** It still describes two player cameras and doesn't cover the Dreamlands dungeons, offerings or civilizations.
 - [ ] **Retire or update [DREAMLANDS.md](DREAMLANDS.md).** It predates most of these decisions.

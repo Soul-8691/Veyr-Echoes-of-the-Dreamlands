@@ -276,6 +276,6 @@ The game has a Christian structure, told through a Protestant (Baptist) lens. It
 ## Project files
 
 - [docs/TO-DO.md](docs/TO-DO.md): the design work still to do.
-- [docs/PLAN.md](docs/PLAN.md): a detailed design summary (dated 15 December 2026; it doesn't yet include the Dreamlands dungeons).
+- [docs/SHADOW_ECHOES.md](docs/SHADOW_ECHOES.md): a detailed design summary (dated 15 December 2026; it doesn't yet include the Dreamlands dungeons).
 - [docs/CHRISTIANITY.md](docs/CHRISTIANITY.md): the faith and theme research behind the game.
 - [design/ideas.json](design/ideas.json) and [design/conflicts.json](design/conflicts.json): the idea queue and the resolved design conflicts. Open them with `python tools/idea_tracker.py` and `python tools/conflict_resolver.py`.
