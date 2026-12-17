@@ -178,9 +178,9 @@
         "pillar"
       ],
       "status": "approved",
-      "notes": "[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.",
+      "notes": "[Conflict C18] Drop online co-op for scope. Keep companions as NPCs only.\n[Conflict C19] Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-14T13:34:13-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
       "decided_at": "2026-12-01T23:16:51-05:00",
       "history": [
         {
@@ -483,9 +483,9 @@
         "protagonist"
       ],
       "status": "approved",
-      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C9] Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.\n[Conflict C23] Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-14T13:27:35-05:00",
+      "updated_at": "2026-12-17T14:31:47-05:00",
       "decided_at": "2026-12-01T23:18:41-05:00",
       "history": [
         {
@@ -1126,9 +1126,9 @@
         "level-design"
       ],
       "status": "approved",
-      "notes": "Yes, and doors with gated locks requiring keys lead from one room to another",
+      "notes": "Yes, and doors with gated locks requiring keys lead from one room to another\n[Conflict C19] Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-03T13:35:45-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
       "decided_at": "2026-12-03T13:35:45-05:00",
       "history": [
         {
@@ -1302,9 +1302,9 @@
         "progression"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C21] Getting rid of story dungeons and dungeon upgrades entirely",
       "created_at": "2026-12-01T21:30:04-05:00",
-      "updated_at": "2026-12-01T23:23:24-05:00",
+      "updated_at": "2026-12-17T14:30:42-05:00",
       "decided_at": "2026-12-01T23:23:24-05:00",
       "history": [
         {
@@ -3141,9 +3141,9 @@
         "puzzles"
       ],
       "status": "approved",
-      "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.",
+      "notes": "[Conflict C14] Use #98's names + Frost everywhere. Update #59's example to 'freeze an armored shell with Frost, then strike with Pyre', add a Frost seal to #115, and deny #21.\n[Conflict C21] Getting rid of story dungeons and dungeon upgrades entirely",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-15T11:28:44-05:00",
+      "updated_at": "2026-12-17T14:30:42-05:00",
       "decided_at": "2026-12-13T23:18:47-05:00",
       "history": [
         {
@@ -3169,9 +3169,9 @@
         "shortcuts"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C19] Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-13T23:18:51-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
       "decided_at": "2026-12-13T23:18:51-05:00",
       "history": [
         {
@@ -3592,9 +3592,9 @@
         "progression"
       ],
       "status": "approved",
-      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
+      "notes": "[Conflict C8] Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C21] Getting rid of story dungeons and dungeon upgrades entirely",
       "created_at": "2026-12-13T23:11:49-05:00",
-      "updated_at": "2026-12-14T13:27:25-05:00",
+      "updated_at": "2026-12-17T14:30:42-05:00",
       "decided_at": "2026-12-13T23:21:54-05:00",
       "history": [
         {
@@ -5392,9 +5392,9 @@
         "merged"
       ],
       "status": "approved",
-      "notes": "[Conflict C1] Merged from #5, #8, #25, #34, #72, #75, #95, #101, #161, #162. Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.",
+      "notes": "[Conflict C1] Merged from #5, #8, #25, #34, #72, #75, #95, #101, #161, #162. Shadow World = the Dreamlands overtaking Veyr. Keep 'Light World' and 'Shadow World' as the player-facing names. The Shadowing is the Dreamlands (the Sleeper's dream) spilling into Veyr; the Shadow World is Veyr where the dream has taken over. Dreamlands art, audio, creatures and the Kadath influence all apply to the Shadow World.\n[Conflict C22] Dungeons have one state only. Light/Shadow switching stays in the waking world; dungeons are pure Dreamlands.",
       "created_at": "2026-12-14T13:25:02-05:00",
-      "updated_at": "2026-12-14T13:25:02-05:00",
+      "updated_at": "2026-12-17T14:31:18-05:00",
       "decided_at": "2026-12-14T13:25:02-05:00",
       "history": [
         {
@@ -5419,9 +5419,9 @@
         "merged"
       ],
       "status": "approved",
-      "notes": "[Conflict C2] Merged from #8, #25, #73, #101, #26, #33. Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.",
+      "notes": "[Conflict C2] Merged from #8, #25, #73, #101, #26, #33. Same room footprint, different contents (Echoes). Every room exists in both worlds with the same footprint and door positions; objects, platforms, hazards, enemies, lighting and materials differ. Matches your #73 note and keeps the map readable.\n[Conflict C22] Dungeons have one state only. Light/Shadow switching stays in the waking world; dungeons are pure Dreamlands.",
       "created_at": "2026-12-14T13:25:36-05:00",
-      "updated_at": "2026-12-14T13:25:36-05:00",
+      "updated_at": "2026-12-17T14:31:18-05:00",
       "decided_at": "2026-12-14T13:25:36-05:00",
       "history": [
         {
@@ -5554,9 +5554,9 @@
         "merged"
       ],
       "status": "approved",
-      "notes": "[Conflict C8] Merged from #61, #18, #6, #17, #191, #181, #37, #119, #131. Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.",
+      "notes": "[Conflict C8] Merged from #61, #18, #6, #17, #191, #181, #37, #119, #131. Kill creatures before the climax, mercy after; health from artifacts. Contracts target creatures only (no people). Before the climax every contract is scan-and-kill; after it, sparing unlocks. Max health comes mainly from minor artifacts (#131); acts of mercy after the climax grant a few extra containers.\n[Conflict C23] Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay.",
       "created_at": "2026-12-14T13:27:25-05:00",
-      "updated_at": "2026-12-14T13:27:25-05:00",
+      "updated_at": "2026-12-17T14:31:47-05:00",
       "decided_at": "2026-12-14T13:27:25-05:00",
       "history": [
         {
@@ -5581,9 +5581,9 @@
         "merged"
       ],
       "status": "approved",
-      "notes": "[Conflict C9] Merged from #170, #18, #93, #6. Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.",
+      "notes": "[Conflict C9] Merged from #170, #18, #93, #6. Elite to the Concord, small in the world. Veyr-07 is a skilled but replaceable Concord asset: a number, not a chosen one. On Veyr they're an outsider with no destiny; the humility comes from being out of their depth and from #6's change of heart.\n[Conflict C23] Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay.",
       "created_at": "2026-12-14T13:27:35-05:00",
-      "updated_at": "2026-12-14T13:27:35-05:00",
+      "updated_at": "2026-12-17T14:31:47-05:00",
       "decided_at": "2026-12-14T13:27:35-05:00",
       "history": [
         {
@@ -5744,9 +5744,9 @@
         "controls"
       ],
       "status": "approved",
-      "notes": "",
+      "notes": "[Conflict C20] Third-person, first-person only for scanning. Use the new concept; deny #208.",
       "created_at": "2026-12-15T11:48:05-05:00",
-      "updated_at": "2026-12-15T11:48:05-05:00",
+      "updated_at": "2026-12-17T14:29:43-05:00",
       "decided_at": "2026-12-15T11:48:05-05:00",
       "history": [
         {
@@ -5756,6 +5756,1187 @@
         },
         {
           "at": "2026-12-15T11:48:05-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "title": "Procedural Dreamlands dungeons (Chalice Dungeon structure)",
+      "description": "The game is built around procedurally generated dungeons in the Dreamlands, in the spirit of Bloodborne's Chalice Dungeons. Each playthrough is different. Influences: Bloodborne, Christianity (the Zelda formula, especially A Link to the Past and Twilight Princess, and The Lord of the Rings), Dark Souls I, Lovecraft's Dreamlands (The Dream-Quest of Unknown Kadath), Metroid Prime 1/2 and Shadow of the Colossus.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "dungeons",
+        "procedural",
+        "dreamlands"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:18:57-05:00",
+      "decided_at": "2026-12-17T14:18:57-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:18:57-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "title": "A researcher whose scans condemn species",
+      "description": "The protagonist is a researcher for a seemingly benevolent scientific organization. Their job is to collect data on dangerous species by scanning them with their unique biomechanical sword. Once a species is catalogued it is slaughtered as a 'threat to existence'.",
+      "category": "Protagonist",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "protagonist",
+        "scanning",
+        "concord"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C23] Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay.",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:31:47-05:00",
+      "decided_at": "2026-12-17T14:19:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:19:14-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "title": "Third-person, switching to first-person only to scan",
+      "description": "The game is played in third person. It switches to first person only while scanning, when the sword sends out its scanning pulses.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "camera",
+        "scanning"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C20] Third-person, first-person only for scanning. Use the new concept; deny #208.",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:29:43-05:00",
+      "decided_at": "2026-12-17T14:19:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:19:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "title": "Soulslike combat, Metroid Prime exploration",
+      "description": "Combat plays like a Soulslike. Exploration feels like Metroid Prime 1/2: relatively small rooms, gated by weapon upgrades collected later, which forces backtracking (Metroidvania).",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "combat",
+        "exploration",
+        "pillar"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:19:53-05:00",
+      "decided_at": "2026-12-17T14:19:53-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:19:53-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "title": "Upgrades are found by chance in each dungeon",
+      "description": "The sword is upgraded with ancient technology found in the dungeons. Each dungeon only has a chance of holding an upgrade, so every playthrough plays out differently.",
+      "category": "Abilities & Upgrades",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "upgrade",
+        "procedural",
+        "replayability"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:20:04-05:00",
+      "decided_at": "2026-12-17T14:20:04-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:04-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "title": "Heavy combat and puzzles, moderate lore",
+      "description": "The game leans heavily on combat and puzzle-solving. Lore about the dungeon civilizations is moderate: present and rewarding, but never too heavy.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "tone",
+        "puzzles",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:20:15-05:00",
+      "decided_at": "2026-12-17T14:20:15-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:15-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "title": "Each dungeon civilization has its own faith, possibly mistaken",
+      "description": "Every civilization found in the dungeons has its own beliefs, values and religion. Those religions may be misconstrued and not reflect the 'actual' gods.",
+      "category": "Setting & Lore",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "civilizations",
+        "religion",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:20:20-05:00",
+      "decided_at": "2026-12-17T14:20:20-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:20-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "title": "Entering the Dreamlands requires offerings (Chalice Rituals)",
+      "description": "Reaching a Dreamlands dungeon works like Bloodborne's Chalice Rituals: the player must make offerings to open the way.",
+      "category": "Dungeons & Offerings",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "dungeons",
+        "offerings",
+        "ritual"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:20:23-05:00",
+      "decided_at": "2026-12-17T14:20:23-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:23-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "title": "The tragedy of unknowingly exterminating a benevolent race",
+      "description": "Like Shadow of the Colossus, the protagonist helps drive a benevolent race to extinction without knowing it, and the player comes to feel the weight of that.",
+      "category": "Faith & Theme",
+      "source": "User",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "theme",
+        "tragedy",
+        "sotc"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:20:36-05:00",
+      "decided_at": "2026-12-17T14:20:36-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:36-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "title": "Fixed waking world, procedural dream depths",
+      "description": "Keep a small, hand-built waking world (the Concord field station, nearby ruins and the Echo Anchor shrines) laid out like Dark Souls I's interlocking hub, with shortcuts. The procedural dungeons open below it in the Dreamlands. Story, NPCs and the big reveals live in the hand-built part; variety and replay live in the dungeons. This keeps the Metroid Prime feel of a place you learn by heart while giving each run its own depths.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "structure",
+        "procedural",
+        "hub"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C19] Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
+      "decided_at": "2026-12-17T14:20:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:20:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "title": "Story dungeons and depth dungeons",
+      "description": "Two kinds of dungeon, as Bloodborne splits main and root chalices. Story dungeons are fixed in order and theme but laid out freshly each run; each one is a Zelda-style dungeon whose guaranteed item is needed for its boss and opens new places afterwards (A Link to the Past's formula). Depth dungeons are optional, fully random, harder, and where most chance-based finds and lore secrets are.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "structure",
+        "procedural",
+        "zelda"
+      ],
+      "status": "denied",
+      "notes": "Only optional, no story dungeons",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:21:46-05:00",
+      "decided_at": "2026-12-17T14:21:46-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:21:46-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "title": "Luck decides how strong you are, never whether you can progress",
+      "description": "Upgrades that open the way (energy types and traversal abilities) are guaranteed at fixed points, so no run can lock the player out. Chance decides the rest: minor artifacts, relics, beam variants, alternate Echoblade forms and lore. A lucky run makes you stronger and shows you more; an unlucky run is harder but always finishable.",
+      "category": "Abilities & Upgrades",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "upgrade",
+        "procedural",
+        "gating"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:21:59-05:00",
+      "decided_at": "2026-12-17T14:21:59-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:21:59-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "title": "The Echoblade attunes after empty dungeons",
+      "description": "Each dungeon cleared without finding an upgrade makes the next find more likely. In the fiction the Echoblade grows more sensitive to ancient technology the longer it goes without. Prevents long dry streaks without removing the surprise.",
+      "category": "Abilities & Upgrades",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "upgrade",
+        "procedural"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:22:07-05:00",
+      "decided_at": "2026-12-17T14:22:07-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:22:07-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "title": "Sealed vaults give a reason to return",
+      "description": "A dungeon stays as it was generated once it is opened. Every dungeon has wings sealed by energy types you may not have yet, holding its best rewards. Finding a new energy type later makes old dungeons worth revisiting: Metroid backtracking inside a procedural game. The map remembers which seals you saw where.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "backtracking",
+        "gating",
+        "procedural"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:22:19-05:00",
+      "decided_at": "2026-12-17T14:22:19-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:22:19-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "title": "Dungeons as layered descents",
+      "description": "Each dungeon is three or four layers, each ending in a boss or guardian, going deeper and older. Deeper layers belong to older ages of the same civilization, so going down is also going back in its history. Fits #184's descents and harrowings.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "level-design",
+        "dungeons"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:22:26-05:00",
+      "decided_at": "2026-12-17T14:22:26-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:22:26-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "title": "Hand-made rooms, procedural arrangement",
+      "description": "Generate the order of rooms, not the rooms themselves. Each room is designed by hand at Prime scale, with a complete puzzle or encounter inside it, then rooms are arranged per run. Quality stays high and puzzles stay fair, while the route through a dungeon is new each time.",
+      "category": "Level Design",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "level-design",
+        "procedural",
+        "puzzles"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:22:51-05:00",
+      "decided_at": "2026-12-17T14:22:51-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:22:51-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "title": "Dream sigils to revisit a dungeon",
+      "description": "Each generated dungeon has a short sigil (a few symbols) the player can note down to open the same dungeon again in a new playthrough, or share with friends. A small community feature that needs no online play.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "dungeons",
+        "replayability"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:22:56-05:00",
+      "decided_at": "2026-12-17T14:22:56-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:22:56-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "title": "Dreaming Vessels and offerings at the lamp shrines",
+      "description": "A dungeon is opened by placing a Dreaming Vessel (an ancient urn found in the waking world or a dungeon) at an Echo Anchor shrine and making an offering into it. The vessel decides which civilization and how deep; the offering decides whether the way opens. One vessel opens one dungeon, so finding vessels is its own small goal.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "offerings",
+        "ritual",
+        "checkpoints"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:23:11-05:00",
+      "decided_at": "2026-12-17T14:23:11-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:23:11-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "title": "What you offer is what you took",
+      "description": "Offerings are made from the species you have scanned and the remains of what you killed: specimen samples, relics, biological energy. The Concord calls them 'calibration samples'. Late in the story the player realizes every door into the Dreamlands has been opened with the dead. Ties offerings to the extinction theme without new systems.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "offerings",
+        "theme",
+        "scanning"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:23:41-05:00",
+      "decided_at": "2026-12-17T14:23:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:23:41-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "title": "Optional rites that change a dungeon",
+      "description": "Extra offerings add rites, each making the dungeon harder for better finds. Examples: Rite of Fasting (no healing drops), Rite of Silence (no map), Rite of Shadow (the dungeon starts in its Shadow World state), Rite of the Hunt (an apex creature stalks you between rooms). Always voluntary, in keeping with #176.",
+      "category": "Dungeons & Offerings",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "offerings",
+        "difficulty",
+        "replayability"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:23:49-05:00",
+      "decided_at": "2026-12-17T14:23:49-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:23:49-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "title": "The last offering is the core",
+      "description": "In the true ending (#198) the final offering is not a specimen but the Echoblade's ancient core: the one thing the hunter has been told never to give up. The ritual that has fed on the dead all game ends with the player giving away their own power.",
+      "category": "Story",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "endings",
+        "offerings",
+        "theme"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:24:03-05:00",
+      "decided_at": "2026-12-17T14:24:03-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:24:03-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "title": "Offering as stewardship, not payment",
+      "description": "Frame offerings through #180 (carry vs. give). The ritual should feel like giving something up, not buying a ticket. The Concord's offerings are transactions; the true ending's offering is a gift. Same mechanic, two meanings.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "offerings",
+        "theme",
+        "faith"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:24:15-05:00",
+      "decided_at": "2026-12-17T14:24:15-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:24:15-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "title": "Scanning is a risk in combat",
+      "description": "Scanning drops into first person with the Echoblade raised, sending out pulses until the scan completes. You can't dodge or block while doing it. Scanning a boss means finding a safe window in its pattern, so research and Soulslike combat pull against each other.",
+      "category": "Scanning",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "scanning",
+        "combat",
+        "camera"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:24:35-05:00",
+      "decided_at": "2026-12-17T14:24:35-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:24:35-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "title": "Completing a scan sends the file",
+      "description": "A finished scan is sent to the Concord, which sets the threat class; an extermination order comes back. The player's own scan is what condemns each species. Early on this feels like progress (a new entry, a reward); later it feels like signing a warrant.",
+      "category": "Scanning",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "scanning",
+        "concord",
+        "theme"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:25:07-05:00",
+      "decided_at": "2026-12-17T14:25:07-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:25:07-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "title": "The extinction stamp",
+      "description": "When the last of a species dies, its journal entry gets a satisfying stamp: 'EXTINCT: threat resolved'. After the climax the same stamps are still there, unchanged, and read very differently. No new text needed; the player's understanding changes the meaning.",
+      "category": "UI & Map",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "journal",
+        "ui",
+        "theme"
+      ],
+      "status": "denied",
+      "notes": "The enemies respawn so N/A",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:25:29-05:00",
+      "decided_at": "2026-12-17T14:25:29-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:25:29-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "title": "The benevolent race: the Wardens",
+      "description": "Make the benevolent race the Wardens (#137). They look monstrous and Lovecraftian, but they are caretakers who hold the Sleeper's dream in check and keep the Dreamlands from spilling into Veyr. The Concord marks them as the worst threat. Each Warden killed makes the Shadowing worse (#64), so the player's success is what is making the world dim.",
+      "category": "Races & Factions",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "races",
+        "tragedy",
+        "dreamlands"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:25:41-05:00",
+      "decided_at": "2026-12-17T14:25:41-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:25:41-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "title": "Let the player sense the tragedy before the hero does",
+      "description": "Shadow of the Colossus's method: never say the Wardens are good, show it. They don't attack first; they shield something when hit; they return to their dead; their death music is mournful, not triumphant; the light dims a little after each one falls. Their inscriptions can only be fully read after the climax, when it is too late.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "tragedy",
+        "sotc",
+        "storytelling"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:25:53-05:00",
+      "decided_at": "2026-12-17T14:25:53-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:25:53-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "title": "Last-of-their-kind encounters",
+      "description": "Some boss fights are against the last living member of a species. Its arena is its home, with nests or graves. Nothing in the fight is sad on purpose, but players who looked around will feel it.",
+      "category": "Bosses",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "bosses",
+        "tragedy"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:26:02-05:00",
+      "decided_at": "2026-12-17T14:26:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:26:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "title": "Grace preserves a remnant",
+      "description": "Mercy after the climax (#201) can't undo the extinctions; the dead stay dead. But in the true ending, deliverance from outside (#169, #175) reveals that a remnant survived: a hidden egg or seed, kept safe by the spared pursuer (#187) or by someone the player never suspected. Grief is not erased, but it is not the end.",
+      "category": "Story",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "endings",
+        "tragedy",
+        "eucatastrophe"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:26:32-05:00",
+      "decided_at": "2026-12-17T14:26:32-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:26:15-05:00",
+          "status": "approved"
+        },
+        {
+          "at": "2026-12-17T14:26:32-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "title": "The Concord's soft vocabulary",
+      "description": "The Concord never says 'kill'. It says resolve, retire, sanitize, catalogue, close the file. The protagonist is a 'field researcher', and killing is 'specimen retrieval'. The polite language is how a seemingly benevolent organization hides what it does, from its staff and from the player.",
+      "category": "Setting & Lore",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "concord",
+        "writing",
+        "tone"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:26:40-05:00",
+      "decided_at": "2026-12-17T14:26:40-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:26:40-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "title": "A one-page profile per civilization",
+      "description": "Write each dungeon civilization in one page: what they worshipped, what they valued, how they fell, and the one thing they got wrong. Then a single sentence of what was actually true. Six to eight civilizations is enough; runs vary which appear and in what order.",
+      "category": "Setting & Lore",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "civilizations",
+        "religion",
+        "lore"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:26:47-05:00",
+      "decided_at": "2026-12-17T14:26:47-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:26:47-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "title": "Many faiths, the same few truths misread",
+      "description": "The civilizations' gods are real things seen wrongly: the Sleeper taken for a creator, the Wardens taken for angels by one people and demons by another, ancient Echoblade-like technology taken for holy relics. Across dungeons the player compares accounts and works out what really happened. Supports #199 and #200.",
+      "category": "Setting & Lore",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "religion",
+        "civilizations",
+        "mystery"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:27:02-05:00",
+      "decided_at": "2026-12-17T14:27:02-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:27:02-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "title": "One small civilization that saw rightly",
+      "description": "One modest civilization pointed past the Sleeper and the Wardens to an unseen Source. Its dungeons are the smallest and plainest but the most beautiful (#172), and its people are the only ones who didn't fall to worship of power. A quiet echo of the truth, not a sermon.",
+      "category": "Faith & Theme",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "religion",
+        "faith",
+        "civilizations"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:27:14-05:00",
+      "decided_at": "2026-12-17T14:27:14-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:27:14-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 242,
+      "title": "Architecture shows what a people believed",
+      "description": "Each civilization builds what it worships. Sleeper-worshippers dig downward toward the dream; technology-worshippers raise cathedrals around machines; Warden-fearers build walls and wards everywhere. A player should be able to guess a culture's faith from one room.",
+      "category": "Visual Style",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "art",
+        "civilizations",
+        "religion"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:27:30-05:00",
+      "decided_at": "2026-12-17T14:27:30-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:27:30-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 243,
+      "title": "Lore in small pieces",
+      "description": "Keep lore moderate: at most one lore object per room, each a few lines long, mostly inscriptions, echoes (#207) and architecture. The Hunter's Journal (#78) sums up what you've pieced together, so no one has to read everything to follow the story.",
+      "category": "Atmosphere & Storytelling",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "lore",
+        "storytelling"
+      ],
+      "status": "denied",
+      "notes": "Will need more lore than that",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:27:54-05:00",
+      "decided_at": "2026-12-17T14:27:54-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:27:54-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "title": "Learning a civilization's script opens its puzzles",
+      "description": "Scanning a civilization's inscriptions slowly builds a translation. Some puzzles use that civilization's symbols (an order of hymns, a calendar, a sequence of gods), and once you can read them they become easier in every later dungeon of that people. Knowledge carries over even when upgrades don't.",
+      "category": "Puzzles",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "puzzles",
+        "scanning",
+        "civilizations"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:28:04-05:00",
+      "decided_at": "2026-12-17T14:28:04-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:28:04-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "title": "Bosses are what a civilization worshipped",
+      "description": "Each civilization's bosses come from its faith: the creature it took for a god, its high priest, the guardian of its holiest place. Fighting the boss is meeting the truth behind their religion, often sadder or stranger than they believed. Bosses are hand-made; dungeons draw them from the civilization's set.",
+      "category": "Bosses",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "bosses",
+        "religion",
+        "civilizations"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:28:16-05:00",
+      "decided_at": "2026-12-17T14:28:16-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:28:16-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "title": "Puzzles that work in any arrangement",
+      "description": "Keep each puzzle inside its own room so any arrangement of rooms works: energy seals (#115), Light/Shadow switching (#196), scan puzzles that reveal hidden mechanisms, and civilization-script puzzles. Bigger multi-room puzzles belong in the hand-built waking world.",
+      "category": "Puzzles",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "puzzles",
+        "procedural"
+      ],
+      "status": "approved",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:28:23-05:00",
+      "decided_at": "2026-12-17T14:28:23-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:28:23-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "title": "What changes between playthroughs, and what doesn't",
+      "description": "Changes: dungeon layouts, which upgrades appear and where, which civilizations you meet in which order, which lore fragments you find, the bosses in depth dungeons. Stays the same: the waking world, the story's beats, the story dungeons' themes and guaranteed items, the endings. The story is fixed; the path through it is yours.",
+      "category": "Core Direction",
+      "source": "Claude",
+      "ref": "User concept brief, 2026-12-17 (Chalice-style Dreamlands dungeons)",
+      "tags": [
+        "replayability",
+        "procedural"
+      ],
+      "status": "denied",
+      "notes": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:28:46-05:00",
+      "decided_at": "2026-12-17T14:28:46-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:28:46-05:00",
+          "status": "denied"
+        }
+      ]
+    },
+    {
+      "id": 248,
+      "title": "Fixed waking world, procedural dream depths",
+      "description": "A small hand-built waking world (the Concord field station, nearby ruins and Echo Anchor shrines), interconnected like Dark Souls I with shortcuts, sits above procedurally generated Dreamlands dungeons. Story and NPCs live above; variety and replay live below.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "design/conflicts.json (C19)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C19] Merged from #209, #218, #7, #41, #113, #116. Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
+      "created_at": "2026-12-17T14:29:34-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
+      "decided_at": "2026-12-17T14:29:34-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:29:34-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:29:34-05:00",
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": 249,
+      "title": "Third-person, first-person only to scan",
+      "description": "The game is played in third person (Twilight Princess, Dark Souls). It switches to first person only while scanning with the Echoblade.",
+      "category": "Core Direction",
+      "source": "User",
+      "ref": "design/conflicts.json (C20)",
+      "tags": [
+        "merged"
+      ],
+      "status": "approved",
+      "notes": "[Conflict C20] Merged from #211, #208. Third-person, first-person only for scanning. Use the new concept; deny #208.",
+      "created_at": "2026-12-17T14:29:43-05:00",
+      "updated_at": "2026-12-17T14:29:43-05:00",
+      "decided_at": "2026-12-17T14:29:43-05:00",
+      "history": [
+        {
+          "at": "2026-12-17T14:29:43-05:00",
+          "status": "pending",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:29:43-05:00",
           "status": "approved"
         }
       ]

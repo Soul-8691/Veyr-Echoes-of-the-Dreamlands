@@ -1054,6 +1054,272 @@
           "note": "Drop online co-op for scope. Keep companions as NPCs only."
         }
       ]
+    },
+    {
+      "id": 19,
+      "title": "Procedural Dreamlands dungeons vs. a fixed interconnected world",
+      "summary": "The new concept builds the game around procedurally generated Dreamlands dungeons. Approved ideas describe one hand-built interconnected world (#7, #41) with fixed regions in a chain (#113, pending) and shortcuts looping back (#116).",
+      "ideas": [
+        209,
+        218,
+        7,
+        41,
+        113,
+        116
+      ],
+      "options": [
+        {
+          "label": "Fixed waking hub, procedural dungeons below",
+          "detail": "A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
+          "merge_title": "Fixed waking world, procedural dream depths",
+          "merge_description": "A small hand-built waking world (the Concord field station, nearby ruins and Echo Anchor shrines), interconnected like Dark Souls I with shortcuts, sits above procedurally generated Dreamlands dungeons. Story and NPCs live above; variety and replay live below.",
+          "merge_category": "Core Direction"
+        },
+        {
+          "label": "Fully procedural",
+          "detail": "Drop the fixed world; everything except a small hub is generated. Deny #41, #113 and #116."
+        },
+        {
+          "label": "Fully hand-built",
+          "detail": "Keep the fixed world and drop procedural generation. Deny the procedural concept ideas."
+        }
+      ],
+      "status": "resolved",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:29:34-05:00",
+      "resolution": {
+        "at": "2026-12-17T14:29:34-05:00",
+        "decision": "Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes.",
+        "option": "Fixed waking hub, procedural dungeons below",
+        "actions": {
+          "209": "none",
+          "218": "keep",
+          "7": "keep",
+          "41": "keep",
+          "113": "none",
+          "116": "keep"
+        },
+        "merged_idea": 248
+      },
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "open",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:29:34-05:00",
+          "status": "resolved",
+          "note": "Fixed waking hub, procedural dungeons below. A small hand-built waking world (Dark Souls I-style hub) keeps the fixed interconnected design; the Dreamlands dungeons below it are procedural. Regions from #106-#112 become story-dungeon themes."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Third-person with first-person scanning vs. both cameras",
+      "summary": "The new concept is third-person only, switching to first person just to scan. #208 makes both a first-person and a third-person camera available to the player.",
+      "ideas": [
+        211,
+        208
+      ],
+      "options": [
+        {
+          "label": "Third-person, first-person only for scanning",
+          "detail": "Use the new concept; deny #208.",
+          "merge_title": "Third-person, first-person only to scan",
+          "merge_description": "The game is played in third person (Twilight Princess, Dark Souls). It switches to first person only while scanning with the Echoblade.",
+          "merge_category": "Core Direction"
+        },
+        {
+          "label": "Both cameras",
+          "detail": "Keep #208; scanning still forces first person."
+        }
+      ],
+      "status": "resolved",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:29:43-05:00",
+      "resolution": {
+        "at": "2026-12-17T14:29:43-05:00",
+        "decision": "Third-person, first-person only for scanning. Use the new concept; deny #208.",
+        "option": "Third-person, first-person only for scanning",
+        "actions": {
+          "211": "keep",
+          "208": "keep"
+        },
+        "merged_idea": 249
+      },
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "open",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:29:43-05:00",
+          "status": "resolved",
+          "note": "Third-person, first-person only for scanning. Use the new concept; deny #208."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Chance-based upgrades vs. guaranteed gating upgrades",
+      "summary": "The new concept makes upgrades a chance per dungeon. Approved gating (#115 energy seals) and major artifacts (#131) assume the player always gets each key upgrade; if a run never finds one, progress stops.",
+      "ideas": [
+        213,
+        220,
+        48,
+        115,
+        131
+      ],
+      "options": [
+        {
+          "label": "Gating upgrades guaranteed, the rest by chance",
+          "detail": "Energy types and traversal abilities are guaranteed in story dungeons; minor artifacts, relics and variants are chance-based.",
+          "merge_title": "Luck decides strength, never progress",
+          "merge_description": "Upgrades that open the way (energy types, traversal abilities) are guaranteed in story dungeons. Minor artifacts, relics, beam variants and alternate Echoblade forms are found by chance, with better odds after empty dungeons.",
+          "merge_category": "Abilities & Upgrades"
+        },
+        {
+          "label": "Everything by chance",
+          "detail": "All upgrades are random; seals are only on optional paths so no run gets stuck."
+        }
+      ],
+      "status": "resolved",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:30:42-05:00",
+      "resolution": {
+        "at": "2026-12-17T14:30:42-05:00",
+        "decision": "Getting rid of story dungeons and dungeon upgrades entirely",
+        "option": "",
+        "actions": {
+          "213": "none",
+          "220": "none",
+          "48": "keep",
+          "115": "keep",
+          "131": "keep"
+        },
+        "merged_idea": null
+      },
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "open",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:30:42-05:00",
+          "status": "resolved",
+          "note": "Getting rid of story dungeons and dungeon upgrades entirely"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Dreamlands dungeons vs. the Shadow World as the Dreamlands",
+      "summary": "The new concept places the dungeons in the Dreamlands as somewhere you go. #195 makes the Dreamlands the Shadow World overtaking Veyr, and #196 gives every room a Light and a Shadow version.",
+      "ideas": [
+        209,
+        195,
+        196
+      ],
+      "options": [
+        {
+          "label": "Dungeons are the deep Dreamlands; rooms keep two states",
+          "detail": "The Shadow World is where the dream has risen into Veyr; the dungeons are deeper in the dream. Dungeon rooms still have Light/Shadow states (the Light state is the civilization's memory of itself).",
+          "merge_title": "Dungeons are the deep Dreamlands",
+          "merge_description": "The Shadow World is the Dreamlands overtaking Veyr; the offering dungeons lie deeper in the dream. Their rooms keep two states: the Light state is the civilization as it remembered itself, the Shadow state is what it became.",
+          "merge_category": "Light & Shadow Worlds"
+        },
+        {
+          "label": "Dungeons have one state only",
+          "detail": "Light/Shadow switching stays in the waking world; dungeons are pure Dreamlands."
+        }
+      ],
+      "status": "resolved",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:31:18-05:00",
+      "resolution": {
+        "at": "2026-12-17T14:31:18-05:00",
+        "decision": "Dungeons have one state only. Light/Shadow switching stays in the waking world; dungeons are pure Dreamlands.",
+        "option": "Dungeons have one state only",
+        "actions": {
+          "209": "none",
+          "195": "keep",
+          "196": "keep"
+        },
+        "merged_idea": null
+      },
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "open",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:31:18-05:00",
+          "status": "resolved",
+          "note": "Dungeons have one state only. Light/Shadow switching stays in the waking world; dungeons are pure Dreamlands."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Researcher vs. licensed hunter",
+      "summary": "The new concept calls the protagonist a researcher whose scans lead to species being slaughtered. Approved ideas make them a licensed hunter (#18, #202) who carries out scan-and-kill contracts (#201).",
+      "ideas": [
+        210,
+        18,
+        201,
+        202
+      ],
+      "options": [
+        {
+          "label": "Researcher in title, hunter in practice",
+          "detail": "Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay."
+        },
+        {
+          "label": "Researcher only; others do the killing",
+          "detail": "The protagonist scans; Concord extermination teams follow. Rewrite #201 and #18."
+        }
+      ],
+      "status": "resolved",
+      "source": "Claude",
+      "scan_key": "",
+      "created_at": "2026-12-17T14:15:51-05:00",
+      "updated_at": "2026-12-17T14:31:47-05:00",
+      "resolution": {
+        "at": "2026-12-17T14:31:47-05:00",
+        "decision": "Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay.",
+        "option": "Researcher in title, hunter in practice",
+        "actions": {
+          "210": "keep",
+          "18": "keep",
+          "201": "keep",
+          "202": "keep"
+        },
+        "merged_idea": null
+      },
+      "history": [
+        {
+          "at": "2026-12-17T14:15:51-05:00",
+          "status": "open",
+          "note": "created"
+        },
+        {
+          "at": "2026-12-17T14:31:47-05:00",
+          "status": "resolved",
+          "note": "Researcher in title, hunter in practice. Officially a field researcher; the Concord's 'specimen retrieval' means killing. Scan-and-kill contracts stay."
+        }
+      ]
     }
   ],
   "ignored": [],
